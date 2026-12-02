@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import time
 
+from PIL import Image, UnidentifiedImageError
+
 from ..core import Rendered, Result
 from ..http import ApiError, call
 from ..textutil import hashtag_count
@@ -13,6 +15,15 @@ DEFAULT_GRAPH_VERSION = "v26.0"
 
 def _graph(env) -> str:
     return f"https://graph.facebook.com/{env.get('GRAPH_API_VERSION') or DEFAULT_GRAPH_VERSION}"
+
+
+def _ensure_public(url: str, platform: str) -> None:
+    """Fail early and clearly if the platform won't be able to download the image."""
+    try:
+        call("GET", url, stream=True).close()
+    except ApiError as e:
+        hint = " (is the repo private? then set media_base_url in config.yml)" if "githubusercontent" in url else ""
+        raise ApiError(f"{platform} can't download the image from {url}{hint}: {e}") from None
 
 
 def _wait_until_ready(get_status, ready: str, failed: set[str], timeout: float = 120) -> None:
@@ -81,16 +92,34 @@ class Instagram(Platform):
         self.user = env["INSTAGRAM_USER_ID"].strip()
         self.token = env["INSTAGRAM_TOKEN"].strip()
 
+    # Feed images must be between 4:5 (portrait) and 1.91:1 (landscape).
+    MIN_RATIO, MAX_RATIO = 4 / 5, 1.91
+
     @classmethod
     def extra_problems(cls, r: Rendered) -> list[str]:
+        out = []
         n = hashtag_count(r.text)
-        return [f"has {n} hashtags; Instagram allows 30"] if n > 30 else []
+        if n > 30:
+            out.append(f"has {n} hashtags; Instagram allows 30")
+        if r.image_path and r.image_path.is_file() and r.image_path.suffix.lower() in cls.image_types:
+            size = image_size(r.image_path)
+            if size is None:
+                out.append(f"content/{r.image_ref} isn't a readable JPEG")
+            else:
+                w, h = size
+                if not cls.MIN_RATIO - 0.005 <= w / h <= cls.MAX_RATIO + 0.005:
+                    out.append(
+                        f"image is {w}x{h}; Instagram only accepts shapes from 4:5 portrait "
+                        "(e.g. 1080x1350) to 1.91:1 landscape (e.g. 1080x566). Crop it first"
+                    )
+        return out
 
     def check(self) -> str:
         user = call("GET", f"{self.base}/{self.user}", params={"fields": "username", "access_token": self.token})
         return f"@{user.json()['username']}"
 
     def publish(self, r: Rendered) -> Result:
+        _ensure_public(r.image_url, "Instagram")
         container = call(
             "POST",
             f"{self.base}/{self.user}/media",
@@ -140,6 +169,7 @@ class Threads(Platform):
         if r.text:
             params["text"] = r.text
         if r.image_url:
+            _ensure_public(r.image_url, "Threads")
             params.update(media_type="IMAGE", image_url=r.image_url)
         container = call("POST", f"{self.base}/{user}/threads", data=params).json()["id"]
 
@@ -154,6 +184,18 @@ class Threads(Platform):
             "POST", f"{self.base}/{user}/threads_publish", data={"creation_id": container, "access_token": self.token}
         ).json()["id"]
         return Result(post_id, _permalink(f"{self.base}/{post_id}", self.token))
+
+
+def image_size(path) -> tuple[int, int] | None:
+    """Width and height as displayed, taking phone-camera rotation into account."""
+    try:
+        with Image.open(path) as img:
+            w, h = img.size
+            if img.getexif().get(0x0112) in (5, 6, 7, 8):  # EXIF orientation: rotated 90 degrees
+                w, h = h, w
+            return w, h
+    except (UnidentifiedImageError, OSError):
+        return None
 
 
 def _permalink(url: str, token: str) -> str | None:

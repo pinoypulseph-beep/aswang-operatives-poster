@@ -16,23 +16,25 @@
 # to catch mistakes like posts that are too long for a platform.
 
 posts:
-  - id: example-hello
+  - id: example-photo-post
     draft: true            # remove this line to let it post
-    at: "2026-12-10 09:00"
+    at: "2026-12-10 18:00"
     text: |
-      Hello from our new account! We'll be sharing updates here every week.
-      https://example.com
+      Our new winter menu is here! ☕ Come by this weekend and try the
+      cinnamon latte. Link in bio.
 
-  - id: example-with-image
-    draft: true
-    at: "2026-12-11 12:30"
-    platforms: [x, bluesky, linkedin]
-    text: |
-      Something new is coming. Here's a sneak peek 👀 #launch
-    image: media/sneak-peek.jpg
-    alt: A blurred photo of the new product on a desk
+      #coffee #wintermenu #smallbusiness
+    image: media/example.jpg
+    alt: Placeholder image (replace with your own photo)
     overrides:
-      linkedin:
+      facebook:             # Facebook gets a clickable link instead of "link in bio"
         text: |
-          We've spent the last six months building something for small teams,
-          and we're almost ready to share it. More details next week.
+          Our new winter menu is here! Come by this weekend and try the cinnamon latte.
+          Full menu: https://example.com/menu
+
+  - id: example-facebook-only
+    draft: true
+    at: "2026-12-12 09:00"
+    platforms: [facebook]   # Instagram needs a photo, so text-only posts go to Facebook only
+    text: |
+      Holiday hours: we're open 8am to 4pm on Dec 24 and closed on Dec 25.

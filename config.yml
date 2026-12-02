@@ -6,7 +6,7 @@ timezone: UTC
 # Where posts go when a post doesn't list its own `platforms:`.
 # Choose from: x, bluesky, facebook, instagram, threads, linkedin
 # Only list platforms you've added secrets for (see README).
-default_platforms: []
+default_platforms: [facebook, instagram]
 
 # If a post is more than this many hours overdue (say the workflow was off,
 # or credentials were broken), it is skipped instead of going out late.

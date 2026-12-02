@@ -1,8 +1,9 @@
 # Social Autoposter
 
 Write your posts in one file, and GitHub Actions publishes them on schedule to
-**X, Bluesky, Facebook Pages, Instagram, Threads and LinkedIn**. You don't need
-a server or a scheduling subscription, just a GitHub repository.
+your **Facebook Page and Instagram**. X, Bluesky, Threads and LinkedIn are
+supported too if you ever want them. You don't need a server or a scheduling
+subscription, just a GitHub repository.
 
 ```yaml
 # content/posts.yml
@@ -10,10 +11,9 @@ posts:
   - id: december-sale
     at: "2026-12-05 09:00"
     text: |
-      Our December sale starts today: 20% off everything until Sunday.
-      https://example.com/sale
+      Our December sale starts today: 20% off everything until Sunday! 🎁
+      Link in bio. #sale #shopsmall
     image: media/sale.jpg
-    alt: Gift boxes with a 20% off tag
 ```
 
 ## How it works
@@ -33,17 +33,18 @@ posts:
 
 1. **Create a GitHub repository and add these files.**
    *Public or private?* Secrets stay hidden either way, but in a public repo
-   anyone can read your upcoming posts. Instagram and Threads download images
-   from a public link. In a public repo that just works. In a private repo you
-   need to host the images somewhere public (see [Images](#images)).
-2. **Edit `config.yml`.** Set your `timezone` and the `default_platforms` you
-   want to post to.
+   anyone can read your upcoming posts. Instagram downloads each image from a
+   public link. In a public repo that just works. In a private repo you need to
+   host the images somewhere public (see [Images](#images)).
+2. **Edit `config.yml`.** Set your `timezone`. Posts already go to
+   `facebook` and `instagram` by default.
 3. **Add your credentials** as repository secrets: *Settings → Secrets and
-   variables → Actions → New repository secret*. Which secrets each platform
-   needs is listed [below](#platform-credentials).
+   variables → Actions → New repository secret*. For Facebook and Instagram
+   that's four secrets. Getting them is described in
+   [Facebook and Instagram setup](#facebook-and-instagram-setup).
 4. **Test them.** Go to *Actions → Autopost → Run workflow*, choose `check`
-   and run it. Every platform you use should show `OK` and the account it
-   will post as. Nothing gets posted.
+   and run it. Facebook and Instagram should both show `OK` and the
+   account they will post as. Nothing gets posted.
 5. **Add posts** to `content/posts.yml`. Delete the two examples, or remove
    their `draft: true` lines and change their times. You can edit the file
    right on github.com. Run the workflow with `dry-run` any time to see what
@@ -99,14 +100,60 @@ Instagram and Threads don't accept uploads. They download the image from a URL:
 | X | 280 (links count as 23) | jpg, png, gif, webp | 5 MB |
 | Bluesky | 300 | jpg, png, webp | 1 MB |
 | Facebook Page | 63,206 | jpg, png, gif | 4 MB |
-| Instagram | 2,200 (max 30 hashtags) | **jpg only, image required** | 8 MB |
+| Instagram | 2,200 (max 30 hashtags) | **jpg only, image required, shape 4:5 to 1.91:1** | 8 MB |
 | Threads | 500 | jpg, png | 8 MB |
 | LinkedIn | 3,000 | jpg, png, gif | 8 MB |
 
-## Platform credentials
+**Instagram tips:** export images as **JPG** (Canva and phone screenshots are
+often PNG). Use a square (1080×1080) or 4:5 portrait (1080×1350) shape:
+phone-shaped 9:16 photos are rejected by the API, and the "Check posts"
+workflow will flag them. Instagram posts are single photos for now. Carousels,
+Reels and Stories aren't supported yet.
 
-Set up only the platforms you use. Bluesky takes two minutes. The others need
-a developer app, and approval can take anywhere from minutes to days.
+## Facebook and Instagram setup
+
+**What you need first**
+
+- A **Facebook Page**. Meta's API can't post to personal Facebook profiles,
+  only to Pages. Creating a Page is free.
+- An **Instagram professional account** (Business or Creator). Switching is
+  free, in the Instagram app under *Settings → Account type and tools*. The
+  account must be **connected to your Facebook Page** (from the Page's
+  settings, or in Meta Business Suite).
+
+Both use the same Meta app and the same token, so you only do this once. No
+App Review is needed to post to your own Page and Instagram account.
+
+### Facebook Page
+
+1. Create an app at [developers.facebook.com](https://developers.facebook.com/apps) (type: Business).
+2. In the [Graph API Explorer](https://developers.facebook.com/tools/explorer/),
+   select your app and generate a user token with `pages_manage_posts`,
+   `pages_read_engagement` and `pages_show_list`, plus `instagram_basic` and
+   `instagram_content_publish` for Instagram.
+3. Make the token long-lived: paste it into the
+   [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/)
+   and click *Extend Access Token*.
+4. Back in the Explorer, using the long-lived token, request `me/accounts`.
+   Copy your Page's `id` and `access_token`. A Page token obtained this way
+   does not expire.
+
+| Secret | Value |
+|---|---|
+| `FACEBOOK_PAGE_ID` | the Page `id` |
+| `FACEBOOK_PAGE_TOKEN` | the Page `access_token` |
+
+### Instagram
+
+1. Do the Facebook steps above, including the two Instagram permissions.
+2. In the Explorer, request `<page-id>?fields=instagram_business_account`. The `id` it returns is your Instagram user id.
+
+| Secret | Value |
+|---|---|
+| `INSTAGRAM_USER_ID` | the `instagram_business_account` id |
+| `INSTAGRAM_TOKEN` | the Page access token from the Facebook steps |
+
+## Other platforms (optional)
 
 ### Bluesky: easiest, free
 
@@ -130,39 +177,6 @@ a developer app, and approval can take anywhere from minutes to days.
 |---|---|
 | `X_API_KEY` / `X_API_SECRET` | API key and secret (also called the consumer key) |
 | `X_ACCESS_TOKEN` / `X_ACCESS_TOKEN_SECRET` | access token and secret |
-
-### Facebook Page
-
-The API can post to Pages you manage, but not to personal profiles.
-
-1. Create an app at [developers.facebook.com](https://developers.facebook.com/apps) (type: Business).
-2. In the [Graph API Explorer](https://developers.facebook.com/tools/explorer/),
-   select your app and generate a user token with `pages_manage_posts`,
-   `pages_read_engagement` and `pages_show_list`. If you'll also post to
-   Instagram, add `instagram_basic` and `instagram_content_publish` now.
-3. Make the token long-lived: paste it into the
-   [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/)
-   and click *Extend Access Token*.
-4. Back in the Explorer, using the long-lived token, request `me/accounts`.
-   Copy your Page's `id` and `access_token`. A Page token obtained this way
-   does not expire.
-
-| Secret | Value |
-|---|---|
-| `FACEBOOK_PAGE_ID` | the Page `id` |
-| `FACEBOOK_PAGE_TOKEN` | the Page `access_token` |
-
-### Instagram
-
-Needs an Instagram **professional account** (Business or Creator) connected to a Facebook Page.
-
-1. Do the Facebook steps above, including the two Instagram permissions.
-2. In the Explorer, request `<page-id>?fields=instagram_business_account`. The `id` it returns is your Instagram user id.
-
-| Secret | Value |
-|---|---|
-| `INSTAGRAM_USER_ID` | the `instagram_business_account` id |
-| `INSTAGRAM_TOKEN` | the Page access token from the Facebook steps |
 
 ### Threads
 

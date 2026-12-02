@@ -17,6 +17,9 @@ class FakeResponse:
     def json(self):
         return self._body
 
+    def close(self):
+        pass
+
 
 class FakeHTTP:
     """Answers requests from a list of (method, url regex, response) rules and records them."""
@@ -102,6 +105,7 @@ def test_facebook_text_and_photo(monkeypatch, image):
 def test_instagram_waits_for_processing(monkeypatch):
     statuses = iter([{"status_code": "IN_PROGRESS"}, {"status_code": "FINISHED"}])
     http = FakeHTTP([
+        ("GET", r"^https://img/a.jpg$", {}),
         ("POST", r"/7/media$", {"id": "c1"}),
         ("POST", r"/7/media_publish$", {"id": "p1"}),
         ("GET", r"/p1$", {"permalink": "https://instagram.com/p/x"}),
@@ -122,6 +126,7 @@ def test_instagram_waits_for_processing(monkeypatch):
 
 def test_instagram_processing_error(monkeypatch):
     patch(monkeypatch, meta, [
+        ("GET", r"^https://img/a.jpg$", {}),
         ("POST", r"/media$", {"id": "c1"}),
         ("GET", r"/c1$", {"status_code": "ERROR", "status": "bad image"}),
     ])
@@ -170,3 +175,16 @@ def test_linkedin_author_defaults_to_token_owner(monkeypatch):
     client.publish(Rendered("hello", None, None, ""))
     assert http.find("POST", r"/rest/posts$")["json"]["author"] == "urn:li:person:abc"
     assert client.check() == "Pat, posting as urn:li:person:abc"
+
+
+def test_instagram_explains_private_repo_images(monkeypatch):
+    from autopost.http import ApiError
+
+    def call(method, url, **kw):
+        raise ApiError(f"GET {url} returned HTTP 404: Not Found")
+
+    monkeypatch.setattr(meta, "call", call)
+    client = meta.Instagram({"INSTAGRAM_USER_ID": "7", "INSTAGRAM_TOKEN": "tok"})
+    url = "https://raw.githubusercontent.com/me/repo/abc/content/media/a.jpg"
+    with pytest.raises(ApiError, match="is the repo private"):
+        client.publish(Rendered("cap", None, url, ""))

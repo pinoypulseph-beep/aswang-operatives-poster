@@ -162,3 +162,40 @@ def test_late_warning_once_per_post(make_project, capsys):
     out = capsys.readouterr().out
     assert out.count("'stale' was due") == 1
     assert "hasn't gone to fake, x" in out
+
+
+def _jpeg(w, h, orientation=None):
+    import io
+
+    from PIL import Image
+
+    img = Image.new("RGB", (w, h), (200, 100, 50))
+    exif = Image.Exif()
+    if orientation:
+        exif[0x0112] = orientation
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", exif=exif)
+    return buf.getvalue()
+
+
+@pytest.mark.parametrize(
+    "size, orientation, ok",
+    [
+        ((1080, 1080), None, True),  # square
+        ((1080, 1350), None, True),  # 4:5 portrait
+        ((1080, 566), None, True),  # 1.91:1 landscape
+        ((1080, 1920), None, False),  # 9:16 phone story shape
+        ((1920, 1080), 6, False),  # landscape pixels, but the camera says it's rotated -> 9:16
+        ((2000, 800), None, False),  # too wide
+    ],
+)
+def test_instagram_image_shape(make_project, size, orientation, ok):
+    project = make_project(
+        """
+        posts:
+          - {id: p, at: "2026-12-03 09:00", text: hi, image: media/p.jpg, platforms: [instagram]}
+        """,
+        files={"media/p.jpg": _jpeg(*size, orientation)},
+    )
+    errors, _ = runner.find_issues(project)
+    assert (errors == []) is ok, errors
