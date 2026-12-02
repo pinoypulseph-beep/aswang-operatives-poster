@@ -16,13 +16,14 @@
 # to catch mistakes like posts that are too long for a platform.
 
 posts:
-  # Daily at 19:00 Philippine time. Rotation: Mon hook, Tue character, Wed folklore,
-  # Thu quote, Fri funny side, Sat Patreon / new chapters, Sun heart.
+  # Two a day, in GMT+3 (config.yml): the 7 AM "something" post below, and the 9 PM
+  # chapter announcement (generated section at the bottom). Morning cycle: hook,
+  # character, folklore, quote, funny side, blooper / behind the scenes, heart.
 
-  # ── Week 1 ──────────────────────────────────────────────────────────
+  # ── Morning posts ───────────────────────────────────────────────────
   - id: d01-cover
     draft: true
-    at: "2026-12-07 19:00"
+    at: "2026-12-03 07:00"
     image: media/d01-cover.jpg
     alt: "The cover of Aswang Operatives by Shadow One Actual: a soldier in a combat helmet and a clawed aswang silhouette back to back, lit red on black. Below: Three volumes, fully written. Read free on Royal Road and Scribble Hub."
     text: |
@@ -55,7 +56,7 @@ posts:
 
   - id: d02-tatang
     draft: true
-    at: "2026-12-08 19:00"
+    at: "2026-12-04 07:00"
     image: media/d02-tatang.jpg
     alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
     text: |
@@ -85,7 +86,7 @@ posts:
 
   - id: d03-balete
     draft: true
-    at: "2026-12-09 19:00"
+    at: "2026-12-05 07:00"
     image: media/d03-balete.jpg
     alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
     text: |
@@ -117,7 +118,7 @@ posts:
 
   - id: d04-before-dark
     draft: true
-    at: "2026-12-10 19:00"
+    at: "2026-12-06 07:00"
     image: media/d04-before-dark.jpg
     alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
     text: |
@@ -145,7 +146,7 @@ posts:
 
   - id: d05-on-a-level
     draft: true
-    at: "2026-12-11 19:00"
+    at: "2026-12-07 07:00"
     image: media/d05-on-a-level.jpg
     alt: "Quote card from Chapter 16: Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa? You. The President and his Executive Secretary."
     text: |
@@ -171,32 +172,37 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
-  - id: d06-we-were-here-first
+  - id: d06-blooper-trousers
     draft: true
-    at: "2026-12-12 19:00"
-    image: media/d06-we-were-here-first.jpg
-    alt: "Quote card, Patreon early access, Chapter 44: We were here first. Prosecutor Carmela Dizon."
+    at: "2026-12-08 07:00"
+    image: media/d06-blooper-trousers.jpg
+    alt: "Blooper card: Continuity error. Draft one: Sean comes out of his first transformation with nothing on. Next chapter, he's in trousers. Official ruling: he keeps the rags of his trousers."
     text: |
-      Two in the morning, under a highway bridge. A Senior State Prosecutor with one shoe and gravel in her hair. Beside her, the most dangerous man in the country.
+      Blooper from the writer's bible 😅
 
-      Then two teenagers on a motorbike roll down the embankment and announce that this is their spot.
+      In an early draft, Sean came out of his first transformation with nothing on. In the next chapter he was somehow wearing trousers.
 
-      Patreon members are reading it right now, up to 15 chapters ahead of the free release. Link in bio.
+      The bible now has an official ruling: after a transformation he's bare-chested, in the rags of his trousers. Every time. You're welcome.
 
-      #aswangoperatives #patreon #earlyaccess #webserial #webnovel #supernaturalthriller #militaryfiction #filipinofiction #bookstagram #pinoyauthor
+      What's the best continuity error you've caught in a book? 👇
+
+      #aswangoperatives #writingcommunity #amwriting #bloopers #writerslife #webserial #webnovel #royalroad #scribblehub #pinoyauthor #supernaturalthriller
     overrides:
       facebook:
         text: |
-          Two in the morning, under a highway bridge. A Senior State Prosecutor with one shoe and gravel in her hair. Beside her, the most dangerous man in the country.
+          Blooper from the writer's bible 😅
 
-          Then two teenagers on a motorbike roll down the embankment and announce that this is their spot.
+          In an early draft, Sean came out of his first transformation with nothing on. In the next chapter he was somehow wearing trousers.
 
-          Patreon members are reading it right now, up to 15 chapters ahead of the free release:
-          https://www.patreon.com/collection/2463113
+          The bible now has an official ruling: after a transformation he's bare-chested, in the rags of his trousers. Every time. You're welcome.
+
+          What's the best continuity error you've caught in a book? 👇
+
+          Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
 
   - id: d07-clucky
     draft: true
-    at: "2026-12-13 19:00"
+    at: "2026-12-09 07:00"
     image: media/d07-clucky.jpg
     alt: "Quote card from Chapter 19: He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it."
     text: |
@@ -218,10 +224,9 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
-  # ── Week 2 ──────────────────────────────────────────────────────────
   - id: d08-do-not-open-it
     draft: true
-    at: "2026-12-14 19:00"
+    at: "2026-12-10 07:00"
     image: media/d08-do-not-open-it.jpg
     alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
     text: |
@@ -251,3 +256,1709 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
           🔓 Up to 15 chapters ahead on Patreon: https://www.patreon.com/collection/2463113
+
+  # >>> chapter announcements (generated by promo/releases.py; edit there, not here)
+  - id: rel-ch044-under-the-bridge
+    draft: true
+    at: "2026-12-03 21:00"
+    image: media/ch044-under-the-bridge.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 44, Under the Bridge, now live."
+    text: |
+      📖 Chapter 44: Under the Bridge is live!
+
+      Two in the morning, under a highway bridge. A prosecutor with one shoe, and a teenage couple who say it's their spot.
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 59.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 44: Under the Bridge is live!
+
+          Two in the morning, under a highway bridge. A prosecutor with one shoe, and a teenage couple who say it's their spot.
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 59: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch045-backwards
+    draft: true
+    at: "2026-12-04 21:00"
+    image: media/ch045-backwards.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 45, Backwards, now live."
+    text: |
+      📖 Chapter 45: Backwards is live!
+
+      The dogs at the rest house are walking backwards.
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 60.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 45: Backwards is live!
+
+          The dogs at the rest house are walking backwards.
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 60: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch046-crescent
+    draft: true
+    at: "2026-12-05 21:00"
+    image: media/ch046-crescent.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 46, Crescent, now live."
+    text: |
+      📖 Chapter 46: Crescent is live!
+
+      Sixteen of them, standing on a roof like a wedding party waiting for the photographer.
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 61.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 46: Crescent is live!
+
+          Sixteen of them, standing on a roof like a wedding party waiting for the photographer.
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 61: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch047-yellow-bulb
+    draft: true
+    at: "2026-12-06 21:00"
+    image: media/ch047-yellow-bulb.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 47, Yellow Bulb, now live."
+    text: |
+      📖 Chapter 47: Yellow Bulb is live!
+
+      Presidents don't say please. This one did.
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 62.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 47: Yellow Bulb is live!
+
+          Presidents don't say please. This one did.
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 62: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch048-silver
+    draft: true
+    at: "2026-12-07 21:00"
+    image: media/ch048-silver.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 48, Silver, now live."
+    text: |
+      📖 Chapter 48: Silver is live!
+
+      Twenty-seven rounds. It's about enough.
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 63.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 48: Silver is live!
+
+          Twenty-seven rounds. It's about enough.
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 63: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch049-seven
+    draft: true
+    at: "2026-12-08 21:00"
+    image: media/ch049-seven.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 49, Seven, now live."
+    text: |
+      📖 Chapter 49: Seven is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 64.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 49: Seven is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 64: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch050-companion
+    draft: true
+    at: "2026-12-09 21:00"
+    image: media/ch050-companion.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 50, Companion, now live."
+    text: |
+      📖 Chapter 50: Companion is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 65.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 50: Companion is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 65: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch051-lola
+    draft: true
+    at: "2026-12-10 21:00"
+    image: media/ch051-lola.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 51, Lola, now live."
+    text: |
+      📖 Chapter 51: Lola is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 66.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 51: Lola is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 66: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch052-boss
+    draft: true
+    at: "2026-12-11 21:00"
+    image: media/ch052-boss.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 52, Boss, now live."
+    text: |
+      📖 Chapter 52: Boss is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 67.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 52: Boss is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 67: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch053-skyflakes
+    draft: true
+    at: "2026-12-12 21:00"
+    image: media/ch053-skyflakes.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 53, Skyflakes, now live."
+    text: |
+      📖 Chapter 53: Skyflakes is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 68.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 53: Skyflakes is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 68: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch054-plausible-deniability
+    draft: true
+    at: "2026-12-13 21:00"
+    image: media/ch054-plausible-deniability.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 54, Plausible Deniability, now live."
+    text: |
+      📖 Chapter 54: Plausible Deniability is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 69.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 54: Plausible Deniability is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 69: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch055-dead-air
+    draft: true
+    at: "2026-12-14 21:00"
+    image: media/ch055-dead-air.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 55, Dead Air, now live."
+    text: |
+      📖 Chapter 55: Dead Air is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 70.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 55: Dead Air is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 70: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch056-aling-lerona
+    draft: true
+    at: "2026-12-15 21:00"
+    image: media/ch056-aling-lerona.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 56, Aling Lerona, now live."
+    text: |
+      📖 Chapter 56: Aling Lerona is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 71.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 56: Aling Lerona is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 71: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch057-babaylan
+    draft: true
+    at: "2026-12-16 21:00"
+    image: media/ch057-babaylan.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 57, Babaylan, now live."
+    text: |
+      📖 Chapter 57: Babaylan is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 72.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 57: Babaylan is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 72: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch058-kandili
+    draft: true
+    at: "2026-12-17 21:00"
+    image: media/ch058-kandili.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 58, Kandili, now live."
+    text: |
+      📖 Chapter 58: Kandili is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 73.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 58: Kandili is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 73: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch059-smoke
+    draft: true
+    at: "2026-12-18 21:00"
+    image: media/ch059-smoke.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 59, Smoke, now live."
+    text: |
+      📖 Chapter 59: Smoke is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 74.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 59: Smoke is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 74: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch060-the-compass
+    draft: true
+    at: "2026-12-19 21:00"
+    image: media/ch060-the-compass.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 60, The Compass, now live."
+    text: |
+      📖 Chapter 60: The Compass is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 75.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 60: The Compass is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 75: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch061-the-offer
+    draft: true
+    at: "2026-12-20 21:00"
+    image: media/ch061-the-offer.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 61, The Offer, now live."
+    text: |
+      📖 Chapter 61: The Offer is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 76.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 61: The Offer is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 76: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch062-one-term
+    draft: true
+    at: "2026-12-21 21:00"
+    image: media/ch062-one-term.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 62, One Term, now live."
+    text: |
+      📖 Chapter 62: One Term is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 77.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 62: One Term is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 77: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch063-battle-of-mactan
+    draft: true
+    at: "2026-12-22 21:00"
+    image: media/ch063-battle-of-mactan.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 63, Battle of Mactan, now live."
+    text: |
+      📖 Chapter 63: Battle of Mactan is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 78.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 63: Battle of Mactan is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 78: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch064-haring-aswang
+    draft: true
+    at: "2026-12-23 21:00"
+    image: media/ch064-haring-aswang.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 64, Haring Aswang, now live."
+    text: |
+      📖 Chapter 64: Haring Aswang is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 79.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 64: Haring Aswang is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 79: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch065-mutya-ng-datu
+    draft: true
+    at: "2026-12-24 21:00"
+    image: media/ch065-mutya-ng-datu.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 65, Mutya ng Datu, now live."
+    text: |
+      📖 Chapter 65: Mutya ng Datu is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 80.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 65: Mutya ng Datu is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 80: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch066-seeds-and-sigils
+    draft: true
+    at: "2026-12-25 21:00"
+    image: media/ch066-seeds-and-sigils.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 66, Seeds and Sigils, now live."
+    text: |
+      📖 Chapter 66: Seeds and Sigils is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 81.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 66: Seeds and Sigils is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 81: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch067-long-time-no-see
+    draft: true
+    at: "2026-12-26 21:00"
+    image: media/ch067-long-time-no-see.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 67, Long Time No See, now live."
+    text: |
+      📖 Chapter 67: Long Time No See is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 82.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 67: Long Time No See is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 82: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch068-arturo
+    draft: true
+    at: "2026-12-27 21:00"
+    image: media/ch068-arturo.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 68, Arturo, now live."
+    text: |
+      📖 Chapter 68: Arturo is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 83.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 68: Arturo is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 83: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch069-rony-s-pot
+    draft: true
+    at: "2026-12-28 21:00"
+    image: media/ch069-rony-s-pot.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 69, Rony's Pot, now live."
+    text: |
+      📖 Chapter 69: Rony's Pot is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 84.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 69: Rony's Pot is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 84: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch070-glutton
+    draft: true
+    at: "2026-12-29 21:00"
+    image: media/ch070-glutton.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 70, Glutton, now live."
+    text: |
+      📖 Chapter 70: Glutton is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 85.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 70: Glutton is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 85: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch071-redacted
+    draft: true
+    at: "2026-12-30 21:00"
+    image: media/ch071-redacted.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 71, Redacted, now live."
+    text: |
+      📖 Chapter 71: Redacted is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 86.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 71: Redacted is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 86: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch072-go-home
+    draft: true
+    at: "2026-12-31 21:00"
+    image: media/ch072-go-home.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 72, Go Home, now live."
+    text: |
+      📖 Chapter 72: Go Home is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 87.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 72: Go Home is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 87: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch073-mr-president
+    draft: true
+    at: "2027-01-01 21:00"
+    image: media/ch073-mr-president.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 73, Mr. President, now live."
+    text: |
+      📖 Chapter 73: Mr. President is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 88.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 73: Mr. President is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 88: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch074-the-eighteen
+    draft: true
+    at: "2027-01-02 21:00"
+    image: media/ch074-the-eighteen.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 74, The Eighteen, now live."
+    text: |
+      📖 Chapter 74: The Eighteen is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 89.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 74: The Eighteen is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 89: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch075-the-same-question
+    draft: true
+    at: "2027-01-03 21:00"
+    image: media/ch075-the-same-question.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 75, The Same Question, now live."
+    text: |
+      📖 Chapter 75: The Same Question is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 90.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 75: The Same Question is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 90: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch076-lin-aw
+    draft: true
+    at: "2027-01-04 21:00"
+    image: media/ch076-lin-aw.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 76, Lin-aw, now live."
+    text: |
+      📖 Chapter 76: Lin-aw is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 91.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 76: Lin-aw is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 91: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch077-now-i-ll-work
+    draft: true
+    at: "2027-01-05 21:00"
+    image: media/ch077-now-i-ll-work.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 77, Now I'll Work, now live."
+    text: |
+      📖 Chapter 77: Now I'll Work is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 92.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 77: Now I'll Work is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 92: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch078-nine-minutes
+    draft: true
+    at: "2027-01-06 21:00"
+    image: media/ch078-nine-minutes.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 78, Nine Minutes, now live."
+    text: |
+      📖 Chapter 78: Nine Minutes is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 93.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 78: Nine Minutes is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 93: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch079-annex-c
+    draft: true
+    at: "2027-01-07 21:00"
+    image: media/ch079-annex-c.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 79, Annex C, now live."
+    text: |
+      📖 Chapter 79: Annex C is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 94.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 79: Annex C is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 94: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch080-lalamove
+    draft: true
+    at: "2027-01-08 21:00"
+    image: media/ch080-lalamove.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 80, Lalamove, now live."
+    text: |
+      📖 Chapter 80: Lalamove is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 95.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 80: Lalamove is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 95: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch081-minimum-order
+    draft: true
+    at: "2027-01-09 21:00"
+    image: media/ch081-minimum-order.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 81, Minimum Order, now live."
+    text: |
+      📖 Chapter 81: Minimum Order is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 96.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 81: Minimum Order is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 96: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch082-t-l
+    draft: true
+    at: "2027-01-10 21:00"
+    image: media/ch082-t-l.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 82, T.L., now live."
+    text: |
+      📖 Chapter 82: T.L. is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 97.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 82: T.L. is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 97: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch083-siopao
+    draft: true
+    at: "2027-01-11 21:00"
+    image: media/ch083-siopao.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 83, Siopao, now live."
+    text: |
+      📖 Chapter 83: Siopao is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 98.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 83: Siopao is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 98: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch084-blessing
+    draft: true
+    at: "2027-01-12 21:00"
+    image: media/ch084-blessing.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 84, Blessing, now live."
+    text: |
+      📖 Chapter 84: Blessing is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 99.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 84: Blessing is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 99: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch085-wake
+    draft: true
+    at: "2027-01-13 21:00"
+    image: media/ch085-wake.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 85, Wake, now live."
+    text: |
+      📖 Chapter 85: Wake is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 100.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 85: Wake is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 100: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch086-capiz
+    draft: true
+    at: "2027-01-14 21:00"
+    image: media/ch086-capiz.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 86, Capiz, now live."
+    text: |
+      📖 Chapter 86: Capiz is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 101.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 86: Capiz is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 101: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch087-ayala-avenue
+    draft: true
+    at: "2027-01-15 21:00"
+    image: media/ch087-ayala-avenue.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 87, Ayala Avenue, now live."
+    text: |
+      📖 Chapter 87: Ayala Avenue is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 102.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 87: Ayala Avenue is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 102: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch088-receipt
+    draft: true
+    at: "2027-01-16 21:00"
+    image: media/ch088-receipt.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 88, Receipt, now live."
+    text: |
+      📖 Chapter 88: Receipt is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 103.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 88: Receipt is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 103: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch089-third-pot
+    draft: true
+    at: "2027-01-17 21:00"
+    image: media/ch089-third-pot.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 89, Third Pot, now live."
+    text: |
+      📖 Chapter 89: Third Pot is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 104.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 89: Third Pot is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 104: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch090-helmet-rice
+    draft: true
+    at: "2027-01-18 21:00"
+    image: media/ch090-helmet-rice.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 90, Helmet Rice, now live."
+    text: |
+      📖 Chapter 90: Helmet Rice is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 105.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 90: Helmet Rice is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 105: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch091-undertow
+    draft: true
+    at: "2027-01-19 21:00"
+    image: media/ch091-undertow.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 91, Undertow, now live."
+    text: |
+      📖 Chapter 91: Undertow is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 106.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 91: Undertow is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 106: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch092-warm-for-twelve-hours
+    draft: true
+    at: "2027-01-20 21:00"
+    image: media/ch092-warm-for-twelve-hours.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 92, Warm for Twelve Hours, now live."
+    text: |
+      📖 Chapter 92: Warm for Twelve Hours is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon is up to Chapter 107.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 92: Warm for Twelve Hours is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon is up to Chapter 107: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch093-boots
+    draft: true
+    at: "2027-01-21 21:00"
+    image: media/ch093-boots.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 93, Boots, now live."
+    text: |
+      📖 Chapter 93: Boots is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 93: Boots is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch094-the-free-sticker
+    draft: true
+    at: "2027-01-22 21:00"
+    image: media/ch094-the-free-sticker.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 94, The Free Sticker, now live."
+    text: |
+      📖 Chapter 94: The Free Sticker is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 94: The Free Sticker is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch095-the-dentist
+    draft: true
+    at: "2027-01-23 21:00"
+    image: media/ch095-the-dentist.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 95, The Dentist, now live."
+    text: |
+      📖 Chapter 95: The Dentist is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 95: The Dentist is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch096-the-count
+    draft: true
+    at: "2027-01-24 21:00"
+    image: media/ch096-the-count.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 96, The Count, now live."
+    text: |
+      📖 Chapter 96: The Count is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 96: The Count is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch097-fifteen-minutes
+    draft: true
+    at: "2027-01-25 21:00"
+    image: media/ch097-fifteen-minutes.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 97, Fifteen Minutes, now live."
+    text: |
+      📖 Chapter 97: Fifteen Minutes is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 97: Fifteen Minutes is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch098-late-already
+    draft: true
+    at: "2027-01-26 21:00"
+    image: media/ch098-late-already.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 98, Late Already, now live."
+    text: |
+      📖 Chapter 98: Late Already is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 98: Late Already is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch099-hold
+    draft: true
+    at: "2027-01-27 21:00"
+    image: media/ch099-hold.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 99, Hold, now live."
+    text: |
+      📖 Chapter 99: Hold is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 99: Hold is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch100-sailmaker-s-stitch
+    draft: true
+    at: "2027-01-28 21:00"
+    image: media/ch100-sailmaker-s-stitch.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 100, Sailmaker's Stitch, now live."
+    text: |
+      📖 Chapter 100: Sailmaker's Stitch is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 100: Sailmaker's Stitch is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch101-spit
+    draft: true
+    at: "2027-01-29 21:00"
+    image: media/ch101-spit.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 101, Spit, now live."
+    text: |
+      📖 Chapter 101: Spit is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 101: Spit is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch102-an-incident
+    draft: true
+    at: "2027-01-30 21:00"
+    image: media/ch102-an-incident.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 102, An Incident, now live."
+    text: |
+      📖 Chapter 102: An Incident is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 102: An Incident is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch103-for-his-pen
+    draft: true
+    at: "2027-01-31 21:00"
+    image: media/ch103-for-his-pen.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 103, For His Pen, now live."
+    text: |
+      📖 Chapter 103: For His Pen is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 103: For His Pen is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch104-reads-both
+    draft: true
+    at: "2027-02-01 21:00"
+    image: media/ch104-reads-both.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 104, Reads Both, now live."
+    text: |
+      📖 Chapter 104: Reads Both is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 104: Reads Both is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch105-tea
+    draft: true
+    at: "2027-02-02 21:00"
+    image: media/ch105-tea.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 105, Tea, now live."
+    text: |
+      📖 Chapter 105: Tea is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 105: Tea is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch106-out-of-nothing
+    draft: true
+    at: "2027-02-03 21:00"
+    image: media/ch106-out-of-nothing.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 106, Out of Nothing, now live."
+    text: |
+      📖 Chapter 106: Out of Nothing is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 106: Out of Nothing is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch107-always-sir
+    draft: true
+    at: "2027-02-04 21:00"
+    image: media/ch107-always-sir.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 107, Always, Sir, now live."
+    text: |
+      📖 Chapter 107: Always, Sir is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio). Can't wait? Patreon has all 108 chapters.
+
+      New chapter every day at 9 PM (GMT+3).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 Chapter 107: Always, Sir is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+          Can't wait? Patreon has all 108 chapters: https://www.patreon.com/collection/2463113
+
+          New chapter every day at 9 PM (GMT+3).
+
+  - id: rel-ch108-boiled-dry
+    draft: true
+    at: "2027-02-05 21:00"
+    image: media/ch108-boiled-dry.jpg
+    alt: "Aswang Operatives new chapter card: Chapter 108, Boiled Dry, now live."
+    text: |
+      📖 The final chapter. Chapter 108: Boiled Dry is live!
+
+      Read free on Royal Road and Scribble Hub (link in bio).
+
+      #aswangoperatives #newchapter #webserial #webnovel #royalroad #scribblehub #serialfiction #supernaturalthriller #militaryfiction #filipinofiction #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          📖 The final chapter. Chapter 108: Boiled Dry is live!
+
+          Read free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+  # <<< chapter announcements

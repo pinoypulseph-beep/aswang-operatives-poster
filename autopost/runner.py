@@ -46,7 +46,11 @@ def _fmt(issue: Issue) -> str:
 
 def validate(project: Project, now: datetime) -> int:
     errors, warnings = find_issues(project)
-    log.info(f"{len(project.posts)} post(s) in content/posts.yml (times in {project.config.timezone.key})\n")
+    offset = now.astimezone(project.config.timezone).strftime("%z")
+    log.info(
+        f"{len(project.posts)} post(s) in content/posts.yml "
+        f"(times in {project.config.timezone.key}, UTC{offset[:3]}:{offset[3:]})\n"
+    )
     for post in sorted(project.posts, key=lambda p: p.at):
         done = [n for n in project.targets(post) if project.log.get(post.id, n)]
         todo = [n for n in project.targets(post) if n not in done and project.render(post, n)]

@@ -284,7 +284,27 @@ def cover_card(card: dict, series: dict, seed: int) -> Image.Image:
     return img
 
 
-RENDERERS = {"quote": quote_card, "hook": hook_card, "dossier": dossier_card, "cover": cover_card}
+def release_card(card: dict, series: dict, seed: int) -> Image.Image:
+    """New-chapter announcement: big chapter number, title, NOW LIVE."""
+    img = background(seed, glow=(90, 8, 8))
+    d = ImageDraw.Draw(img)
+    corner_ticks(d)
+    kicker(d, card.get("kicker", "New chapter"))
+    tracked(d, (MARGIN, 230), "CHAPTER", font("sans", 46, 500), DIM, tracking=0.3)
+    num = font("sans", 380, 700)
+    d.text((MARGIN - 14, 250), str(card["chapter"]), font=num, fill=INK)
+    bottom = d.textbbox((MARGIN - 14, 250), str(card["chapter"]), font=num)[3]
+    tf, tlines, tsize = fit(card["title"], "serif", 92, 52, W - 2 * MARGIN, 230, 1.15, weight=500)
+    y = draw_lines(d, tlines, tf, MARGIN, bottom + 36, tsize, 1.15, INK)
+    d.rectangle([MARGIN, y + 26, MARGIN + 120, y + 34], fill=RED)
+    tracked(d, (MARGIN, y + 62), card.get("status", "Now live").upper(), font("sans", 54, 600), RED, tracking=0.12)
+    if card.get("note"):
+        tracked(d, (MARGIN, y + 140), card["note"].upper(), font("sans", 28, 400), DIM, tracking=0.14)
+    footer(img, d, card, series)
+    return img
+
+
+RENDERERS = {"quote": quote_card, "hook": hook_card, "dossier": dossier_card, "cover": cover_card, "release": release_card}
 
 
 def main() -> None:

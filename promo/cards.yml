@@ -45,12 +45,11 @@ cards:
     quote: "“Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa?”\n“You.”"
     by: "The President & his Executive Secretary"
 
-  - name: d06-we-were-here-first
-    type: quote
-    kicker: "Patreon early access · Chapter 44"
-    quote: "We were here first."
-    by: "Prosecutor Carmela Dizon"
-    footer: ["Read ahead on Patreon", "Up to 15 chapters early"]
+  - name: d06-blooper-trousers
+    type: hook
+    kicker: "Blooper · From the writer's bible"
+    headline: "Continuity error."
+    body: "Draft one: Sean comes out of his first transformation with nothing on. Next chapter, he's in trousers. Official ruling: he keeps the rags of his trousers."
 
   - name: d07-clucky
     type: quote

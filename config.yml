@@ -1,7 +1,7 @@
 # Times in content/posts.yml are read in this timezone.
 # Use a name from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 # e.g. America/New_York, Europe/London, Asia/Singapore
-timezone: Asia/Manila
+timezone: Etc/GMT-3   # = GMT+3 (this naming flips the sign). 9 PM here is 2 AM in Manila
 
 # Where posts go when a post doesn't list its own `platforms:`.
 # Choose from: x, bluesky, facebook, instagram, threads, linkedin

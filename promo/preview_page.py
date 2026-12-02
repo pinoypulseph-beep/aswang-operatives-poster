@@ -26,9 +26,13 @@ def main() -> None:
     ap.add_argument("out", type=Path)
     ap.add_argument("--prefix", default="")
     ap.add_argument("--title", default="Draft posts")
+    ap.add_argument("--from", dest="start", default="", help="only posts at or after YYYY-MM-DD")
+    ap.add_argument("--to", dest="end", default="", help="only posts before YYYY-MM-DD")
     a = ap.parse_args()
 
     posts = [p for p in yaml.safe_load(a.posts.read_text())["posts"] if p["id"].startswith(a.prefix)]
+    posts = [p for p in posts if (not a.start or p["at"] >= a.start) and (not a.end or p["at"] < a.end)]
+    posts.sort(key=lambda p: p["at"])
     items = []
     for p in posts:
         img = base64.b64encode((a.content / p["image"]).read_bytes()).decode() if p.get("image") else ""
