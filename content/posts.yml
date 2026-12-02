@@ -1,0 +1,38 @@
+# Your post queue. The workflow checks every hour and publishes any post whose
+# time has passed. Each post goes out once per platform; content/posted.json
+# keeps track (don't edit that file by hand unless you mean to re-post).
+#
+# Fields:
+#   id         required, unique, never reuse one (it's how reposts are prevented)
+#   at         required, "YYYY-MM-DD HH:MM" in the timezone from config.yml
+#   text       the post text
+#   image      optional, path inside content/, e.g. media/launch.jpg
+#   alt        optional, image description for screen readers
+#   platforms  optional, overrides default_platforms, e.g. [x, linkedin]
+#   overrides  optional, per-platform changes: text, image, alt, or skip: true
+#   draft      optional, true = never post (handy while writing)
+#
+# Run `python -m autopost validate` (or push and see the "Check posts" workflow)
+# to catch mistakes like posts that are too long for a platform.
+
+posts:
+  - id: example-hello
+    draft: true            # remove this line to let it post
+    at: "2026-12-10 09:00"
+    text: |
+      Hello from our new account! We'll be sharing updates here every week.
+      https://example.com
+
+  - id: example-with-image
+    draft: true
+    at: "2026-12-11 12:30"
+    platforms: [x, bluesky, linkedin]
+    text: |
+      Something new is coming. Here's a sneak peek 👀 #launch
+    image: media/sneak-peek.jpg
+    alt: A blurred photo of the new product on a desk
+    overrides:
+      linkedin:
+        text: |
+          We've spent the last six months building something for small teams,
+          and we're almost ready to share it. More details next week.

@@ -1,0 +1,20 @@
+# Times in content/posts.yml are read in this timezone.
+# Use a name from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+# e.g. America/New_York, Europe/London, Asia/Singapore
+timezone: UTC
+
+# Where posts go when a post doesn't list its own `platforms:`.
+# Choose from: x, bluesky, facebook, instagram, threads, linkedin
+# Only list platforms you've added secrets for (see README).
+default_platforms: []
+
+# If a post is more than this many hours overdue (say the workflow was off,
+# or credentials were broken), it is skipped instead of going out late.
+max_late_hours: 24
+
+# Instagram and Threads download images from a public URL. If this repo is
+# public, nothing is needed: images are served from raw.githubusercontent.com.
+# If it's private, upload content/ somewhere public and put its base URL here,
+# e.g. https://cdn.example.com/social  (then content/media/a.jpg must be at
+# https://cdn.example.com/social/media/a.jpg)
+media_base_url:
