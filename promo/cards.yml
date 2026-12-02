@@ -1,0 +1,43 @@
+series:
+  title: "Aswang Operatives"
+  tagline: ["A Filipino military", "supernatural thriller"]
+  footer: ["Read free on Royal Road", "& Scribble Hub"]
+
+cards:
+  - name: w1-1-cover
+    type: cover
+    line1: "Three volumes · Fully written"
+    line2: "Read free on Royal Road & Scribble Hub"
+
+  - name: w1-2-do-not-open-it
+    type: hook
+    kicker: "0652H · Tapaz, Capiz"
+    headline: "Do not open it."
+    body: "Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
+
+  - name: w1-3-before-dark
+    type: quote
+    kicker: "Chapter 1 · Sign"
+    quote: "You should leave before dark, Lieutenant. It doesn't like being counted."
+    by: "Ka Toto"
+
+  - name: w1-4-tatang
+    type: dossier
+    kicker: "Personnel file · Shadow Team"
+    person: "Joe Guerra"
+    aka: "Master Sergeant · \"Tatang\""
+    fields:
+      - [Call sign, Shadow Two]
+      - [Age, "58"]
+      - [Unit, REDACTED]
+      - [Carries, "Old compass, 1 cigarette"]
+      - [Last smoked, 19 years ago]
+    notes: "Trusts his compass over any GPS, and the birds over any thermal scope. Hasn't smoked in nineteen years. Never goes anywhere without a cigarette."
+    quote: "In my day, they at least told you why you were dying."
+    stamp: "Does not exist"
+
+  - name: w2-1-balete
+    type: quote
+    kicker: "Philippine folklore · The balete"
+    quote: "Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night."
+    by: "Chapter 4 · Root"
