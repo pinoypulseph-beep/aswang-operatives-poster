@@ -16,25 +16,131 @@
 # to catch mistakes like posts that are too long for a platform.
 
 posts:
-  - id: example-photo-post
-    draft: true            # remove this line to let it post
-    at: "2026-12-10 18:00"
-    text: |
-      Our new winter menu is here! ☕ Come by this weekend and try the
-      cinnamon latte. Link in bio.
+  # ── Week 1 ─────────────────────────────────────────────────────────────
+  # Placeholders to replace before going live: [TITLE] and the [... LINK]s.
+  # Times assume your timezone is set in config.yml (it's UTC until you change it).
 
-      #coffee #wintermenu #smallbusiness
-    image: media/example.jpg
-    alt: Placeholder image (replace with your own photo)
-    overrides:
-      facebook:             # Facebook gets a clickable link instead of "link in bio"
-        text: |
-          Our new winter menu is here! Come by this weekend and try the cinnamon latte.
-          Full menu: https://example.com/menu
-
-  - id: example-facebook-only
+  - id: w1-1-do-not-open-it
     draft: true
-    at: "2026-12-12 09:00"
-    platforms: [facebook]   # Instagram needs a photo, so text-only posts go to Facebook only
+    at: "2026-12-07 19:00"
+    image: media/w1-1-do-not-open-it.jpg
+    alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
     text: |
-      Holiday hours: we're open 8am to 4pm on Dec 24 and closed on Dec 25.
+      Seven Scout Rangers. Officially, they don't exist.
+
+      Their orders came from the President himself: bring back a rebel commander alive from the mountains of Capiz, the aswang capital of the Philippines. They got him.
+
+      Then the radio crackled again. A sealed iron crate, nine kilometers southeast. The six men who carried it there stopped answering nine days ago.
+
+      "Do not open it."
+
+      [TITLE] is a military horror web serial rooted in Filipino folklore. Three volumes, fully written. Start free from Chapter 1, link in bio.
+
+      #aswang #filipinofolklore #philippinemythology #militaryfiction #horrorfiction #webserial #webnovel #royalroad #scribblehub #wattpad #darkfantasy #bookstagram #pinoyauthor #serialfiction #readersofinstagram
+    overrides:
+      facebook:
+        text: |
+          Seven Scout Rangers. Officially, they don't exist.
+
+          Their orders came from the President himself: bring back a rebel commander alive from the mountains of Capiz, the aswang capital of the Philippines. They got him.
+
+          Then the radio crackled again. A sealed iron crate, nine kilometers southeast. The six men who carried it there stopped answering nine days ago.
+
+          "Do not open it."
+
+          [TITLE] is a military horror web serial rooted in Filipino folklore. Three volumes, fully written.
+
+          📖 Read free from Chapter 1
+          Royal Road: [ROYAL ROAD LINK]
+          Scribble Hub: [SCRIBBLE HUB LINK]
+          🔓 Up to 15 chapters ahead on Patreon: [PATREON LINK]
+
+  - id: w1-2-before-dark
+    draft: true
+    at: "2026-12-09 19:00"
+    image: media/w1-2-before-dark.jpg
+    alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
+    text: |
+      For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
+
+      Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
+
+      "I never said I was the only one waiting."
+
+      Chapter 1 of [TITLE] is free to read. Link in bio.
+
+      #aswang #filipinohorror #horrorbooks #militaryfiction #webserial #webnovel #royalroad #scribblehub #booksofinstagram #darkfiction #folkhorror #pinoyauthor #serialfiction #bookquotes
+    overrides:
+      facebook:
+        text: |
+          For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
+
+          Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
+
+          "I never said I was the only one waiting."
+
+          Chapter 1 is free:
+          Royal Road: [ROYAL ROAD LINK]
+          Scribble Hub: [SCRIBBLE HUB LINK]
+
+  - id: w1-3-tatang
+    draft: true
+    at: "2026-12-11 19:00"
+    image: media/w1-3-tatang.jpg
+    alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
+    text: |
+      Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+      He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+      He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+      Who's your favorite grizzled sergeant in fiction? Tell us below 👇
+
+      Read [TITLE] free, link in bio.
+
+      #characterintroduction #militaryfiction #aswang #filipinofolklore #webserial #webnovel #royalroad #scribblehub #bookstagram #horrorfiction #pinoyauthor #ocs #serialfiction
+    overrides:
+      facebook:
+        text: |
+          Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+          He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+          He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+          Who's your favorite grizzled sergeant in fiction? 👇
+
+          Read free: [ROYAL ROAD LINK]
+
+  - id: w1-4-balete
+    draft: true
+    at: "2026-12-13 19:00"
+    image: media/w1-4-balete.jpg
+    alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
+    text: |
+      In Philippine folklore, the balete tree is a door.
+
+      It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
+
+      Children are told to leave a coin when they pass one, and never to pass one at night.
+
+      In Chapter 4 of [TITLE], seven Scout Rangers find what's been hidden under one.
+
+      Did your lola have a balete story? Share it below 👇
+
+      #balete #filipinofolklore #philippinemythology #aswang #folkhorror #filipinohorror #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #mythology #horrorfiction
+    overrides:
+      facebook:
+        text: |
+          In Philippine folklore, the balete tree is a door.
+
+          It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
+
+          Children are told to leave a coin when they pass one, and never to pass one at night.
+
+          In Chapter 4 of [TITLE], seven Scout Rangers find what's been hidden under one.
+
+          Did your lola have a balete story? Share it below 👇
+
+          Start from Chapter 1: [ROYAL ROAD LINK]
