@@ -3,25 +3,16 @@ series:
   tagline: ["A Filipino military", "supernatural thriller"]
   footer: ["Read free on Royal Road", "& Scribble Hub"]
 
+# Daily rotation: Mon hook · Tue character · Wed folklore · Thu quote ·
+#                 Fri funny side · Sat Patreon / new chapters · Sun heart
+
 cards:
-  - name: w1-1-cover
+  - name: d01-cover
     type: cover
     line1: "Three volumes · Fully written"
     line2: "Read free on Royal Road & Scribble Hub"
 
-  - name: w1-2-do-not-open-it
-    type: hook
-    kicker: "0652H · Tapaz, Capiz"
-    headline: "Do not open it."
-    body: "Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
-
-  - name: w1-3-before-dark
-    type: quote
-    kicker: "Chapter 1 · Sign"
-    quote: "You should leave before dark, Lieutenant. It doesn't like being counted."
-    by: "Ka Toto"
-
-  - name: w1-4-tatang
+  - name: d02-tatang
     type: dossier
     kicker: "Personnel file · Shadow Team"
     person: "Joe Guerra"
@@ -36,8 +27,38 @@ cards:
     quote: "In my day, they at least told you why you were dying."
     stamp: "Does not exist"
 
-  - name: w2-1-balete
+  - name: d03-balete
     type: quote
     kicker: "Philippine folklore · The balete"
     quote: "Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night."
     by: "Chapter 4 · Root"
+
+  - name: d04-before-dark
+    type: quote
+    kicker: "Chapter 1 · Sign"
+    quote: "You should leave before dark, Lieutenant. It doesn't like being counted."
+    by: "Ka Toto"
+
+  - name: d05-on-a-level
+    type: quote
+    kicker: "Chapter 16 · Malacañang"
+    quote: "“Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa?”\n“You.”"
+    by: "The President & his Executive Secretary"
+
+  - name: d06-we-were-here-first
+    type: quote
+    kicker: "Patreon early access · Chapter 44"
+    quote: "We were here first."
+    by: "Prosecutor Carmela Dizon"
+    footer: ["Read ahead on Patreon", "Up to 15 chapters early"]
+
+  - name: d07-clucky
+    type: quote
+    kicker: "Chapter 19 · Clucky"
+    quote: "He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it."
+
+  - name: d08-do-not-open-it
+    type: hook
+    kicker: "0652H · Tapaz, Capiz"
+    headline: "Do not open it."
+    body: "Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."

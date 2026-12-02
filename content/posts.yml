@@ -16,13 +16,14 @@
 # to catch mistakes like posts that are too long for a platform.
 
 posts:
-  # ── Week 1 ─────────────────────────────────────────────────────────────
-  # Times are read in the timezone set in config.yml (UTC until you change it).
+  # Daily at 19:00 Philippine time. Rotation: Mon hook, Tue character, Wed folklore,
+  # Thu quote, Fri funny side, Sat Patreon / new chapters, Sun heart.
 
-  - id: w1-1-cover
+  # ── Week 1 ──────────────────────────────────────────────────────────
+  - id: d01-cover
     draft: true
     at: "2026-12-07 19:00"
-    image: media/w1-1-cover.jpg
+    image: media/d01-cover.jpg
     alt: "The cover of Aswang Operatives by Shadow One Actual: a soldier in a combat helmet and a clawed aswang silhouette back to back, lit red on black. Below: Three volumes, fully written. Read free on Royal Road and Scribble Hub."
     text: |
       Aswang Operatives 🩸
@@ -52,10 +53,176 @@ posts:
           Also on Wattpad: https://www.wattpad.com/story/420386415-aswang-operatives
           and Webnovel: https://www.webnovel.com/book/37496750400185305
 
-  - id: w1-2-do-not-open-it
+  - id: d02-tatang
+    draft: true
+    at: "2026-12-08 19:00"
+    image: media/d02-tatang.jpg
+    alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
+    text: |
+      Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+      He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+      He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+      Who's your favorite grizzled sergeant in fiction? Tell us below 👇
+
+      Read Aswang Operatives free, link in bio.
+
+      #aswangoperatives #characterintroduction #militaryfiction #aswang #filipinofolklore #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #serialfiction
+    overrides:
+      facebook:
+        text: |
+          Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+          He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+          He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+          Who's your favorite grizzled sergeant in fiction? 👇
+
+          Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
+
+  - id: d03-balete
     draft: true
     at: "2026-12-09 19:00"
-    image: media/w1-2-do-not-open-it.jpg
+    image: media/d03-balete.jpg
+    alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
+    text: |
+      In Philippine folklore, the balete tree is a door.
+
+      It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
+
+      Children are told to leave a coin when they pass one, and never to pass one at night.
+
+      In Chapter 4 of Aswang Operatives, seven Scout Rangers find what's been hidden under one.
+
+      Did your lola have a balete story? Share it below 👇
+
+      #aswangoperatives #balete #filipinofolklore #philippinemythology #aswang #folkhorror #filipinohorror #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #mythology
+    overrides:
+      facebook:
+        text: |
+          In Philippine folklore, the balete tree is a door.
+
+          It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
+
+          Children are told to leave a coin when they pass one, and never to pass one at night.
+
+          In Chapter 4 of Aswang Operatives, seven Scout Rangers find what's been hidden under one.
+
+          Did your lola have a balete story? Share it below 👇
+
+          Start from Chapter 1: https://www.royalroad.com/fiction/201605/aswang-operatives
+
+  - id: d04-before-dark
+    draft: true
+    at: "2026-12-10 19:00"
+    image: media/d04-before-dark.jpg
+    alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
+    text: |
+      For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
+
+      Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
+
+      "I never said I was the only one waiting."
+
+      Chapter 1 of Aswang Operatives is free to read. Link in bio.
+
+      #aswangoperatives #aswang #filipinohorror #folkhorror #militaryfiction #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #booksofinstagram #bookquotes #pinoyauthor #serialfiction
+    overrides:
+      facebook:
+        text: |
+          For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
+
+          Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
+
+          "I never said I was the only one waiting."
+
+          Chapter 1 is free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: d05-on-a-level
+    draft: true
+    at: "2026-12-11 19:00"
+    image: media/d05-on-a-level.jpg
+    alt: "Quote card from Chapter 16: Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa? You. The President and his Executive Secretary."
+    text: |
+      Meet the President of the Philippines. (Ours. The fictional one.) 🍬
+
+      He sent seven Scout Rangers after a crate he won't explain, then took their call from the helicopter while stuck on a level of his candy phone game. His Executive Secretary, Teddy Lim, plays the hard levels for him.
+
+      Somebody has to run the country.
+
+      Aswang Operatives, Chapter 16. Read free, link in bio.
+
+      #aswangoperatives #satire #filipinofiction #militaryfiction #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #bookquotes
+    overrides:
+      facebook:
+        text: |
+          Meet the President of the Philippines. (Ours. The fictional one.) 🍬
+
+          He sent seven Scout Rangers after a crate he won't explain, then took their call from the helicopter while stuck on a level of his candy phone game. His Executive Secretary, Teddy Lim, plays the hard levels for him.
+
+          Somebody has to run the country.
+
+          Aswang Operatives, Chapter 16, free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: d06-we-were-here-first
+    draft: true
+    at: "2026-12-12 19:00"
+    image: media/d06-we-were-here-first.jpg
+    alt: "Quote card, Patreon early access, Chapter 44: We were here first. Prosecutor Carmela Dizon."
+    text: |
+      Two in the morning, under a highway bridge. A Senior State Prosecutor with one shoe and gravel in her hair. Beside her, the most dangerous man in the country.
+
+      Then two teenagers on a motorbike roll down the embankment and announce that this is their spot.
+
+      Patreon members are reading it right now, up to 15 chapters ahead of the free release. Link in bio.
+
+      #aswangoperatives #patreon #earlyaccess #webserial #webnovel #supernaturalthriller #militaryfiction #filipinofiction #bookstagram #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          Two in the morning, under a highway bridge. A Senior State Prosecutor with one shoe and gravel in her hair. Beside her, the most dangerous man in the country.
+
+          Then two teenagers on a motorbike roll down the embankment and announce that this is their spot.
+
+          Patreon members are reading it right now, up to 15 chapters ahead of the free release:
+          https://www.patreon.com/collection/2463113
+
+  - id: d07-clucky
+    draft: true
+    at: "2026-12-13 19:00"
+    image: media/d07-clucky.jpg
+    alt: "Quote card from Chapter 19: He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it."
+    text: |
+      Lisa is six. She has a doll named Janice, and a hen named Clucky with a name tag she wrote herself, a lopsided heart over the u.
+
+      Lt. Sean Robles came back from the dead hungry, and he didn't see the tag until it was too late. Then he had to tell her.
+
+      Chapters 19 and 31 of Aswang Operatives. Free on Royal Road and Scribble Hub, link in bio. 🐔
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #booklovers #pinoyauthor #foundfamily
+    overrides:
+      facebook:
+        text: |
+          Lisa is six. She has a doll named Janice, and a hen named Clucky with a name tag she wrote herself, a lopsided heart over the u.
+
+          Lt. Sean Robles came back from the dead hungry, and he didn't see the tag until it was too late. Then he had to tell her.
+
+          Chapters 19 and 31 of Aswang Operatives, free:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  # ── Week 2 ──────────────────────────────────────────────────────────
+  - id: d08-do-not-open-it
+    draft: true
+    at: "2026-12-14 19:00"
+    image: media/d08-do-not-open-it.jpg
     alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
     text: |
       Seven Scout Rangers. Officially, they don't exist.
@@ -84,95 +251,3 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
           🔓 Up to 15 chapters ahead on Patreon: https://www.patreon.com/collection/2463113
-
-  - id: w1-3-before-dark
-    draft: true
-    at: "2026-12-11 19:00"
-    image: media/w1-3-before-dark.jpg
-    alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
-    text: |
-      For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
-
-      Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
-
-      "I never said I was the only one waiting."
-
-      Chapter 1 of Aswang Operatives is free to read. Link in bio.
-
-      #aswangoperatives #aswang #filipinohorror #folkhorror #militaryfiction #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #booksofinstagram #bookquotes #pinoyauthor #serialfiction
-    overrides:
-      facebook:
-        text: |
-          For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
-
-          Now he's zip-tied beside his own cookfire, and he hasn't stopped smiling.
-
-          "I never said I was the only one waiting."
-
-          Chapter 1 is free:
-          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
-          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
-
-  - id: w1-4-tatang
-    draft: true
-    at: "2026-12-13 19:00"
-    image: media/w1-4-tatang.jpg
-    alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
-    text: |
-      Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
-
-      He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
-
-      He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
-
-      Who's your favorite grizzled sergeant in fiction? Tell us below 👇
-
-      Read Aswang Operatives free, link in bio.
-
-      #aswangoperatives #characterintroduction #militaryfiction #aswang #filipinofolklore #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #serialfiction
-    overrides:
-      facebook:
-        text: |
-          Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
-
-          He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
-
-          He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
-
-          Who's your favorite grizzled sergeant in fiction? 👇
-
-          Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
-
-  # ── Week 2 ─────────────────────────────────────────────────────────────
-
-  - id: w2-1-balete
-    draft: true
-    at: "2026-12-15 19:00"
-    image: media/w2-1-balete.jpg
-    alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
-    text: |
-      In Philippine folklore, the balete tree is a door.
-
-      It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
-
-      Children are told to leave a coin when they pass one, and never to pass one at night.
-
-      In Chapter 4 of Aswang Operatives, seven Scout Rangers find what's been hidden under one.
-
-      Did your lola have a balete story? Share it below 👇
-
-      #aswangoperatives #balete #filipinofolklore #philippinemythology #aswang #folkhorror #filipinohorror #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #mythology
-    overrides:
-      facebook:
-        text: |
-          In Philippine folklore, the balete tree is a door.
-
-          It starts as a seed a bird drops into another tree. Its roots come down and wrap the host, and the host dies. A hundred years later there's only a hollow in the middle of a living cage.
-
-          Children are told to leave a coin when they pass one, and never to pass one at night.
-
-          In Chapter 4 of Aswang Operatives, seven Scout Rangers find what's been hidden under one.
-
-          Did your lola have a balete story? Share it below 👇
-
-          Start from Chapter 1: https://www.royalroad.com/fiction/201605/aswang-operatives
