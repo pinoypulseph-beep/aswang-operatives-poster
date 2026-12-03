@@ -11,6 +11,10 @@ on:
         type: choice
         options: [check, dry-run, post, test-video]
         default: check
+      platform:
+        description: "test-video only: test just this platform, e.g. youtube (blank = all the post's platforms)"
+        type: string
+        default: ""
 
 permissions:
   contents: write # to commit content/posted.json
@@ -41,6 +45,7 @@ jobs:
       - name: Run
         env:
           MODE: ${{ github.event_name == 'schedule' && 'post' || inputs.mode }}
+          PLATFORM: ${{ inputs.platform }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
@@ -62,7 +67,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PLAYLIST_ID: ${{ vars.YOUTUBE_PLAYLIST_ID }}
-        run: python -m autopost "$MODE"
+        run: python -m autopost "$MODE" ${PLATFORM:+--platform "$PLATFORM"}
 
       - name: Save the posting log
         if: always()

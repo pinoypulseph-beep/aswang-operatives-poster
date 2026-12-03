@@ -1,4 +1,4 @@
-"""The four commands: validate, dry-run, post and check."""
+"""The commands: validate, dry-run, post, check and test-video."""
 from __future__ import annotations
 
 from collections.abc import Mapping
@@ -52,12 +52,15 @@ def validate(project: Project, now: datetime) -> int:
         f"(times in {project.config.timezone.key}, UTC{offset[:3]}:{offset[3:]})\n"
     )
     for post in sorted(project.posts, key=lambda p: p.at):
+        paused = project.config.paused_platforms
         done = [n for n in project.targets(post) if project.log.get(post.id, n)]
         todo = [n for n in project.targets(post) if n not in done and project.render(post, n)]
+        held = [n for n in todo if n in paused]
+        todo = [n for n in todo if n not in paused]
         if post.draft:
             state = "draft"
         elif not todo:
-            state = "published"
+            state = "paused" if held else "published"
         elif post.at <= now:
             state = "due now"
         else:
@@ -67,6 +70,8 @@ def validate(project: Project, now: datetime) -> int:
             parts.append("done: " + ", ".join(done))
         if todo:
             parts.append("to do: " + ", ".join(todo))
+        if held:
+            parts.append("paused: " + ", ".join(held))
         log.info(f"  {project.local_time(post.at):<22} {state:<10} {post.id:<28} {' | '.join(parts)}")
     log.info("")
     for w in warnings:
@@ -89,7 +94,9 @@ def _due(project: Project, now: datetime) -> list[tuple[Post, str]]:
         pending = [
             name
             for name in project.targets(post)
-            if not project.log.get(post.id, name) and project.render(post, name) is not None
+            if name not in project.config.paused_platforms
+            and not project.log.get(post.id, name)
+            and project.render(post, name) is not None
         ]
         if pending and now - post.at > late:
             log.warning(
@@ -156,6 +163,9 @@ def check(project: Project, env: Mapping[str, str]) -> int:
         used.update(project.targets(post))
     failures = 0
     for name, cls in REGISTRY.items():
+        if name in project.config.paused_platforms:
+            log.info(f"-  {cls.label}: paused in config.yml, not contacted")
+            continue
         missing = cls.missing_env(env)
         if missing:
             partly = len(missing) < len(cls.required_env)
@@ -175,8 +185,9 @@ def check(project: Project, env: Mapping[str, str]) -> int:
     return 1 if failures else 0
 
 
-def test_video(project: Project, env: Mapping[str, str], post_id: str | None = None) -> int:
-    """Upload the next video post to each video platform without publishing it."""
+def test_video(project: Project, env: Mapping[str, str], post_id: str | None = None,
+               platform: str | None = None) -> int:
+    """Upload the next video post to each video platform (or just `platform`) without publishing it."""
     posts = [p for p in sorted(project.posts, key=lambda p: p.at) if p.video and (post_id in (None, p.id))]
     upcoming = [p for p in posts if any(not project.log.get(p.id, n) for n in project.targets(p))] or posts
     if not upcoming:
@@ -184,8 +195,12 @@ def test_video(project: Project, env: Mapping[str, str], post_id: str | None = N
         return 1
     post = upcoming[0]
     log.info(f"Testing '{post.id}' ({post.video}) without publishing it:")
+    if platform and platform not in REGISTRY:
+        log.error(f"unknown platform '{platform}' (choose from {', '.join(REGISTRY)})")
+        return 1
+    names = [platform] if platform else [n for n in project.targets(post) if n not in project.config.paused_platforms]
     failures = 0
-    for name in project.targets(post):
+    for name in names:
         cls = REGISTRY.get(name)
         rendered = project.render(post, name)
         if cls is None or not cls.supports_video or rendered is None:

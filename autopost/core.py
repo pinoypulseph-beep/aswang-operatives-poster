@@ -26,6 +26,7 @@ class Config:
     max_late_hours: float
     media_base_url: str | None
     video_platforms: list[str] = field(default_factory=list)  # added for posts with a video
+    paused_platforms: list[str] = field(default_factory=list)  # nothing is sent to these until removed
 
 
 @dataclass
@@ -103,6 +104,7 @@ def load_config(path: Path) -> Config:
         max_late_hours=float(data.get("max_late_hours", 24)),
         media_base_url=str(base).rstrip("/") if base else None,
         video_platforms=[str(p).strip().lower() for p in (data.get("video_platforms") or [])],
+        paused_platforms=[str(p).strip().lower() for p in (data.get("paused_platforms") or [])],
     )
 
 

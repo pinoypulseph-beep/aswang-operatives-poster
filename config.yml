@@ -8,6 +8,16 @@ timezone: Etc/GMT-3   # = GMT+3 (this naming flips the sign). 9 PM here is 2 AM 
 # Only list platforms you've added secrets for (see README).
 default_platforms: [facebook, instagram]
 
+# Platforms to hold back: nothing is sent to them (and `check` doesn't contact
+# them) until they're removed from this list. Posts more than max_late_hours
+# overdue by then are skipped, so a pause doesn't cause a flood later.
+paused_platforms: [facebook, instagram, youtube]
+# facebook, instagram: Dec 3, account recovery; they need a new Page token first.
+# youtube: until Google approves the API audit (before that, uploads are locked private).
+
+# Extra platforms for posts that have a video (Reels go to YouTube Shorts too).
+video_platforms: [youtube]
+
 # If a post is more than this many hours overdue (say the workflow was off,
 # or credentials were broken), it is skipped instead of going out late.
 max_late_hours: 24

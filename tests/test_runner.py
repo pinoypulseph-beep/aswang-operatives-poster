@@ -199,3 +199,13 @@ def test_instagram_image_shape(make_project, size, orientation, ok):
     )
     errors, _ = runner.find_issues(project)
     assert (errors == []) is ok, errors
+
+
+def test_paused_platform_gets_nothing(make_project, capsys):
+    project = make_project(QUEUE, config="timezone: UTC\ndefault_platforms: [fake]\npaused_platforms: [fake]\n")
+    assert runner.publish(project, ENV, NOW, dry_run=False) == 0
+    assert Fake.sent == []
+    assert runner.check(project, {}) == 0  # paused, so missing secrets don't matter and it isn't contacted
+    assert "paused in config.yml" in capsys.readouterr().out
+    runner.validate(project, NOW)
+    assert "paused: fake" in capsys.readouterr().out
