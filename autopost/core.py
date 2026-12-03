@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import yaml
 
 POST_FIELDS = {"id", "at", "text", "image", "image_url", "video", "thumb_ms", "alt", "platforms", "overrides", "draft"}
-OVERRIDE_FIELDS = {"text", "image", "image_url", "alt", "skip"}
+OVERRIDE_FIELDS = {"text", "title", "image", "image_url", "alt", "skip"}
 
 
 class ConfigError(Exception):
@@ -25,6 +25,7 @@ class Config:
     default_platforms: list[str]
     max_late_hours: float
     media_base_url: str | None
+    video_platforms: list[str] = field(default_factory=list)  # added for posts with a video
 
 
 @dataclass
@@ -39,6 +40,7 @@ class Rendered:
     video_path: Path | None = None  # a vertical MP4, posted as a Reel
     video_url: str | None = None
     thumb_ms: int | None = None  # which moment of the video to use as the cover
+    title: str | None = None  # platforms with titles (YouTube)
 
 
 @dataclass
@@ -100,6 +102,7 @@ def load_config(path: Path) -> Config:
         default_platforms=[str(p).strip().lower() for p in platforms],
         max_late_hours=float(data.get("max_late_hours", 24)),
         media_base_url=str(base).rstrip("/") if base else None,
+        video_platforms=[str(p).strip().lower() for p in (data.get("video_platforms") or [])],
     )
 
 
@@ -210,7 +213,10 @@ class Project:
         self.log = PostLog(self.content / "posted.json")
 
     def targets(self, post: Post) -> list[str]:
-        return post.platforms if post.platforms is not None else self.config.default_platforms
+        if post.platforms is not None:
+            return post.platforms
+        extra = [p for p in self.config.video_platforms if post.video and p not in self.config.default_platforms]
+        return self.config.default_platforms + extra
 
     def public_url(self, rel: str) -> str | None:
         """A URL the platforms can download an image in content/ from."""
@@ -241,6 +247,7 @@ class Project:
             video_path=self.content / post.video if post.video else None,
             video_url=self.public_url(post.video) if post.video else None,
             thumb_ms=post.thumb_ms,
+            title=str(o["title"]) if o.get("title") else None,
         )
 
     def local_time(self, dt: datetime) -> str:
