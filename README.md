@@ -61,6 +61,8 @@ From then on the hourly schedule does the rest.
 | `text` | | The post. Use `\|` for multiple lines. |
 | `image` | | A file inside `content/`, e.g. `media/sale.jpg` |
 | `image_url` | | Use an image that's already online instead |
+| `video` | | A vertical MP4 inside `content/`, posted as a Reel on Facebook and Instagram |
+| `thumb_ms` | | Which moment of the video (in milliseconds) Instagram uses as the cover |
 | `alt` | | Image description for screen readers |
 | `platforms` | | Overrides `default_platforms` for this post, e.g. `[x, linkedin]` |
 | `overrides` | | Per-platform changes: `text`, `image`, `image_url`, `alt`, or `skip: true` |

@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import yaml
 
-POST_FIELDS = {"id", "at", "text", "image", "image_url", "alt", "platforms", "overrides", "draft"}
+POST_FIELDS = {"id", "at", "text", "image", "image_url", "video", "thumb_ms", "alt", "platforms", "overrides", "draft"}
 OVERRIDE_FIELDS = {"text", "image", "image_url", "alt", "skip"}
 
 
@@ -36,6 +36,9 @@ class Rendered:
     image_url: str | None  # public URL (Instagram and Threads fetch images themselves)
     alt: str
     image_ref: str | None = None  # the image as written in posts.yml, for messages
+    video_path: Path | None = None  # a vertical MP4, posted as a Reel
+    video_url: str | None = None
+    thumb_ms: int | None = None  # which moment of the video to use as the cover
 
 
 @dataclass
@@ -51,6 +54,8 @@ class Post:
     text: str = ""
     image: str | None = None
     image_url: str | None = None
+    video: str | None = None
+    thumb_ms: int | None = None
     alt: str = ""
     platforms: list[str] | None = None  # None = config.default_platforms
     overrides: dict[str, dict] = field(default_factory=dict)
@@ -161,6 +166,8 @@ def load_posts(path: Path, tz: ZoneInfo) -> tuple[list[Post], list[Issue]]:
                     text=str(item.get("text") or "").strip(),
                     image=item.get("image") or None,
                     image_url=item.get("image_url") or None,
+                    video=item.get("video") or None,
+                    thumb_ms=int(item["thumb_ms"]) if item.get("thumb_ms") is not None else None,
                     alt=str(item.get("alt") or ""),
                     platforms=_str_list(item.get("platforms")),
                     overrides=clean,
@@ -231,6 +238,9 @@ class Project:
             image_url=image_url or None,
             alt=str(o.get("alt", post.alt) or ""),
             image_ref=str(image) if image else image_url,
+            video_path=self.content / post.video if post.video else None,
+            video_url=self.public_url(post.video) if post.video else None,
+            thumb_ms=post.thumb_ms,
         )
 
     def local_time(self, dt: datetime) -> str:

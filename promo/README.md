@@ -24,3 +24,18 @@ python promo/preview_page.py content/posts.yml content preview.html --prefix w1-
 
 Fonts: EB Garamond, Oswald and JetBrains Mono, all under the SIL Open Font
 License (see `fonts/OFL-*.txt`). `brand/` holds the cover and the logo cut from it.
+
+## Reels
+
+```bash
+python promo/make_reel.py promo/reels.yml content/media          # all reels
+python promo/make_reel.py promo/reels.yml content/media --only f04-lana
+```
+
+Each reel is a 1080x1920 MP4 (10 to 16 seconds) with a generated drone-and-heartbeat
+soundtrack, plus a `NAME.json` with its length and a good cover frame (`thumb_ms`).
+Types in `reels.yml`: `quote` (use `\n` for dialogue), `hook` (headline + paragraph)
+and `cover`. In `content/posts.yml`, a post with `video:` is posted as a Reel.
+
+To check a Reel uploads correctly without publishing it, run the Autopost workflow
+with the `test-video` mode.

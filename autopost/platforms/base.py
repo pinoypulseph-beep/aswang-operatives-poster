@@ -21,6 +21,8 @@ class Platform:
     needs_public_url: ClassVar[bool] = False  # the platform downloads the image from a URL
     image_types: ClassVar[frozenset[str]] = frozenset({".jpg", ".jpeg", ".png"})
     max_image_bytes: ClassVar[int] = 5 * MB
+    supports_video: ClassVar[bool] = False  # vertical MP4s, posted as Reels
+    max_video_bytes: ClassVar[int] = 100 * MB
 
     def __init__(self, env: Mapping[str, str]):
         self.env = env
@@ -38,6 +40,16 @@ class Platform:
         """Reasons this post can't go to this platform. Checked before anything is sent."""
         out = []
         has_image = bool(r.image_path or r.image_url)
+        if r.video_path:
+            if not cls.supports_video:
+                out.append("can't post videos (remove 'video' or use 'overrides' to skip this platform)")
+            elif not r.video_path.is_file():
+                out.append(f"video not found: {os.path.relpath(r.video_path)}")
+            elif r.video_path.suffix.lower() != ".mp4":
+                out.append("video must be an .mp4")
+            elif r.video_path.stat().st_size > cls.max_video_bytes:
+                out.append(f"video is over {cls.max_video_bytes // MB} MB")
+            has_image = True  # a Reel needs no picture
         if not r.text and not has_image:
             out.append("has no text and no image")
         n = cls.text_length(r.text)
@@ -58,6 +70,7 @@ class Platform:
             has_image
             and cls.needs_public_url
             and not r.image_url
+            and not r.video_path
             and os.environ.get("GITHUB_ACTIONS") == "true"
         ):
             out.append("needs a public image URL: make the repo public or set media_base_url in config.yml")

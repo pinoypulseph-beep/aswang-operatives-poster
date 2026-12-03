@@ -83,7 +83,8 @@ posts:
 
   - id: d01-cover
     at: "2026-12-04 07:00"
-    image: media/d01-cover.jpg
+    video: media/d01-cover.mp4
+    thumb_ms: 2800
     alt: "The cover of Aswang Operatives by Shadow One Actual: a soldier in a combat helmet and a clawed aswang silhouette back to back, lit red on black. Below: Three volumes, fully written. Read free on Royal Road and Scribble Hub."
     text: |
       Aswang Operatives 🩸
@@ -143,7 +144,8 @@ posts:
 
   - id: d03-balete
     at: "2026-12-05 07:00"
-    image: media/d03-balete.jpg
+    video: media/d03-balete.mp4
+    thumb_ms: 11140
     alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
     text: |
       In Philippine folklore, the balete tree is a door.
@@ -177,7 +179,8 @@ posts:
 
   - id: f02-mustache
     at: "2026-12-05 15:00"
-    image: media/f02-mustache.jpg
+    video: media/f02-mustache.mp4
+    thumb_ms: 9479
     alt: "Card: You lost weight. I was sick. This is from 2019. Very sick. A borrowed license, and a mustache drawn on with a sergeant's wife's eyebrow pencil."
     text: |
       How do you get a man who's officially dead through airport security?
@@ -209,7 +212,8 @@ posts:
 
   - id: d04-before-dark
     at: "2026-12-06 07:00"
-    image: media/d04-before-dark.jpg
+    video: media/d04-before-dark.mp4
+    thumb_ms: 7780
     alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
     text: |
       For six years, rebel commander Ka Toto hid on a ridge no soldier could find. He kept the farmers off his mountain with a story about an aswang.
@@ -237,7 +241,8 @@ posts:
 
   - id: f03-soup
     at: "2026-12-06 15:00"
-    image: media/f03-soup.jpg
+    video: media/f03-soup.mp4
+    thumb_ms: 11980
     alt: "Quote card from Chapter 30: They pulled me out of a river. I woke up growling at them. I almost bit the man's throat off. And they gave me soup."
     text: |
       An aswang hunter finds the monster sitting by a creek and asks it one question: why did you save that family?
@@ -265,7 +270,8 @@ posts:
 
   - id: d05-on-a-level
     at: "2026-12-07 07:00"
-    image: media/d05-on-a-level.jpg
+    video: media/d05-on-a-level.mp4
+    thumb_ms: 9740
     alt: "Quote card from Chapter 16: Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa? You. The President and his Executive Secretary."
     text: |
       Meet the President of the Philippines. (Ours. The fictional one.) 🍬
@@ -293,7 +299,8 @@ posts:
 
   - id: f04-lana
     at: "2026-12-07 15:00"
-    image: media/f04-lana.jpg
+    video: media/f04-lana.mp4
+    thumb_ms: 11140
     alt: "Folklore card: It boils. When they're near. Even a quiet one. Even one hiding in a person's skin. You watch it, anak. It never lies. Pilar Mendoza, Chapter 29."
     text: |
       In Visayan folklore, aswang hunters carry lana: a little bottle of oil that bubbles when an aswang is close.
@@ -325,7 +332,8 @@ posts:
 
   - id: d06-blooper-trousers
     at: "2026-12-08 07:00"
-    image: media/d06-blooper-trousers.jpg
+    video: media/d06-blooper-trousers.mp4
+    thumb_ms: 9920
     alt: "Blooper card: Continuity error. Draft one: Sean comes out of his first transformation with nothing on. Next chapter, he's in trousers. Official ruling: he keeps the rags of his trousers."
     text: |
       Blooper from the writer's bible 😅
@@ -383,7 +391,8 @@ posts:
 
   - id: d07-clucky
     at: "2026-12-09 07:00"
-    image: media/d07-clucky.jpg
+    video: media/d07-clucky.mp4
+    thumb_ms: 14100
     alt: "Quote card from Chapter 19: He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it."
     text: |
       Lisa is six. She has a doll named Janice, and a hen named Clucky with a name tag she wrote herself, a lopsided heart over the u.
@@ -407,7 +416,8 @@ posts:
 
   - id: f06-grass
     at: "2026-12-09 15:00"
-    image: media/f06-grass.jpg
+    video: media/f06-grass.mp4
+    thumb_ms: 11300
     alt: "Quote card from Chapter 5: Seven men lay in an open field under the fire of a hundred, and the only thing in the clearing that panicked was the grass."
     text: |
       Seven Scout Rangers. About a hundred rebels with mortars. An open logging clearing with no cover, and a helicopter that's just been shot.
@@ -435,7 +445,8 @@ posts:
 
   - id: d08-do-not-open-it
     at: "2026-12-10 07:00"
-    image: media/d08-do-not-open-it.jpg
+    video: media/d08-do-not-open-it.mp4
+    thumb_ms: 9639
     alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
     text: |
       Seven Scout Rangers. Officially, they don't exist.
@@ -468,7 +479,8 @@ posts:
 
   - id: f07-no-corpses
     at: "2026-12-10 15:00"
-    image: media/f07-no-corpses.jpg
+    video: media/f07-no-corpses.mp4
+    thumb_ms: 9280
     alt: "Card: 4. No corpses. It's from a long time ago. A man from Batangas. Don't ask. I won't. He was very quiet. That was the problem."
     text: |
       House rules at a pension house in Imus:
@@ -530,7 +542,8 @@ posts:
 
   - id: f09-sandugo
     at: "2026-12-11 15:00"
-    image: media/f09-sandugo.jpg
+    video: media/f09-sandugo.mp4
+    thumb_ms: 8620
     alt: "Folklore card: One blood. A very old compact. Older than the Spaniards. Older than the cross. Capt. Mike Mendoza, Chapter 30."
     text: |
       Sandugo means "one blood." Filipino students learn about the 1565 blood compact between Datu Sikatuna and Miguel López de Legazpi in Bohol.
@@ -558,7 +571,8 @@ posts:
 
   - id: f10-siomai
     at: "2026-12-12 07:00"
-    image: media/f10-siomai.jpg
+    video: media/f10-siomai.mp4
+    thumb_ms: 8340
     alt: "Quote card from Chapter 37: You owe me a siomai. I ate it. I know you ate it."
     text: |
       Your lieutenant comes back from the dead able to blink across a room in a heartbeat.
@@ -586,7 +600,8 @@ posts:
 
   - id: f11-hi-guys
     at: "2026-12-12 15:00"
-    image: media/f11-hi-guys.jpg
+    video: media/f11-hi-guys.mp4
+    thumb_ms: 11719
     alt: "Card: Hi, guys. The President took the crate and left, along with the MPs, the cars and the security. Four soldiers found one person still waiting on the sofa: the rebel commander, wrists tied, smiling."
     text: |
       They brought the President his crate. He threw some money at them, and left.
@@ -618,7 +633,8 @@ posts:
 
   - id: f12-devils
     at: "2026-12-13 07:00"
-    image: media/f12-devils.jpg
+    video: media/f12-devils.mp4
+    thumb_ms: 11020
     alt: "Quote card from Chapter 24: He had never been afraid, because he had never met anything that frightened him. All the devils he had ever known had been men."
     text: |
       Efren Baltazar has been the mayor's calmest gunman for twelve years. He has never once been afraid.
@@ -646,7 +662,8 @@ posts:
 
   - id: f13-shoes
     at: "2026-12-13 15:00"
-    image: media/f13-shoes.jpg
+    video: media/f13-shoes.mp4
+    thumb_ms: 8340
     alt: "Quote card from Chapter 38: Don't look at the neck. I'm not. You are. Look at the shoes."
     text: |
       Feeding etiquette for new aswang, lesson one, from a man who's hunted them for thirty years:

@@ -15,6 +15,7 @@ COMMANDS = {
     "dry-run": "show what would be posted now, without posting",
     "post": "publish every post that is due",
     "check": "test each platform's credentials without posting",
+    "test-video": "upload the next video post without publishing it",
 }
 
 
@@ -23,13 +24,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("command", choices=COMMANDS, help="; ".join(f"{k}: {v}" for k, v in COMMANDS.items()))
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="project folder (default: current folder)")
     parser.add_argument("--now", help="pretend it is this time, e.g. '2026-12-03 09:00' (dry-run/validate)")
+    parser.add_argument("--post", help="with test-video: the post id to test (default: the next video post)")
     args = parser.parse_args(argv)
 
     try:
         project = Project(args.root)
         now = datetime.now(timezone.utc)
         if args.now:
-            if args.command in ("post", "check"):
+            if args.command in ("post", "check", "test-video"):
                 parser.error("--now only works with dry-run and validate")
             now = parse_time(args.now, project.config.timezone)
     except (ConfigError, ValueError) as e:
@@ -40,6 +42,8 @@ def main(argv: list[str] | None = None) -> int:
         return runner.validate(project, now)
     if args.command == "check":
         return runner.check(project, os.environ)
+    if args.command == "test-video":
+        return runner.test_video(project, os.environ, args.post)
     return runner.publish(project, os.environ, now, dry_run=args.command == "dry-run")
 
 

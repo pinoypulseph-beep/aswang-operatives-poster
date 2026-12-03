@@ -5,6 +5,7 @@ import time
 
 from PIL import Image, UnidentifiedImageError
 
+from .. import log
 from ..core import Rendered, Result
 from ..http import ApiError, call
 from ..textutil import hashtag_count
@@ -47,10 +48,13 @@ class Facebook(Platform):
     max_chars = 63206
     image_types = frozenset({".jpg", ".jpeg", ".png", ".gif"})
     max_image_bytes = 4 * MB
+    supports_video = True
+    max_video_bytes = 1000 * MB
 
     def __init__(self, env):
         super().__init__(env)
         self.base = _graph(env)
+        self.version = (env.get("GRAPH_API_VERSION") or DEFAULT_GRAPH_VERSION).strip()
         self.page = env["FACEBOOK_PAGE_ID"].strip()
         self.token = env["FACEBOOK_PAGE_TOKEN"].strip()
 
@@ -58,7 +62,54 @@ class Facebook(Platform):
         page = call("GET", f"{self.base}/{self.page}", params={"fields": "name", "access_token": self.token})
         return page.json()["name"]
 
+    def _reel(self, r: Rendered, state: str = "PUBLISHED") -> Result:
+        """Page Reels API: start, upload the bytes, finish."""
+        assert r.video_path
+        data = r.video_path.read_bytes()
+        start = call(
+            "POST", f"{self.base}/{self.page}/video_reels", data={"upload_phase": "start", "access_token": self.token}
+        ).json()
+        vid = start["video_id"]
+        upload_url = start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{self.version}/{vid}"
+        call("POST", upload_url, data=data,
+             headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(data))})
+        call("POST", f"{self.base}/{self.page}/video_reels", data={
+            "upload_phase": "finish", "video_id": vid, "video_state": state,
+            "description": r.text, "access_token": self.token,
+        })
+        return Result(vid, f"https://www.facebook.com/reel/{vid}")
+
+    def _plain_video(self, r: Rendered) -> Result:
+        assert r.video_path
+        resp = call(
+            "POST", f"https://graph-video.facebook.com/{self.version}/{self.page}/videos",
+            data={"description": r.text, "access_token": self.token},
+            files={"source": (r.video_path.name, r.video_path.read_bytes(), "video/mp4")},
+        ).json()
+        return Result(resp["id"], f"https://www.facebook.com/{self.page}/videos/{resp['id']}")
+
+    def test_video(self, r: Rendered) -> str:
+        """Upload as an unpublished draft, check it processes, then delete it."""
+        res = self._reel(r, state="DRAFT")
+        status = "unknown"
+        for _ in range(24):
+            info = call("GET", f"{self.base}/{res.id}", params={"fields": "status", "access_token": self.token}).json()
+            status = (info.get("status") or {}).get("video_status", "unknown")
+            if status in ("ready", "error"):
+                break
+            time.sleep(5)
+        call("DELETE", f"{self.base}/{res.id}", params={"access_token": self.token})
+        if status == "error":
+            raise ApiError(f"Facebook couldn't process the test reel: {info}")
+        return f"draft Reel uploaded (status: {status}) and deleted again"
+
     def publish(self, r: Rendered) -> Result:
+        if r.video_path:
+            try:
+                return self._reel(r)
+            except ApiError as e:
+                log.warning(f"Facebook Reels upload failed, posting as a regular video instead: {e}")
+                return self._plain_video(r)
         if r.image_path or r.image_url:
             data, filename, mime = self.image_bytes(r)
             resp = call(
@@ -85,10 +136,13 @@ class Instagram(Platform):
     needs_public_url = True
     image_types = frozenset({".jpg", ".jpeg"})  # the API accepts JPEG only
     max_image_bytes = 8 * MB
+    supports_video = True
+    max_video_bytes = 300 * MB
 
     def __init__(self, env):
         super().__init__(env)
         self.base = _graph(env)
+        self.version = (env.get("GRAPH_API_VERSION") or DEFAULT_GRAPH_VERSION).strip()
         self.user = env["INSTAGRAM_USER_ID"].strip()
         self.token = env["INSTAGRAM_TOKEN"].strip()
 
@@ -118,7 +172,48 @@ class Instagram(Platform):
         user = call("GET", f"{self.base}/{self.user}", params={"fields": "username", "access_token": self.token})
         return f"@{user.json()['username']}"
 
+    def _wait(self, container: str, timeout: float) -> None:
+        def status():
+            info = call(
+                "GET", f"{self.base}/{container}", params={"fields": "status_code,status", "access_token": self.token}
+            ).json()
+            return info.get("status_code"), info.get("status")
+
+        _wait_until_ready(status, ready="FINISHED", failed={"ERROR", "EXPIRED"}, timeout=timeout)
+
+    def _reel_container(self, r: Rendered) -> str:
+        """A processed, unpublished Reel container: by link first, direct upload as a fallback."""
+        params = {"media_type": "REELS", "caption": r.text, "share_to_feed": "true", "access_token": self.token}
+        if r.thumb_ms is not None:
+            params["thumb_offset"] = str(r.thumb_ms)
+        if r.video_url:
+            try:
+                _ensure_public(r.video_url, "Instagram")
+                cid = call("POST", f"{self.base}/{self.user}/media", data={**params, "video_url": r.video_url}).json()["id"]
+                self._wait(cid, timeout=300)
+                return cid
+            except ApiError as e:
+                log.warning(f"Instagram couldn't use the video link, uploading the file directly instead: {e}")
+        assert r.video_path
+        data = r.video_path.read_bytes()
+        start = call("POST", f"{self.base}/{self.user}/media", data={**params, "upload_type": "resumable"}).json()
+        cid = start["id"]
+        call("POST", start.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{self.version}/{cid}", data=data,
+             headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(data))})
+        self._wait(cid, timeout=300)
+        return cid
+
+    def test_video(self, r: Rendered) -> str:
+        cid = self._reel_container(r)
+        return f"Reel container {cid} processed and left unpublished (it expires on its own in 24 hours)"
+
     def publish(self, r: Rendered) -> Result:
+        if r.video_path:
+            cid = self._reel_container(r)
+            media_id = call(
+                "POST", f"{self.base}/{self.user}/media_publish", data={"creation_id": cid, "access_token": self.token}
+            ).json()["id"]
+            return Result(media_id, _permalink(f"{self.base}/{media_id}", self.token))
         _ensure_public(r.image_url, "Instagram")
         container = call(
             "POST",

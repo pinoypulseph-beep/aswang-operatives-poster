@@ -1,10 +1,97 @@
+# Reel specs. Render with: python promo/make_reel.py promo/reels.yml content/media
 series:
-  tagline_line: "A Filipino military supernatural thriller"
-  cta1: "Read free on Wattpad"
-  cta2: "New chapter every night"
-
+  tagline_line: A Filipino military supernatural thriller
+  cta1: Read free on Wattpad
+  cta2: 'Royal Road: 3 chapters ahead'
 reels:
-  - name: r01-before-dark
-    kicker: "0644H · Tapaz, Capiz"
-    quote: "You should leave before dark, Lieutenant. It doesn't like being counted."
-    by: "Ka Toto"
+- name: d01-cover
+  type: cover
+  line1: Three volumes · Fully written
+  line2: Read free on Wattpad
+- name: d03-balete
+  type: quote
+  kicker: Philippine folklore · The balete
+  quote: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night.
+  by: Chapter 4 · Root
+- name: d04-before-dark
+  type: quote
+  kicker: Chapter 1 · Sign
+  quote: You should leave before dark, Lieutenant. It doesn't like being counted.
+  by: Ka Toto
+- name: d05-on-a-level
+  type: quote
+  kicker: Chapter 16 · Malacañang
+  quote: '“Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa?”
+
+    “You.”'
+  by: The President & his Executive Secretary
+- name: d06-blooper-trousers
+  type: hook
+  kicker: Blooper · From the writer's bible
+  headline: Continuity error.
+  body: 'Draft one: Sean comes out of his first transformation with nothing on. Next chapter, he''s in trousers. Official ruling: he keeps the rags of his trousers.'
+- name: d07-clucky
+  type: quote
+  kicker: Chapter 19 · Clucky
+  quote: He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it.
+- name: d08-do-not-open-it
+  type: hook
+  kicker: 0652H · Tapaz, Capiz
+  headline: Do not open it.
+  body: Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark.
+- name: f02-mustache
+  type: hook
+  kicker: Chapter 36 · Roxas City Airport
+  headline: You lost weight.
+  body: “I was sick.” “This is from 2019.” “Very sick.” A borrowed license, and a mustache drawn on with a sergeant's wife's eyebrow pencil.
+- name: f03-soup
+  type: quote
+  kicker: Chapter 30 · Sandugo
+  quote: They pulled me out of a river. … I woke up growling at them. I almost bit the man's throat off. And they gave me soup.
+  by: Sean Robles
+- name: f04-lana
+  type: quote
+  kicker: Philippine folklore · Lana
+  quote: It boils. When they're near. Even a quiet one. Even one hiding in a person's skin. You watch it, anak. It never lies.
+  by: Pilar Mendoza · Chapter 29
+- name: f06-grass
+  type: quote
+  kicker: Chapter 5 · Breaking Contact
+  quote: Seven men lay in an open field under the fire of a hundred, and the only thing in the clearing that panicked was the grass.
+- name: f07-no-corpses
+  type: hook
+  kicker: Chapter 36 · Villa Carmelita Pension
+  headline: 4. No corpses.
+  body: “It's from a long time ago. A man from Batangas. Don't ask.” “I won't.” “He was very quiet. That was the problem.”
+- name: f09-sandugo
+  type: quote
+  kicker: Philippine folklore · Sandugo
+  quote: One blood. A very old compact. Older than the Spaniards. Older than the cross.
+  by: Capt. Mike Mendoza · Chapter 30
+- name: f10-siomai
+  type: quote
+  kicker: Chapter 37 · Hunter's Primer
+  quote: '“You owe me a siomai.”
+
+    “I ate it.”
+
+    “I know you ate it.”'
+  by: Cpl. Perez & Lt. Robles
+- name: f11-hi-guys
+  type: hook
+  kicker: Chapter 13 · An abandoned airfield, Iloilo
+  headline: Hi, guys.
+  body: 'The President took the crate and left. So did the MPs, the cars and the security. Four soldiers walked out to find one person still waiting on the sofa: the rebel commander, wrists tied, smiling.'
+- name: f12-devils
+  type: quote
+  kicker: Chapter 24 · Half
+  quote: He had never been afraid, because he had never met anything that frightened him. All the devils he had ever known had been men.
+- name: f13-shoes
+  type: quote
+  kicker: Chapter 38 · Camp Crame
+  quote: '“Don''t look at the neck.”
+
+    “I''m not.”
+
+    “You are. Look at the shoes.”'
+  by: Capt. Mendoza, teaching

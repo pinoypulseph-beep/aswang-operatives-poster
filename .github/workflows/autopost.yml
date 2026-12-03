@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test credentials, dry-run = show what's due, post = publish what's due"
+        description: "check = test credentials, dry-run = show what's due, post = publish what's due, test-video = upload the next Reel without publishing"
         type: choice
-        options: [check, dry-run, post]
+        options: [check, dry-run, post, test-video]
         default: check
 
 permissions:

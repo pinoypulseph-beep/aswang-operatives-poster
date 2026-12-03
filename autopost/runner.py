@@ -173,3 +173,31 @@ def check(project: Project, env: Mapping[str, str]) -> int:
             continue
         log.info(f"OK {cls.label}: {who}")
     return 1 if failures else 0
+
+
+def test_video(project: Project, env: Mapping[str, str], post_id: str | None = None) -> int:
+    """Upload the next video post to each video platform without publishing it."""
+    posts = [p for p in sorted(project.posts, key=lambda p: p.at) if p.video and (post_id in (None, p.id))]
+    upcoming = [p for p in posts if any(not project.log.get(p.id, n) for n in project.targets(p))] or posts
+    if not upcoming:
+        log.error("No video posts found in content/posts.yml")
+        return 1
+    post = upcoming[0]
+    log.info(f"Testing '{post.id}' ({post.video}) without publishing it:")
+    failures = 0
+    for name in project.targets(post):
+        cls = REGISTRY.get(name)
+        rendered = project.render(post, name)
+        if cls is None or not cls.supports_video or rendered is None:
+            continue
+        missing = cls.missing_env(env)
+        if missing:
+            log.error(f"{cls.label}: missing secret(s) {', '.join(missing)}")
+            failures += 1
+            continue
+        try:
+            log.info(f"OK {cls.label}: {cls(env).test_video(rendered)}")
+        except Exception as e:
+            log.error(f"{cls.label}: video test failed: {e}")
+            failures += 1
+    return 1 if failures else 0
