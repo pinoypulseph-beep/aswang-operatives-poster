@@ -298,8 +298,9 @@ def release_card(card: dict, series: dict, seed: int) -> Image.Image:
     y = draw_lines(d, tlines, tf, MARGIN, bottom + 36, tsize, 1.15, INK)
     d.rectangle([MARGIN, y + 26, MARGIN + 120, y + 34], fill=RED)
     tracked(d, (MARGIN, y + 62), card.get("status", "Now live").upper(), font("sans", 54, 600), RED, tracking=0.12)
-    if card.get("note"):
-        tracked(d, (MARGIN, y + 140), card["note"].upper(), font("sans", 28, 400), DIM, tracking=0.14)
+    for i, key in enumerate(("note", "note2")):
+        if card.get(key):
+            tracked(d, (MARGIN, y + 140 + i * 44), card[key].upper(), font("sans", 28, 400), DIM, tracking=0.14)
     footer(img, d, card, series)
     return img
 
