@@ -25,7 +25,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="project folder (default: current folder)")
     parser.add_argument("--now", help="pretend it is this time, e.g. '2026-12-03 09:00' (dry-run/validate)")
     parser.add_argument("--post", help="with test-video: the post id to test (default: the next video post)")
-    parser.add_argument("--platform", help="with test-video: test only this platform, e.g. youtube")
+    parser.add_argument("--platform", help="with check or test-video: only this platform, e.g. youtube (even if paused)")
     args = parser.parse_args(argv)
 
     try:
@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "validate":
         return runner.validate(project, now)
     if args.command == "check":
-        return runner.check(project, os.environ)
+        return runner.check(project, os.environ, args.platform)
     if args.command == "test-video":
         return runner.test_video(project, os.environ, args.post, args.platform)
     return runner.publish(project, os.environ, now, dry_run=args.command == "dry-run")

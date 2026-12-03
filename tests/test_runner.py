@@ -209,3 +209,12 @@ def test_paused_platform_gets_nothing(make_project, capsys):
     assert "paused in config.yml" in capsys.readouterr().out
     runner.validate(project, NOW)
     assert "paused: fake" in capsys.readouterr().out
+
+
+def test_check_one_platform_even_if_paused(make_project, capsys):
+    project = make_project(QUEUE, config="timezone: UTC\ndefault_platforms: [fake]\npaused_platforms: [fake]\n")
+    assert runner.check(project, ENV, "fake") == 0
+    out = capsys.readouterr().out
+    assert "OK Fake: @fake" in out and "X:" not in out
+    assert runner.check(project, {}, "fake") == 1
+    assert runner.check(project, ENV, "nope") == 1

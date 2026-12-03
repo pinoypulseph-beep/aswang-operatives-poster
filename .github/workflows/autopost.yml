@@ -12,7 +12,7 @@ on:
         options: [check, dry-run, post, test-video]
         default: check
       platform:
-        description: "test-video only: test just this platform, e.g. youtube (blank = all the post's platforms)"
+        description: "check / test-video: test just this platform, e.g. youtube, even if paused (blank = all)"
         type: string
         default: ""
 
@@ -66,7 +66,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          YOUTUBE_PLAYLIST_ID: ${{ vars.YOUTUBE_PLAYLIST_ID }}
+          YOUTUBE_PLAYLIST_ID: ${{ vars.YOUTUBE_PLAYLIST_ID || 'PLaMpJe-sQVfY' }} # the Aswang Shorts playlist
         run: python -m autopost "$MODE" ${PLATFORM:+--platform "$PLATFORM"}
 
       - name: Save the posting log

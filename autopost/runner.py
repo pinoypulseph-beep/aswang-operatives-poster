@@ -157,19 +157,24 @@ def publish(project: Project, env: Mapping[str, str], now: datetime, dry_run: bo
     return 1 if failures else 0
 
 
-def check(project: Project, env: Mapping[str, str]) -> int:
+def check(project: Project, env: Mapping[str, str], platform: str | None = None) -> int:
+    if platform and platform not in REGISTRY:
+        log.error(f"unknown platform '{platform}' (choose from {', '.join(REGISTRY)})")
+        return 1
     used = set(project.config.default_platforms)
     for post in project.posts:
         used.update(project.targets(post))
     failures = 0
     for name, cls in REGISTRY.items():
-        if name in project.config.paused_platforms:
+        if platform and name != platform:
+            continue
+        if name in project.config.paused_platforms and not platform:
             log.info(f"-  {cls.label}: paused in config.yml, not contacted")
             continue
         missing = cls.missing_env(env)
         if missing:
             partly = len(missing) < len(cls.required_env)
-            if name in used or partly:
+            if name in used or partly or platform:
                 log.error(f"{cls.label}: missing secret(s) {', '.join(missing)}")
                 failures += 1
             else:
