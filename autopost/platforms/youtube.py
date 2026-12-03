@@ -86,13 +86,25 @@ class YouTube(Platform):
             log.warning(f"YouTube kept '{vid}' {got}: uploads stay private until the Google project passes YouTube's API audit")
         if self.playlist:
             try:
-                call("POST", f"{API}/playlistItems", params={"part": "snippet"}, headers=self._auth(), json={
-                    "snippet": {"playlistId": self.playlist, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+                self._add_to_playlist(vid)
             except ApiError as e:
                 log.warning(f"YouTube: uploaded, but couldn't add it to the playlist: {e}")
         return Result(vid, f"https://youtube.com/shorts/{vid}")
 
+    def _add_to_playlist(self, vid: str) -> None:
+        call("POST", f"{API}/playlistItems", params={"part": "snippet"}, headers=self._auth(), json={
+            "snippet": {"playlistId": self.playlist, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+
     def test_video(self, r: Rendered) -> str:
+        """The whole publishing flow on a private copy, which is then deleted (deleting also removes it from the playlist)."""
+        title = self.title_for(r)
         video = self._upload(r, "private")
-        call("DELETE", f"{API}/videos", params={"id": video["id"]}, headers=self._auth())
-        return "uploaded a private test Short and deleted it again"
+        vid = video["id"]
+        steps = [f"uploaded '{title}' as video {vid} (privacy: {(video.get('status') or {}).get('privacyStatus', '?')})"]
+        if self.playlist:
+            self._add_to_playlist(vid)
+            steps.append(f"added it to playlist {self.playlist}")
+        call("DELETE", f"{API}/videos", params={"id": vid}, headers=self._auth())
+        steps.append("deleted it again")
+        log.info("   " + "\n   ".join(steps))
+        return "full upload flow works (test video removed)"
