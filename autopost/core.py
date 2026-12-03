@@ -210,7 +210,8 @@ class Project:
         rel = quote(rel.lstrip("/"))
         if self.config.media_base_url:
             return f"{self.config.media_base_url}/{rel}"
-        repo, sha = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_SHA")
+        repo = os.environ.get("GITHUB_REPOSITORY")
+        sha = os.environ.get("AUTOPOST_SHA") or os.environ.get("GITHUB_SHA")
         if repo and sha:  # only reachable when the repository is public
             return f"https://raw.githubusercontent.com/{repo}/{sha}/content/{rel}"
         return None

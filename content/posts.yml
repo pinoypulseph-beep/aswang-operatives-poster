@@ -16,14 +16,71 @@
 # to catch mistakes like posts that are too long for a platform.
 
 posts:
-  # Two a day, in GMT+3 (config.yml): the 7 AM "something" post below, and the 9 PM
-  # chapter announcement (generated section at the bottom). Morning cycle: hook,
-  # character, folklore, quote, funny side, blooper / behind the scenes, heart.
+  # Times are GMT+3 (config.yml). Feature posts: 7 AM + 3 PM until Dec 13, then 7 AM daily.
+  # Chapter announcements at 9 PM are generated at the bottom by promo/releases.py.
 
-  # ── Morning posts ───────────────────────────────────────────────────
+  - id: c01-sean
+    at: "2026-12-03 09:00"
+    image: media/c01-sean.jpg
+    alt: "Personnel file for First Lieutenant Sean Robles, call sign Shadow One, unit redacted, alias Mon, status complicated, stamped DOES NOT EXIST."
+    text: |
+      Meet First Lieutenant Sean Robles, call sign Shadow One.
+
+      Scout Ranger. Does everything by the book. Doesn't believe in aswang, not even in Capiz, where every unit that serves there comes home with a story.
+
+      Then a mission goes wrong on a mountain in Tapaz, and Sean comes back... different. Now everything he eats tastes like paper. Almost everything.
+
+      These days he goes by "Mon." It's a long story. 108 chapters long.
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #characterintroduction
+    overrides:
+      facebook:
+        text: |
+          Meet First Lieutenant Sean Robles, call sign Shadow One.
+
+          Scout Ranger. Does everything by the book. Doesn't believe in aswang, not even in Capiz, where every unit that serves there comes home with a story.
+
+          Then a mission goes wrong on a mountain in Tapaz, and Sean comes back... different. Now everything he eats tastes like paper. Almost everything.
+
+          These days he goes by "Mon." It's a long story. 108 chapters long.
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: d02-tatang
+    at: "2026-12-03 15:00"
+    image: media/d02-tatang.jpg
+    alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
+    text: |
+      Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+      He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+      He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+      Who's your favorite grizzled sergeant in fiction? Tell us below 👇
+
+      Read Aswang Operatives free, link in bio.
+
+      #aswangoperatives #characterintroduction #militaryfiction #aswang #filipinofolklore #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #serialfiction
+    overrides:
+      facebook:
+        text: |
+          Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+
+          He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+
+          He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+
+          Who's your favorite grizzled sergeant in fiction? 👇
+
+          Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
+
   - id: d01-cover
-    draft: true
-    at: "2026-12-03 07:00"
+    at: "2026-12-04 07:00"
     image: media/d01-cover.jpg
     alt: "The cover of Aswang Operatives by Shadow One Actual: a soldier in a combat helmet and a clawed aswang silhouette back to back, lit red on black. Below: Three volumes, fully written. Read free on Royal Road and Scribble Hub."
     text: |
@@ -54,38 +111,34 @@ posts:
           Also on Wattpad: https://www.wattpad.com/story/420386415-aswang-operatives
           and Webnovel: https://www.webnovel.com/book/37496750400185305
 
-  - id: d02-tatang
-    draft: true
-    at: "2026-12-04 07:00"
-    image: media/d02-tatang.jpg
-    alt: "Personnel file card for Master Sergeant Joe Guerra, call sign Shadow Two, age 58, unit redacted, stamped DOES NOT EXIST."
+  - id: f01-perez
+    at: "2026-12-04 15:00"
+    image: media/f01-perez.jpg
+    alt: "Personnel file for Corporal Allan Perez, automatic rifleman: weapon Minimi, can identify enemy breakfast by smell, record 11 fried chickens in one sitting."
     text: |
-      Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+      Meet Corporal Allan Perez. Minimi gunner. Bottomless stomach.
 
-      He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+      He can tell what the enemy is cooking from across a ridge ("Tuyo, maybe danggit. And rice, but wet. Lugaw, sir."). He wants the bounty money so he can buy whatever food he wants. And he still gives his last biscuit to a prisoner.
 
-      He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+      Tag the friend who'd smell the enemy's breakfast first 👇
 
-      Who's your favorite grizzled sergeant in fiction? Tell us below 👇
+      Read free, link in bio.
 
-      Read Aswang Operatives free, link in bio.
-
-      #aswangoperatives #characterintroduction #militaryfiction #aswang #filipinofolklore #supernaturalthriller #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #serialfiction
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #characterintroduction
     overrides:
       facebook:
         text: |
-          Meet Master Sergeant Joe "Tatang" Guerra, 58. Second-in-command of a unit that doesn't exist.
+          Meet Corporal Allan Perez. Minimi gunner. Bottomless stomach.
 
-          He trusts his old compass over any GPS, and the birds over any thermal scope. ("In my day, we didn't have thermal gadgets. We had the birds.")
+          He can tell what the enemy is cooking from across a ridge ("Tuyo, maybe danggit. And rice, but wet. Lugaw, sir."). He wants the bounty money so he can buy whatever food he wants. And he still gives his last biscuit to a prisoner.
 
-          He hasn't smoked in nineteen years. There's still an unlit cigarette in the corner of his mouth, and nobody on the team has ever seen it leave.
+          Tag the friend who'd smell the enemy's breakfast first 👇
 
-          Who's your favorite grizzled sergeant in fiction? 👇
-
-          Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
   - id: d03-balete
-    draft: true
     at: "2026-12-05 07:00"
     image: media/d03-balete.jpg
     alt: "Quote card: Grandmothers said they were doors. They told children to leave a coin when they passed one, and never to pass one at night. Chapter 4, Root."
@@ -116,8 +169,38 @@ posts:
 
           Start from Chapter 1: https://www.royalroad.com/fiction/201605/aswang-operatives
 
+  - id: f02-mustache
+    at: "2026-12-05 15:00"
+    image: media/f02-mustache.jpg
+    alt: "Card: You lost weight. I was sick. This is from 2019. Very sick. A borrowed license, and a mustache drawn on with a sergeant's wife's eyebrow pencil."
+    text: |
+      How do you get a man who's officially dead through airport security?
+
+      Master Sergeant Alcantara's answer: a borrowed driver's license, and a mustache he draws on with his wife's eyebrow pencil, "careful as a man defusing a mine."
+
+      "Don't sweat, sir. Don't touch your face. Don't laugh."
+
+      Sean is sweating. He's pretty sure the left side is sliding toward his ear. 😅
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #funny #booktok
+    overrides:
+      facebook:
+        text: |
+          How do you get a man who's officially dead through airport security?
+
+          Master Sergeant Alcantara's answer: a borrowed driver's license, and a mustache he draws on with his wife's eyebrow pencil, "careful as a man defusing a mine."
+
+          "Don't sweat, sir. Don't touch your face. Don't laugh."
+
+          Sean is sweating. He's pretty sure the left side is sliding toward his ear. 😅
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   - id: d04-before-dark
-    draft: true
     at: "2026-12-06 07:00"
     image: media/d04-before-dark.jpg
     alt: "Quote card: You should leave before dark, Lieutenant. It doesn't like being counted. Ka Toto, Chapter 1."
@@ -144,8 +227,34 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
+  - id: f03-soup
+    at: "2026-12-06 15:00"
+    image: media/f03-soup.jpg
+    alt: "Quote card from Chapter 30: They pulled me out of a river. I woke up growling at them. I almost bit the man's throat off. And they gave me soup."
+    text: |
+      An aswang hunter finds the monster sitting by a creek and asks it one question: why did you save that family?
+
+      The answer is so small it's almost embarrassing.
+
+      Chapter 30, "Sandugo." One of our favorite chapters in the whole series. 🥣
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          An aswang hunter finds the monster sitting by a creek and asks it one question: why did you save that family?
+
+          The answer is so small it's almost embarrassing.
+
+          Chapter 30, "Sandugo." One of our favorite chapters in the whole series. 🥣
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   - id: d05-on-a-level
-    draft: true
     at: "2026-12-07 07:00"
     image: media/d05-on-a-level.jpg
     alt: "Quote card from Chapter 16: Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa? You. The President and his Executive Secretary."
@@ -172,8 +281,38 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
+  - id: f04-lana
+    at: "2026-12-07 15:00"
+    image: media/f04-lana.jpg
+    alt: "Folklore card: It boils. When they're near. Even a quiet one. Even one hiding in a person's skin. You watch it, anak. It never lies. Pilar Mendoza, Chapter 29."
+    text: |
+      In Visayan folklore, aswang hunters carry lana: a little bottle of oil that bubbles when an aswang is close.
+
+      Captain Mike Mendoza has worn one around his neck for thirty years. His mother made it every Good Friday, from coconut oil, roots she wouldn't name, earth from a graveyard and a burned palm from Palm Sunday.
+
+      In thirty years, it's boiled about two hundred times. It has never boiled the way it does for Sean.
+
+      Did your family keep anything to ward off aswang? 👇
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #philippinemythology #folklore
+    overrides:
+      facebook:
+        text: |
+          In Visayan folklore, aswang hunters carry lana: a little bottle of oil that bubbles when an aswang is close.
+
+          Captain Mike Mendoza has worn one around his neck for thirty years. His mother made it every Good Friday, from coconut oil, roots she wouldn't name, earth from a graveyard and a burned palm from Palm Sunday.
+
+          In thirty years, it's boiled about two hundred times. It has never boiled the way it does for Sean.
+
+          Did your family keep anything to ward off aswang? 👇
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   - id: d06-blooper-trousers
-    draft: true
     at: "2026-12-08 07:00"
     image: media/d06-blooper-trousers.jpg
     alt: "Blooper card: Continuity error. Draft one: Sean comes out of his first transformation with nothing on. Next chapter, he's in trousers. Official ruling: he keeps the rags of his trousers."
@@ -200,8 +339,34 @@ posts:
 
           Read Aswang Operatives free: https://www.royalroad.com/fiction/201605/aswang-operatives
 
+  - id: f05-mendoza
+    at: "2026-12-08 15:00"
+    image: media/f05-mendoza.jpg
+    alt: "Personnel file for Captain Mike Mendoza, call sign Bravo Six, age 39, wears a vial of oil for 30 years, family trade manunugis, reading Gardening Today."
+    text: |
+      Meet Captain Mike Mendoza, Bravo Company, 12th Infantry Battalion.
+
+      Husband, father of two, churchgoer, writes his reports on time. Also a manunugis: the Mendozas have been hunting aswang in Panay "since before there was a Panay on a map."
+
+      His reading material says Gardening Today on the cover. Don't look inside. 📖
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #characterintroduction
+    overrides:
+      facebook:
+        text: |
+          Meet Captain Mike Mendoza, Bravo Company, 12th Infantry Battalion.
+
+          Husband, father of two, churchgoer, writes his reports on time. Also a manunugis: the Mendozas have been hunting aswang in Panay "since before there was a Panay on a map."
+
+          His reading material says Gardening Today on the cover. Don't look inside. 📖
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   - id: d07-clucky
-    draft: true
     at: "2026-12-09 07:00"
     image: media/d07-clucky.jpg
     alt: "Quote card from Chapter 19: He'd torn men apart with his hands in that forest, and the thing that hit him now, that went through him like a knife, was a small rectangle of cardboard with a name on it."
@@ -224,8 +389,34 @@ posts:
           Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
 
+  - id: f06-grass
+    at: "2026-12-09 15:00"
+    image: media/f06-grass.jpg
+    alt: "Quote card from Chapter 5: Seven men lay in an open field under the fire of a hundred, and the only thing in the clearing that panicked was the grass."
+    text: |
+      Seven Scout Rangers. About a hundred rebels with mortars. An open logging clearing with no cover, and a helicopter that's just been shot.
+
+      "Contact east and southeast. No cover. No future. We are leaving."
+
+      Chapter 5, "Breaking Contact." 🎯
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          Seven Scout Rangers. About a hundred rebels with mortars. An open logging clearing with no cover, and a helicopter that's just been shot.
+
+          "Contact east and southeast. No cover. No future. We are leaving."
+
+          Chapter 5, "Breaking Contact." 🎯
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   - id: d08-do-not-open-it
-    draft: true
     at: "2026-12-10 07:00"
     image: media/d08-do-not-open-it.jpg
     alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
@@ -257,9 +448,213 @@ posts:
           Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
           🔓 Up to 15 chapters ahead on Patreon: https://www.patreon.com/collection/2463113
 
+  - id: f07-no-corpses
+    at: "2026-12-10 15:00"
+    image: media/f07-no-corpses.jpg
+    alt: "Card: 4. No corpses. It's from a long time ago. A man from Batangas. Don't ask. I won't. He was very quiet. That was the problem."
+    text: |
+      House rules at a pension house in Imus:
+
+      1. No guests after 10 PM.
+      2. No durian.
+      3. No cooking in rooms.
+      4. No corpses.
+
+      Sean reads rule 4 twice. The owner, in curlers, doesn't look up. 😶
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #funny
+    overrides:
+      facebook:
+        text: |
+          House rules at a pension house in Imus:
+
+          1. No guests after 10 PM.
+          2. No durian.
+          3. No cooking in rooms.
+          4. No corpses.
+
+          Sean reads rule 4 twice. The owner, in curlers, doesn't look up. 😶
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f08-lisa
+    at: "2026-12-11 07:00"
+    image: media/f08-lisa.jpg
+    alt: "Personnel file for Lisa, age 6, farmer's daughter: doll Janice (very shy), hen Clucky, talks faster than a Minimi."
+    text: |
+      Meet Lisa, 6. Yellow dress with butterflies. Doll named Janice. Hen named Clucky.
+
+      She and her father pulled a drowned stranger out of the river, and she named him Manong Mon. She has firm opinions about aswang: "I saw one before. His face is very, very scary."
+
+      According to Sean, her mouth is louder and faster than Perez's Minimi, with better ammunition discipline. 💛
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #characterintroduction #foundfamily
+    overrides:
+      facebook:
+        text: |
+          Meet Lisa, 6. Yellow dress with butterflies. Doll named Janice. Hen named Clucky.
+
+          She and her father pulled a drowned stranger out of the river, and she named him Manong Mon. She has firm opinions about aswang: "I saw one before. His face is very, very scary."
+
+          According to Sean, her mouth is louder and faster than Perez's Minimi, with better ammunition discipline. 💛
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f09-sandugo
+    at: "2026-12-11 15:00"
+    image: media/f09-sandugo.jpg
+    alt: "Folklore card: One blood. A very old compact. Older than the Spaniards. Older than the cross. Capt. Mike Mendoza, Chapter 30."
+    text: |
+      Sandugo means "one blood." Filipino students learn about the 1565 blood compact between Datu Sikatuna and Miguel López de Legazpi in Bohol.
+
+      In Aswang Operatives, the sandugo is much older than that. A cut palm, a cut wrist, a few words of very old Hiligaynon: dugo, saksi, kauban. Blood, witness, companion.
+
+      It leaves a thin silver crescent on the skin. And it binds a man to something that isn't a man.
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #philippinehistory #philippinemythology
+    overrides:
+      facebook:
+        text: |
+          Sandugo means "one blood." Filipino students learn about the 1565 blood compact between Datu Sikatuna and Miguel López de Legazpi in Bohol.
+
+          In Aswang Operatives, the sandugo is much older than that. A cut palm, a cut wrist, a few words of very old Hiligaynon: dugo, saksi, kauban. Blood, witness, companion.
+
+          It leaves a thin silver crescent on the skin. And it binds a man to something that isn't a man.
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f10-siomai
+    at: "2026-12-12 07:00"
+    image: media/f10-siomai.jpg
+    alt: "Quote card from Chapter 37: You owe me a siomai. I ate it. I know you ate it."
+    text: |
+      Your lieutenant comes back from the dead able to blink across a room in a heartbeat.
+
+      The first thing he uses it for is your siomai. 🥟
+
+      ("It's cold." Perez screamed. It was not a manly scream.)
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #funny
+    overrides:
+      facebook:
+        text: |
+          Your lieutenant comes back from the dead able to blink across a room in a heartbeat.
+
+          The first thing he uses it for is your siomai. 🥟
+
+          ("It's cold." Perez screamed. It was not a manly scream.)
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f11-hi-guys
+    at: "2026-12-12 15:00"
+    image: media/f11-hi-guys.jpg
+    alt: "Card: Hi, guys. The President took the crate and left, along with the MPs, the cars and the security. Four soldiers found one person still waiting on the sofa: the rebel commander, wrists tied, smiling."
+    text: |
+      They brought the President his crate. He threw some money at them, and left.
+
+      So did his security. And the MPs. And every car on the tarmac.
+
+      Four soldiers walked out of the office and found exactly one person still there, on a cracked vinyl sofa, wrists tied, smiling at them.
+
+      Chapter 13 ends on two words. 😏
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          They brought the President his crate. He threw some money at them, and left.
+
+          So did his security. And the MPs. And every car on the tarmac.
+
+          Four soldiers walked out of the office and found exactly one person still there, on a cracked vinyl sofa, wrists tied, smiling at them.
+
+          Chapter 13 ends on two words. 😏
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f12-devils
+    at: "2026-12-13 07:00"
+    image: media/f12-devils.jpg
+    alt: "Quote card from Chapter 24: He had never been afraid, because he had never met anything that frightened him. All the devils he had ever known had been men."
+    text: |
+      Efren Baltazar has been the mayor's calmest gunman for twelve years. He has never once been afraid.
+
+      Then he shoots a man in the chest on a hillside in the rain, and the man gets up.
+
+      Chapter 24, "Half." 🩸
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor
+    overrides:
+      facebook:
+        text: |
+          Efren Baltazar has been the mayor's calmest gunman for twelve years. He has never once been afraid.
+
+          Then he shoots a man in the chest on a hillside in the rain, and the man gets up.
+
+          Chapter 24, "Half." 🩸
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
+  - id: f13-shoes
+    at: "2026-12-13 15:00"
+    image: media/f13-shoes.jpg
+    alt: "Quote card from Chapter 38: Don't look at the neck. I'm not. You are. Look at the shoes."
+    text: |
+      Feeding etiquette for new aswang, lesson one, from a man who's hunted them for thirty years:
+
+      Look at people's shoes, not their necks. You learn more, and it keeps your eyes where they belong.
+
+      "It works."
+      "Of course it works. I invented it."
+      "You invented looking at shoes."
+      "Thirty years ago. Nobody gave me a medal." 👟
+
+      Read free, link in bio.
+
+      #aswangoperatives #aswang #filipinofolklore #supernaturalthriller #militaryfiction #webserial #webnovel #royalroad #scribblehub #bookstagram #pinoyauthor #funny
+    overrides:
+      facebook:
+        text: |
+          Feeding etiquette for new aswang, lesson one, from a man who's hunted them for thirty years:
+
+          Look at people's shoes, not their necks. You learn more, and it keeps your eyes where they belong.
+
+          "It works."
+          "Of course it works. I invented it."
+          "You invented looking at shoes."
+          "Thirty years ago. Nobody gave me a medal." 👟
+
+          Read free from Chapter 1:
+          Royal Road: https://www.royalroad.com/fiction/201605/aswang-operatives
+          Scribble Hub: https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/
+
   # >>> chapter announcements (generated by promo/releases.py; edit there, not here)
   - id: rel-ch044-under-the-bridge
-    draft: true
     at: "2026-12-03 21:00"
     image: media/ch044-under-the-bridge.jpg
     alt: "Aswang Operatives new chapter card: Chapter 44, Under the Bridge, now live."
@@ -289,7 +684,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch045-backwards
-    draft: true
     at: "2026-12-04 21:00"
     image: media/ch045-backwards.jpg
     alt: "Aswang Operatives new chapter card: Chapter 45, Backwards, now live."
@@ -319,7 +713,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch046-crescent
-    draft: true
     at: "2026-12-05 21:00"
     image: media/ch046-crescent.jpg
     alt: "Aswang Operatives new chapter card: Chapter 46, Crescent, now live."
@@ -349,7 +742,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch047-yellow-bulb
-    draft: true
     at: "2026-12-06 21:00"
     image: media/ch047-yellow-bulb.jpg
     alt: "Aswang Operatives new chapter card: Chapter 47, Yellow Bulb, now live."
@@ -379,7 +771,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch048-silver
-    draft: true
     at: "2026-12-07 21:00"
     image: media/ch048-silver.jpg
     alt: "Aswang Operatives new chapter card: Chapter 48, Silver, now live."
@@ -409,7 +800,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch049-seven
-    draft: true
     at: "2026-12-08 21:00"
     image: media/ch049-seven.jpg
     alt: "Aswang Operatives new chapter card: Chapter 49, Seven, now live."
@@ -435,7 +825,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch050-companion
-    draft: true
     at: "2026-12-09 21:00"
     image: media/ch050-companion.jpg
     alt: "Aswang Operatives new chapter card: Chapter 50, Companion, now live."
@@ -461,7 +850,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch051-lola
-    draft: true
     at: "2026-12-10 21:00"
     image: media/ch051-lola.jpg
     alt: "Aswang Operatives new chapter card: Chapter 51, Lola, now live."
@@ -487,7 +875,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch052-boss
-    draft: true
     at: "2026-12-11 21:00"
     image: media/ch052-boss.jpg
     alt: "Aswang Operatives new chapter card: Chapter 52, Boss, now live."
@@ -513,7 +900,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch053-skyflakes
-    draft: true
     at: "2026-12-12 21:00"
     image: media/ch053-skyflakes.jpg
     alt: "Aswang Operatives new chapter card: Chapter 53, Skyflakes, now live."
@@ -539,7 +925,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch054-plausible-deniability
-    draft: true
     at: "2026-12-13 21:00"
     image: media/ch054-plausible-deniability.jpg
     alt: "Aswang Operatives new chapter card: Chapter 54, Plausible Deniability, now live."
@@ -565,7 +950,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch055-dead-air
-    draft: true
     at: "2026-12-14 21:00"
     image: media/ch055-dead-air.jpg
     alt: "Aswang Operatives new chapter card: Chapter 55, Dead Air, now live."
@@ -591,7 +975,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch056-aling-lerona
-    draft: true
     at: "2026-12-15 21:00"
     image: media/ch056-aling-lerona.jpg
     alt: "Aswang Operatives new chapter card: Chapter 56, Aling Lerona, now live."
@@ -617,7 +1000,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch057-babaylan
-    draft: true
     at: "2026-12-16 21:00"
     image: media/ch057-babaylan.jpg
     alt: "Aswang Operatives new chapter card: Chapter 57, Babaylan, now live."
@@ -643,7 +1025,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch058-kandili
-    draft: true
     at: "2026-12-17 21:00"
     image: media/ch058-kandili.jpg
     alt: "Aswang Operatives new chapter card: Chapter 58, Kandili, now live."
@@ -669,7 +1050,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch059-smoke
-    draft: true
     at: "2026-12-18 21:00"
     image: media/ch059-smoke.jpg
     alt: "Aswang Operatives new chapter card: Chapter 59, Smoke, now live."
@@ -695,7 +1075,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch060-the-compass
-    draft: true
     at: "2026-12-19 21:00"
     image: media/ch060-the-compass.jpg
     alt: "Aswang Operatives new chapter card: Chapter 60, The Compass, now live."
@@ -721,7 +1100,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch061-the-offer
-    draft: true
     at: "2026-12-20 21:00"
     image: media/ch061-the-offer.jpg
     alt: "Aswang Operatives new chapter card: Chapter 61, The Offer, now live."
@@ -747,7 +1125,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch062-one-term
-    draft: true
     at: "2026-12-21 21:00"
     image: media/ch062-one-term.jpg
     alt: "Aswang Operatives new chapter card: Chapter 62, One Term, now live."
@@ -773,7 +1150,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch063-battle-of-mactan
-    draft: true
     at: "2026-12-22 21:00"
     image: media/ch063-battle-of-mactan.jpg
     alt: "Aswang Operatives new chapter card: Chapter 63, Battle of Mactan, now live."
@@ -799,7 +1175,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch064-haring-aswang
-    draft: true
     at: "2026-12-23 21:00"
     image: media/ch064-haring-aswang.jpg
     alt: "Aswang Operatives new chapter card: Chapter 64, Haring Aswang, now live."
@@ -825,7 +1200,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch065-mutya-ng-datu
-    draft: true
     at: "2026-12-24 21:00"
     image: media/ch065-mutya-ng-datu.jpg
     alt: "Aswang Operatives new chapter card: Chapter 65, Mutya ng Datu, now live."
@@ -851,7 +1225,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch066-seeds-and-sigils
-    draft: true
     at: "2026-12-25 21:00"
     image: media/ch066-seeds-and-sigils.jpg
     alt: "Aswang Operatives new chapter card: Chapter 66, Seeds and Sigils, now live."
@@ -877,7 +1250,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch067-long-time-no-see
-    draft: true
     at: "2026-12-26 21:00"
     image: media/ch067-long-time-no-see.jpg
     alt: "Aswang Operatives new chapter card: Chapter 67, Long Time No See, now live."
@@ -903,7 +1275,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch068-arturo
-    draft: true
     at: "2026-12-27 21:00"
     image: media/ch068-arturo.jpg
     alt: "Aswang Operatives new chapter card: Chapter 68, Arturo, now live."
@@ -929,7 +1300,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch069-rony-s-pot
-    draft: true
     at: "2026-12-28 21:00"
     image: media/ch069-rony-s-pot.jpg
     alt: "Aswang Operatives new chapter card: Chapter 69, Rony's Pot, now live."
@@ -955,7 +1325,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch070-glutton
-    draft: true
     at: "2026-12-29 21:00"
     image: media/ch070-glutton.jpg
     alt: "Aswang Operatives new chapter card: Chapter 70, Glutton, now live."
@@ -981,7 +1350,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch071-redacted
-    draft: true
     at: "2026-12-30 21:00"
     image: media/ch071-redacted.jpg
     alt: "Aswang Operatives new chapter card: Chapter 71, Redacted, now live."
@@ -1007,7 +1375,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch072-go-home
-    draft: true
     at: "2026-12-31 21:00"
     image: media/ch072-go-home.jpg
     alt: "Aswang Operatives new chapter card: Chapter 72, Go Home, now live."
@@ -1033,7 +1400,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch073-mr-president
-    draft: true
     at: "2027-01-01 21:00"
     image: media/ch073-mr-president.jpg
     alt: "Aswang Operatives new chapter card: Chapter 73, Mr. President, now live."
@@ -1059,7 +1425,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch074-the-eighteen
-    draft: true
     at: "2027-01-02 21:00"
     image: media/ch074-the-eighteen.jpg
     alt: "Aswang Operatives new chapter card: Chapter 74, The Eighteen, now live."
@@ -1085,7 +1450,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch075-the-same-question
-    draft: true
     at: "2027-01-03 21:00"
     image: media/ch075-the-same-question.jpg
     alt: "Aswang Operatives new chapter card: Chapter 75, The Same Question, now live."
@@ -1111,7 +1475,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch076-lin-aw
-    draft: true
     at: "2027-01-04 21:00"
     image: media/ch076-lin-aw.jpg
     alt: "Aswang Operatives new chapter card: Chapter 76, Lin-aw, now live."
@@ -1137,7 +1500,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch077-now-i-ll-work
-    draft: true
     at: "2027-01-05 21:00"
     image: media/ch077-now-i-ll-work.jpg
     alt: "Aswang Operatives new chapter card: Chapter 77, Now I'll Work, now live."
@@ -1163,7 +1525,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch078-nine-minutes
-    draft: true
     at: "2027-01-06 21:00"
     image: media/ch078-nine-minutes.jpg
     alt: "Aswang Operatives new chapter card: Chapter 78, Nine Minutes, now live."
@@ -1189,7 +1550,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch079-annex-c
-    draft: true
     at: "2027-01-07 21:00"
     image: media/ch079-annex-c.jpg
     alt: "Aswang Operatives new chapter card: Chapter 79, Annex C, now live."
@@ -1215,7 +1575,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch080-lalamove
-    draft: true
     at: "2027-01-08 21:00"
     image: media/ch080-lalamove.jpg
     alt: "Aswang Operatives new chapter card: Chapter 80, Lalamove, now live."
@@ -1241,7 +1600,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch081-minimum-order
-    draft: true
     at: "2027-01-09 21:00"
     image: media/ch081-minimum-order.jpg
     alt: "Aswang Operatives new chapter card: Chapter 81, Minimum Order, now live."
@@ -1267,7 +1625,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch082-t-l
-    draft: true
     at: "2027-01-10 21:00"
     image: media/ch082-t-l.jpg
     alt: "Aswang Operatives new chapter card: Chapter 82, T.L., now live."
@@ -1293,7 +1650,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch083-siopao
-    draft: true
     at: "2027-01-11 21:00"
     image: media/ch083-siopao.jpg
     alt: "Aswang Operatives new chapter card: Chapter 83, Siopao, now live."
@@ -1319,7 +1675,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch084-blessing
-    draft: true
     at: "2027-01-12 21:00"
     image: media/ch084-blessing.jpg
     alt: "Aswang Operatives new chapter card: Chapter 84, Blessing, now live."
@@ -1345,7 +1700,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch085-wake
-    draft: true
     at: "2027-01-13 21:00"
     image: media/ch085-wake.jpg
     alt: "Aswang Operatives new chapter card: Chapter 85, Wake, now live."
@@ -1371,7 +1725,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch086-capiz
-    draft: true
     at: "2027-01-14 21:00"
     image: media/ch086-capiz.jpg
     alt: "Aswang Operatives new chapter card: Chapter 86, Capiz, now live."
@@ -1397,7 +1750,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch087-ayala-avenue
-    draft: true
     at: "2027-01-15 21:00"
     image: media/ch087-ayala-avenue.jpg
     alt: "Aswang Operatives new chapter card: Chapter 87, Ayala Avenue, now live."
@@ -1423,7 +1775,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch088-receipt
-    draft: true
     at: "2027-01-16 21:00"
     image: media/ch088-receipt.jpg
     alt: "Aswang Operatives new chapter card: Chapter 88, Receipt, now live."
@@ -1449,7 +1800,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch089-third-pot
-    draft: true
     at: "2027-01-17 21:00"
     image: media/ch089-third-pot.jpg
     alt: "Aswang Operatives new chapter card: Chapter 89, Third Pot, now live."
@@ -1475,7 +1825,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch090-helmet-rice
-    draft: true
     at: "2027-01-18 21:00"
     image: media/ch090-helmet-rice.jpg
     alt: "Aswang Operatives new chapter card: Chapter 90, Helmet Rice, now live."
@@ -1501,7 +1850,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch091-undertow
-    draft: true
     at: "2027-01-19 21:00"
     image: media/ch091-undertow.jpg
     alt: "Aswang Operatives new chapter card: Chapter 91, Undertow, now live."
@@ -1527,7 +1875,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch092-warm-for-twelve-hours
-    draft: true
     at: "2027-01-20 21:00"
     image: media/ch092-warm-for-twelve-hours.jpg
     alt: "Aswang Operatives new chapter card: Chapter 92, Warm for Twelve Hours, now live."
@@ -1553,7 +1900,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch093-boots
-    draft: true
     at: "2027-01-21 21:00"
     image: media/ch093-boots.jpg
     alt: "Aswang Operatives new chapter card: Chapter 93, Boots, now live."
@@ -1579,7 +1925,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch094-the-free-sticker
-    draft: true
     at: "2027-01-22 21:00"
     image: media/ch094-the-free-sticker.jpg
     alt: "Aswang Operatives new chapter card: Chapter 94, The Free Sticker, now live."
@@ -1605,7 +1950,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch095-the-dentist
-    draft: true
     at: "2027-01-23 21:00"
     image: media/ch095-the-dentist.jpg
     alt: "Aswang Operatives new chapter card: Chapter 95, The Dentist, now live."
@@ -1631,7 +1975,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch096-the-count
-    draft: true
     at: "2027-01-24 21:00"
     image: media/ch096-the-count.jpg
     alt: "Aswang Operatives new chapter card: Chapter 96, The Count, now live."
@@ -1657,7 +2000,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch097-fifteen-minutes
-    draft: true
     at: "2027-01-25 21:00"
     image: media/ch097-fifteen-minutes.jpg
     alt: "Aswang Operatives new chapter card: Chapter 97, Fifteen Minutes, now live."
@@ -1683,7 +2025,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch098-late-already
-    draft: true
     at: "2027-01-26 21:00"
     image: media/ch098-late-already.jpg
     alt: "Aswang Operatives new chapter card: Chapter 98, Late Already, now live."
@@ -1709,7 +2050,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch099-hold
-    draft: true
     at: "2027-01-27 21:00"
     image: media/ch099-hold.jpg
     alt: "Aswang Operatives new chapter card: Chapter 99, Hold, now live."
@@ -1735,7 +2075,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch100-sailmaker-s-stitch
-    draft: true
     at: "2027-01-28 21:00"
     image: media/ch100-sailmaker-s-stitch.jpg
     alt: "Aswang Operatives new chapter card: Chapter 100, Sailmaker's Stitch, now live."
@@ -1761,7 +2100,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch101-spit
-    draft: true
     at: "2027-01-29 21:00"
     image: media/ch101-spit.jpg
     alt: "Aswang Operatives new chapter card: Chapter 101, Spit, now live."
@@ -1787,7 +2125,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch102-an-incident
-    draft: true
     at: "2027-01-30 21:00"
     image: media/ch102-an-incident.jpg
     alt: "Aswang Operatives new chapter card: Chapter 102, An Incident, now live."
@@ -1813,7 +2150,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch103-for-his-pen
-    draft: true
     at: "2027-01-31 21:00"
     image: media/ch103-for-his-pen.jpg
     alt: "Aswang Operatives new chapter card: Chapter 103, For His Pen, now live."
@@ -1839,7 +2175,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch104-reads-both
-    draft: true
     at: "2027-02-01 21:00"
     image: media/ch104-reads-both.jpg
     alt: "Aswang Operatives new chapter card: Chapter 104, Reads Both, now live."
@@ -1865,7 +2200,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch105-tea
-    draft: true
     at: "2027-02-02 21:00"
     image: media/ch105-tea.jpg
     alt: "Aswang Operatives new chapter card: Chapter 105, Tea, now live."
@@ -1891,7 +2225,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch106-out-of-nothing
-    draft: true
     at: "2027-02-03 21:00"
     image: media/ch106-out-of-nothing.jpg
     alt: "Aswang Operatives new chapter card: Chapter 106, Out of Nothing, now live."
@@ -1917,7 +2250,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch107-always-sir
-    draft: true
     at: "2027-02-04 21:00"
     image: media/ch107-always-sir.jpg
     alt: "Aswang Operatives new chapter card: Chapter 107, Always, Sir, now live."
@@ -1943,7 +2275,6 @@ posts:
           New chapter every day at 9 PM (GMT+3).
 
   - id: rel-ch108-boiled-dry
-    draft: true
     at: "2027-02-05 21:00"
     image: media/ch108-boiled-dry.jpg
     alt: "Aswang Operatives new chapter card: Chapter 108, Boiled Dry, now live."

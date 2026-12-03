@@ -2,8 +2,8 @@ name: Autopost
 
 on:
   schedule:
-    # Every hour at :17 (UTC). GitHub may start scheduled runs a few minutes late.
-    - cron: "17 * * * *"
+    # Every 15 minutes. GitHub may start scheduled runs a few minutes late.
+    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -25,6 +25,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main # the latest log, even if this run waited behind another one
+
+      - name: Note which commit the images come from
+        run: echo "AUTOPOST_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - uses: actions/setup-python@v6
         with:

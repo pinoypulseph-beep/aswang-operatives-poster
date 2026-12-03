@@ -20,7 +20,7 @@ FIRST_DATE = date(2026, 12, 3)
 TIME = "21:00"  # in the timezone set in config.yml (GMT+3)
 LAST_CHAPTER = 108
 PATREON_LEAD = 15
-DRAFT = True  # flip to False (and rerun) when you're ready for these to go live
+DRAFT = False  # set to True (and rerun) to pause these
 
 RR = "https://www.royalroad.com/fiction/201605/aswang-operatives"
 SH = "https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/"
