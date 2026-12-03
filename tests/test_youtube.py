@@ -59,6 +59,15 @@ def test_test_video_uploads_private_and_deletes(monkeypatch, video):
     assert http.find("POST", "playlistItems")["json"]["snippet"]["resourceId"]["videoId"] == "vid9"
 
 
+def test_demo_video_keeps_the_private_upload(monkeypatch, video):
+    http = fake(monkeypatch, privacy="private")
+    result = youtube.YouTube(ENV).test_video(Rendered("t", None, None, "", video_path=video), keep=True)
+    assert http.find("POST", "upload/youtube")["json"]["status"]["privacyStatus"] == "private"
+    assert http.find("POST", "playlistItems")
+    assert not [m for m, _, _ in http.calls if m == "DELETE"]
+    assert "kept" in result
+
+
 def test_title_defaults_to_first_line():
     r = Rendered("\nFirst line here\nSecond", None, None, "")
     assert youtube.YouTube.title_for(r) == "First line here"

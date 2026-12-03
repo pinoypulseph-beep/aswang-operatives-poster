@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test credentials, dry-run = show what's due, post = publish what's due, test-video = upload the next Reel without publishing"
+        description: "check = test credentials, dry-run = show what's due, post = publish what's due, test-video = upload the next Reel without publishing, demo-video = upload the next Reel to YouTube as private and keep it"
         type: choice
-        options: [check, dry-run, post, test-video]
+        options: [check, dry-run, post, test-video, demo-video]
         default: check
       platform:
         description: "check / test-video: test just this platform, e.g. youtube, even if paused (blank = all)"

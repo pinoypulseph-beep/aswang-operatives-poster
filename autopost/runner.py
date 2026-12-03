@@ -191,8 +191,10 @@ def check(project: Project, env: Mapping[str, str], platform: str | None = None)
 
 
 def test_video(project: Project, env: Mapping[str, str], post_id: str | None = None,
-               platform: str | None = None) -> int:
-    """Upload the next video post to each video platform (or just `platform`) without publishing it."""
+               platform: str | None = None, keep: bool = False) -> int:
+    """Upload the next video post to each video platform (or just `platform`) without publishing it.
+
+    keep=True (YouTube only) leaves the private upload in place instead of deleting it."""
     posts = [p for p in sorted(project.posts, key=lambda p: p.at) if p.video and (post_id in (None, p.id))]
     upcoming = [p for p in posts if any(not project.log.get(p.id, n) for n in project.targets(p))] or posts
     if not upcoming:
@@ -216,7 +218,9 @@ def test_video(project: Project, env: Mapping[str, str], post_id: str | None = N
             failures += 1
             continue
         try:
-            log.info(f"OK {cls.label}: {cls(env).test_video(rendered)}")
+            client = cls(env)
+            result = client.test_video(rendered, keep=True) if keep else client.test_video(rendered)
+            log.info(f"OK {cls.label}: {result}")
         except Exception as e:
             log.error(f"{cls.label}: video test failed: {e}")
             failures += 1

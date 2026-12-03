@@ -1,4 +1,4 @@
-"""Command line: python -m autopost {validate,dry-run,post,check,test-video}"""
+"""Command line: python -m autopost {validate,dry-run,post,check,test-video,demo-video}"""
 from __future__ import annotations
 
 import argparse
@@ -16,6 +16,7 @@ COMMANDS = {
     "post": "publish every post that is due",
     "check": "test each platform's credentials without posting",
     "test-video": "upload the next video post without publishing it",
+    "demo-video": "upload the next video post to YouTube as private and keep it (for a screencast)",
 }
 
 
@@ -32,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
         project = Project(args.root)
         now = datetime.now(timezone.utc)
         if args.now:
-            if args.command in ("post", "check", "test-video"):
+            if args.command in ("post", "check", "test-video", "demo-video"):
                 parser.error("--now only works with dry-run and validate")
             now = parse_time(args.now, project.config.timezone)
     except (ConfigError, ValueError) as e:
@@ -45,6 +46,8 @@ def main(argv: list[str] | None = None) -> int:
         return runner.check(project, os.environ, args.platform)
     if args.command == "test-video":
         return runner.test_video(project, os.environ, args.post, args.platform)
+    if args.command == "demo-video":
+        return runner.test_video(project, os.environ, args.post, "youtube", keep=True)
     return runner.publish(project, os.environ, now, dry_run=args.command == "dry-run")
 
 

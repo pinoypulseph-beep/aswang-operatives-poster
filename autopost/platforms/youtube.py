@@ -95,8 +95,10 @@ class YouTube(Platform):
         call("POST", f"{API}/playlistItems", params={"part": "snippet"}, headers=self._auth(), json={
             "snippet": {"playlistId": self.playlist, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
 
-    def test_video(self, r: Rendered) -> str:
-        """The whole publishing flow on a private copy, which is then deleted (deleting also removes it from the playlist)."""
+    def test_video(self, r: Rendered, keep: bool = False) -> str:
+        """The whole publishing flow on a private copy, which is then deleted (deleting also removes it from the playlist).
+
+        With keep=True the private copy stays, so it can be shown in YouTube Studio (e.g. for a screencast)."""
         title = self.title_for(r)
         video = self._upload(r, "private")
         vid = video["id"]
@@ -104,6 +106,10 @@ class YouTube(Platform):
         if self.playlist:
             self._add_to_playlist(vid)
             steps.append(f"added it to playlist {self.playlist}")
+        if keep:
+            steps.append(f"kept it as private: https://studio.youtube.com/video/{vid}/edit")
+            log.info("   " + "\n   ".join(steps))
+            return "full upload flow works (private demo video kept; delete it in YouTube Studio when done)"
         call("DELETE", f"{API}/videos", params={"id": vid}, headers=self._auth())
         steps.append("deleted it again")
         log.info("   " + "\n   ".join(steps))
