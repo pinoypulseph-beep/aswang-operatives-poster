@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Windsor_ai_for_Social_Media__execute_action",
+      "mcp__Windsor_ai_for_Social_Media__list_actions",
+      "Bash(python3 scripts/windsor_next.py *)",
+      "Bash(git pull *)",
+      "Bash(git add content/posted.json)",
+      "Bash(git push *)"
+    ]
+  }
+}
