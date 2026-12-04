@@ -184,3 +184,141 @@ cards:
 
     “You are. Look at the shoes.”'
   by: Capt. Mendoza, teaching
+# Dec 6-12: lore cards at 11 AM, funny cards at 6 PM (GMT+3)
+- name: f14-sigbin
+  type: hook
+  kicker: Philippine folklore · Sigbin
+  headline: It walks backward.
+  body: Haunches first, its head hanging upside down between its hind legs, ears that meet over its skull with a flat clap. It keeps to the old aswang families. Capt. Mendoza calls it “a pest.”
+- name: f15-shut-your-mouth
+  type: quote
+  kicker: Chapter 39 · Feeding Lessons
+  quote: '“Put the phone down. Sit. And shut your mouth.”
+
+    “Sir, my wife has been trying that for twenty-two years.”'
+  by: Lt. Robles & MSgt. Alcantara
+- name: f16-musang
+  type: quote
+  kicker: Chapter 21 · Peek-a-Boo
+  quote: They had called themselves the Musang. The civet. The small night hunter, the thing nobody sees until the chickens go missing.
+- name: f17-ice-cream
+  type: hook
+  kicker: Chapter 43 · Halo-Halo
+  headline: At midnight, sir.
+  headline_max: 130
+  body: A dry-cleaning van in a rice paddy. A farmer with the tag still on his hat, touching his ear. And an ice cream vendor on an empty road, ringing his bell, patiently, at the cows.
+- name: f18-manananggal
+  type: quote
+  kicker: Philippine folklore · Manananggal
+  quote: Manananggal. Female. Daytime, a perfectly nice woman. Nighttime, she splits at the waist and the upper body flies. Don't laugh, Perez.
+  by: Capt. Mike Mendoza · Chapter 37
+- name: f19-vasquez
+  type: dossier
+  kicker: Personnel file · Shadow Team
+  person: Raymund Vasquez
+  aka: Sergeant · "Shadow Three"
+  fields:
+  - - Call sign
+    - Shadow Three
+  - - Unit
+    - REDACTED
+  - - Job
+    - Point man, tracker
+  - - Reads
+    - Footprints, ferns
+  - - Writing hand
+    - Right (he'll tell you)
+  notes: Walks first so the others don't have to. Can tell from a heel print that a man walked backward, and which leg he favors. First on the team to see something that shouldn't be there.
+  quote: Left arm! I'm right-handed, sir! It's fine!
+- name: f20-tiktik
+  type: hook
+  kicker: Philippine folklore · Tik-tik
+  headline: Tik. Tik. Tik.
+  body: It's named for its call. The old folks say the softer the clicking, the closer it is. Capt. Mendoza heard it once in the coconut palms as a boy, and he has never told anyone.
+- name: f21-burn-the-forest
+  type: quote
+  kicker: Chapter 16 · A Stone on Paper
+  quote: '“Burn the forest.”
+
+    “Figuratively.”
+
+    “Of course, sir.”
+
+    “Literally, if it comes to that.”'
+  by: The President & his Executive Secretary
+- name: f22-vampires
+  type: hook
+  kicker: Chapter 37 · Hunter's Primer
+  headline: Not a vampire.
+  body: '“You''re in the mirror. I''m told that''s not supposed to be true.” “That''s vampires.” “Fine. I don''t know the rules. That''s the point.”'
+- name: f23-asano
+  type: dossier
+  kicker: Personnel file · Shadow Team
+  person: Matt Asano
+  aka: Private First Class · Demolitions
+  fields:
+  - - Carries
+    - C4, Claymores, RPG-7
+  - - Unit
+    - REDACTED
+  - - Talks to
+    - The rocket ("baby boy")
+  - - Drives
+    - Ten under the limit
+  - - Once defused
+    - A landmine, by its manual
+  notes: Calm, grinning, and does everything by the manual. Signals a full second before every lane change, as if the van might need time to think about it.
+  quote: I have to be, sir. I only get to be wrong once.
+  stamp: Does not exist
+- name: f24-lola-pacing
+  type: dossier
+  kicker: Personnel file · Jamindan, Capiz
+  person: Lola Pacing
+  aka: Albularyo · Folk healer
+  fields:
+  - - Age
+    - 100-something, give or take a war
+  - - Trade
+    - Albularyo
+  - - Says
+    - Almost nothing
+  - - Her dog
+    - Barks at everyone
+  - - Except
+    - Sean
+  notes: White hair in a braid, a man's cardigan, a face like a dried apple. Her dog has barked at the priest, the postman, and a butterfly, once. It hasn't made a sound since Sean arrived.
+  quote: The ones who are new always get visitors.
+- name: f25-tarlac
+  type: hook
+  kicker: Running joke · Aswang Operatives
+  headline: Cousin. From Tarlac.
+  headline_max: 130
+  body: Hidden in a jeep under three sacks of rice? A cousin from Tarlac. Carrying boxes at the prosecutor's office? Cousin from Tarlac. Nonoy wants to know who the stranger is? “He's from Tarlac,” said Alcantara, as though that covered it.
+- name: f26-old-scam
+  type: quote
+  kicker: Chapter 45 · Backwards
+  quote: '“Everyone''s been praying over a chemistry experiment.”
+
+    “That''s a scam.”
+
+    “It''s an extremely old scam.”'
+  by: Capt. Mendoza & Cpl. Perez
+- name: f27-tecson
+  type: dossier
+  kicker: Personnel file · Shadow Team
+  person: Roy Tecson
+  aka: Technical Sergeant · Sniper
+  fields:
+  - - Rifle
+    - Scoped SIG
+  - - Unit
+    - REDACTED
+  - - Range
+    - 600 m, easily
+  - - Position
+    - Rear guard
+  - - Words per day
+    - Few
+  notes: Can cross a slope on his belly without disturbing a single leaf. Says nothing for a good while, which from Tecson is an essay.
+  quote: Ninety-eight, sir. I like to leave a few for the surprise.
+  stamp: Does not exist

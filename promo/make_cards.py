@@ -193,7 +193,7 @@ def hook_card(card: dict, series: dict, seed: int) -> Image.Image:
     corner_ticks(d)
     kicker(d, card["kicker"])
     box_w = W - 2 * MARGIN
-    hf, hlines, hsize = fit(card["headline"].upper(), "sans", 190, 80, box_w, 560, 1.02, weight=700)
+    hf, hlines, hsize = fit(card["headline"].upper(), "sans", card.get("headline_max", 190), 80, box_w, 560, 1.02, weight=700)
     y = 300
     glyph_bottom = y
     for line in hlines:
