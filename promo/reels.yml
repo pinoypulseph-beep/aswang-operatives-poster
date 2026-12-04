@@ -95,3 +95,359 @@ reels:
 
     “You are. Look at the shoes.”'
   by: Capt. Mendoza, teaching
+- name: r01-leech
+  type: quote
+  kicker: Chapter 1 · Sign
+  quote: A leech was an honest parasite. It wanted one thing, said so with its whole body, and filed no paperwork.
+- name: r02-five-grenades
+  type: quote
+  kicker: Chapter 7 · The Ravine
+  quote: '“Sir, I have five grenades.”
+
+    “Then make five grenades sound like fifty.”'
+- name: r03-too-handsome
+  type: quote
+  kicker: Chapter 15 · Mon
+  quote: '“I''m not afraid,” he growled, “because I am an aswang! Bwaaaah!”
+
+    “You''re too handsome to be an aswang, Manong,” she announced.'
+  by: Sean & Lisa, 6
+- name: r04-not-here-for-me
+  type: quote
+  kicker: Chapter 7 · The Ravine
+  quote: “They have been with us since the cave, Lieutenant,” he said softly. “They are not here for me.”
+  by: Ka Toto
+- name: r05-negotiating
+  type: quote
+  kicker: Chapter 4 · Root
+  quote: “I'm not resting, Sergeant,” Asano said into the mud. “I'm negotiating.”
+- name: r06-sinigang
+  type: quote
+  kicker: Chapter 17 · Janice
+  quote: Is everything going to taste like this now? Is that the price?
+  by: Sean Robles
+- name: r07-something-has-woken
+  type: quote
+  kicker: Chapter 26 · The Light Goes Out
+  quote: “Something has woken,” said the man with the keys. “Somewhere. And it has called out. And this has heard it.”
+- name: r08-a-million
+  type: quote
+  kicker: Chapter 23 · Entertainment
+  quote: '“A million? Do you know what I could buy with that? I could buy a—”
+
+    He never said what.'
+- name: r09-how-often
+  type: quote
+  kicker: Chapter 19 · Clucky
+  quote: A thing out of the oldest stories of the islands … and it was kneeling in the wet grass working out how often it had to eat.
+- name: r10-seven-men
+  type: quote
+  kicker: Chapter 14 · Bravo Company
+  quote: '“One shot, one kill. Chest or head. A hundred men.”
+
+    “All I am permitted to tell you, Mike, is that there were seven men.”'
+- name: r11-an-eyebrow
+  type: quote
+  kicker: Chapter 40 · The Man in the Grass
+  quote: '“You said that about the airport.”
+
+    “And the airport went fine.”
+
+    “You wore an eyebrow.”
+
+    “I was not recognized,” said Sean, with dignity.'
+- name: r12-take-care-of-clucky
+  type: quote
+  kicker: Chapter 20 · Eight Minutes
+  quote: '“I''ll take care of Clucky,” he said.
+
+    “She''s very shy.”
+
+    “I know.”
+
+    “Don''t let her out in the rain.”
+
+    “I won''t.”'
+  by: Sean & Lisa
+- name: r13-peek-a-boo
+  type: hook
+  kicker: Chapter 21 · Peek-a-Boo
+  headline: Peek-a-boo!
+  body: A sniper team on a ridge, in the rain. Then a wet, pale, muddy, grinning face, hanging upside down a hand's breadth from his own.
+- name: r14-grumpy-or-handsome
+  type: quote
+  kicker: Chapter 28 · They
+  quote: '“Which of the two. The grumpy one or the handsome one?”
+
+    “The handsome one, sir?”
+
+    “Ah.”'
+  by: The President
+- name: r15-your-purpose
+  type: hook
+  kicker: Chapter 30 · Sandugo
+  headline: What is your purpose, aswang?
+  body: An aswang hunter walks up to the monster unarmed, holding a little bottle of oil that won't stop boiling.
+- name: r16-southeast
+  type: quote
+  kicker: Chapter 2 · The Crate
+  quote: '“Southeast,” Ka Toto said calmly, “is a bad direction.”
+
+    “Bad for whom, sir?”
+
+    “For anyone.” … “Even the aswang stay away from it.”
+
+    “I''ll add it to the risk assessment.”'
+- name: r17-nice-goat
+  type: quote
+  kicker: Chapter 31 · Clucky Two
+  quote: '“You''re very dirty, Manong.”
+
+    “I was in a creek.”
+
+    “You smell like a goat.”
+
+    “Lisa,” said her mother.
+
+    “A nice goat.”'
+- name: r18-doesnt-bury
+  type: quote
+  kicker: Chapter 29 · Lana
+  quote: An aswang doesn't bury what it kills, he thought. It never has. It drops the husk where it falls and leaves it for the dogs.
+- name: r19-hole-in-the-stars
+  type: quote
+  kicker: Chapter 40 · The Man in the Grass
+  quote: It was darker than the night. The stars did not stop behind it. They were simply missing in the outline, as if someone had cut a man out of the sky and left the shape.
+- name: r20-artillery
+  type: quote
+  kicker: Chapter 8 · Danger Close
+  quote: '“In my day artillery was a man named Sergeant and a prayer!”
+
+    “In your day you had no artillery, Sergeant!”
+
+    “Exactly! And look at us!”'
+- name: r21-cleared-by-hand
+  type: quote
+  kicker: Chapter 18 · The Mayor
+  quote: “My father cleared this land by hand,” Noel said. “With a bolo and a carabao. It's the only thing I was ever given. My daughter learned to walk on it. I already said no.”
+- name: r22-they
+  type: quote
+  kicker: Chapter 28 · They
+  quote: '“They?” said the mayor.
+
+    “They, sir.”
+
+    …
+
+    “I''m going to die.”'
+- name: r23-pimple
+  type: quote
+  kicker: Chapter 36 · Bridge
+  quote: I killed armed men on Monday, he thought, and a boy with a pimple nearly finished me on Friday.
+- name: r24-fuel-gauge
+  type: quote
+  kicker: Chapter 37 · Hunter's Primer
+  quote: '“That''s a fuel gauge.”
+
+    “Yes.”
+
+    “And when it hits empty.”
+
+    “Black,” said Sean. “Then it isn''t me.”'
+- name: r25-box-at-the-bottom
+  type: quote
+  kicker: Chapter 35 · The Day Before
+  quote: He had spent forty years fighting a war he didn't believe in, among men who believed in everything, and all the while there had been this other war underneath, quiet and slow and very old, with a box at the bottom of it.
+  per_word: 0.22
+  by: Ka Toto
+- name: r26-do-it-second
+  type: quote
+  kicker: Chapter 10 · Unavailable
+  quote: '“Whatever you''re thinking of doing, I''d like you to do it second.”
+
+    “I''m not thinking of anything, Sergeant.”
+
+    “That''s the worst kind.”'
+  by: Tatang & Sean
+- name: r27-thank-you-for-burying
+  type: quote
+  kicker: Chapter 31 · Clucky Two
+  quote: '“Thank you for burying her,” she whispered.
+
+    I drained her pet, he thought. And she''s thanking me.'
+- name: r28-give-in
+  type: quote
+  kicker: Chapter 41 · Southbound
+  quote: “You are still too weak.” … “Listen to your body,” it said. “Give in to the urge. Only then can you be worthy.”
+- name: r29-white-vios
+  type: quote
+  kicker: Chapter 43 · Halo-Halo
+  quote: “They were told to watch a white Vios,” said Tecson. “Give them one.”
+- name: r30-decent-thing
+  type: quote
+  kicker: Chapter 30 · Sandugo
+  quote: “I'm going to hide you,” said Mendoza, “because in forty years of my family's work, you're the first one who ever did a decent thing when nobody was watching.”
+- name: r31-visitors
+  type: quote
+  kicker: Chapter 31 · Clucky Two
+  quote: “Because the ones who are new,” said Lola Pacing, “always get visitors.”
+- name: r32-its-smoking
+  type: quote
+  kicker: Chapter 5 · Breaking Contact
+  quote: '“It isn''t on fire, sir,” Tecson said. “It''s smoking.”
+
+    “Thank you, Sergeant. I''ll relax.”'
+- name: r33-pray-for-clucky
+  type: quote
+  kicker: Chapter 22 · The Funnel
+  quote: '“Tatay, is Manong Mon going to be okay?”
+
+    “I don''t know, Lisa… But let''s just hope and pray that he is.”
+
+    “I''ll pray for him. And for Clucky.”'
+- name: r34-christmas
+  type: quote
+  kicker: Chapter 45 · Backwards
+  quote: “What are you waiting for?” he said. “Christmas? Tecson. Shoot them.”
+- name: r35-still-angry
+  type: quote
+  kicker: Chapter 17 · Janice
+  quote: '“Thank you,” she said coldly.
+
+    “You''re welcome.”
+
+    “I''m still angry.”
+
+    “That''s fair.”'
+  by: Lisa, 6, and Sean
+- name: r36-call-me-sir
+  type: quote
+  kicker: Chapter 8 · Danger Close
+  quote: '“Then tell me, Lieutenant. Why do you still call me sir?”
+
+    “Because you''re a human being. Sir.”'
+  by: Ka Toto & Sean
+- name: r37-nothing-youd-believe
+  type: quote
+  kicker: Chapter 33 · Friday at Dawn
+  quote: '“I saw something,” he said, very low. “On Monday night. On the hill.”
+
+    “What did you see?”
+
+    “Nothing you''d believe, ma''am.”'
+  by: Efren Baltazar
+- name: r38-im-old
+  type: quote
+  kicker: Chapter 38 · The Vice President
+  quote: '“You''re early.”
+
+    “I''m old,” said Mendoza. “It''s the same thing.”'
+- name: r39-a-tuesday
+  type: quote
+  kicker: Chapter 33 · Friday at Dawn
+  quote: '“I''m sorry,” said Martin Romolo. “Who?”
+
+    It had been an errand. It had been a Tuesday.'
+- name: r40-perfect-perimeter
+  type: quote
+  kicker: Chapter 1 · Sign
+  quote: “It was a perfect perimeter,” Ka Toto said, still smiling. “It kept everyone out except the man I was waiting for.”
+- name: r41-benevolent
+  type: quote
+  kicker: Chapter 20 · Eight Minutes
+  quote: “I am a benevolent man,” he said. He said it aloud, to the glass, with real feeling.
+  by: Mayor Martin Romolo
+- name: r42-it-tasted
+  type: quote
+  kicker: Chapter 39 · Feeding Lessons
+  quote: A week of paper. Crackers, Coke, lozenges. And now this. The one thing that had tasted of anything since the river.
+- name: r43-five-hundred-years
+  type: quote
+  kicker: Chapter 35 · The Day Before
+  quote: It shook. It spoke. For the first time in five hundred years.
+- name: r44-i-am-the-meat
+  type: quote
+  kicker: Chapter 45 · Backwards
+  quote: '“You''re the meatiest one here, Perez. They''ll come for you.”
+
+    … and he thought: I am the meat.'
+- name: r45-second-pair
+  type: quote
+  kicker: Chapter 40 · The Man in the Grass
+  quote: The left sole had come off at the toe and been mended with black electrical tape, by someone who had done it before and expected to do it again. A man who couldn't afford a second pair.
+  per_word: 0.22
+- name: r46-half
+  type: quote
+  kicker: Chapter 24 · Half
+  quote: It was Sean's grin. … It was half of one and half of the other.
+- name: r47-throwing-rocks
+  type: quote
+  kicker: Chapter 7 · The Ravine
+  quote: '“If they come again, we''re going to be throwing rocks.”
+
+    “We''ll start with the big ones, Corporal.”'
+- name: r48-didnt-ask
+  type: quote
+  kicker: Chapter 40 · The Man in the Grass
+  quote: '“You didn''t ask him, Sean.”
+
+    “I told him.”
+
+    “It isn''t the same thing.”'
+  by: Mendoza & Sean
+- name: r49-tarlac
+  type: quote
+  kicker: Chapter 38 · The Vice President
+  quote: '“Cousin from Tarlac?” said Barthos, pleasantly.
+
+    “A good country, Tarlac. … Honest people. Hard workers.” … “Give my regards to the family.”'
+  by: Vice President Macky Barthos
+- name: r50-boar
+  type: quote
+  kicker: Chapter 37 · Hunter's Primer
+  quote: '“Why a boar?”
+
+    “Because,” said Mendoza, “when a thing like that wants to kill you in the forest, it wants to arrive in a hurry.”'
+- name: r51-wont-even-know
+  type: quote
+  kicker: Chapter 25 · Bluish White
+  quote: If I wait too long, I'll do it anyway, and I won't even know.
+  by: Sean Robles
+- name: r52-its-him
+  type: quote
+  kicker: Chapter 42 · The Urge
+  quote: '“Colonel. The President is up. He''d like to know if it''s him.”
+
+    “Yes, sir,” he said. “Tell him it''s him.”'
+- name: r53-out-of-a-funeral
+  type: quote
+  kicker: Chapter 36 · Bridge
+  quote: Thirty years I hunted these things. I never once had to talk one out of a funeral.
+  by: Capt. Mike Mendoza
+- name: r54-never-full
+  type: quote
+  kicker: Chapter 39 · Feeding Lessons
+  quote: '“Fresh, Sean. Minutes.”
+
+    “Never full. Full is how the stories start.”'
+  by: Capt. Mike Mendoza
+- name: r55-very-bad-reason
+  type: quote
+  kicker: Chapter 3 · Southeast
+  quote: “Either a very good pilot,” he said, “or a very bad reason.”
+- name: r56-we-are-musang
+  type: quote
+  kicker: Chapter 5 · Breaking Contact
+  quote: '“Team, we can do this. Listen up! New objective: nobody dies today! We are Musang!”
+
+    “Bugah!”'
+- name: r57-because-hes-happy
+  type: quote
+  kicker: Chapter 33 · Friday at Dawn
+  quote: '“Manong,” whispered Lisa. “Why is Tatay crying?”
+
+    “Because he''s happy.”
+
+    “That''s silly.”
+
+    “It is,” said Sean. “It really is.”'
