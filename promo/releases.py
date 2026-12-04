@@ -31,6 +31,8 @@ WP = "https://www.wattpad.com/story/420386415-aswang-operatives"
 RR = "https://www.royalroad.com/fiction/201605/aswang-operatives"
 SH = "https://www.scribblehub.com/series/2648031/aswang-operatives-the-blood-of-musang/"
 PAT = "https://www.patreon.com/collection/2463113"
+# One link on Facebook: the landing page lists every platform.
+LINKS = "https://pinoypulseph-beep.github.io/aswang-operatives-poster/"
 
 TITLES = {
     1: "Sign", 41: "Southbound", 42: "The Urge", 43: "Halo-Halo",
@@ -79,8 +81,8 @@ def both_caption(n: int, facebook: bool) -> str:
     w = n - WATTPAD_LAG
     parts = ["📖 New chapter night!"]
     if facebook:
-        parts.append(f"Wattpad: Chapter {w}, {TITLES.get(w, '')}".rstrip(", ") + f"\n{WP}")
-        parts.append(f"3 chapters ahead on Royal Road and Scribble Hub: Chapter {n}, {TITLES[n]}\n{RR}\n{SH}")
+        parts.append(f"Royal Road & Scribble Hub: Chapter {n}, {TITLES[n]}\n"
+                     + f"Wattpad & Webnovel: Chapter {w}, {TITLES.get(w, '')}".rstrip(", "))
     else:
         parts.append(f"Wattpad: Chapter {w}, {TITLES.get(w, '')}".rstrip(", ")
                      + f"\nRoyal Road & Scribble Hub: Chapter {n}, {TITLES[n]}")
@@ -88,7 +90,8 @@ def both_caption(n: int, facebook: bool) -> str:
         parts.append(TEASERS[n])
     if facebook:
         if n < LAST_CHAPTER:
-            parts.append(f"Can't wait? {patreon_line(n)}: {PAT}")
+            parts.append(f"Can't wait? {patreon_line(n)}.")
+        parts.append(f"📖 Read free, all the links: {LINKS}")
     else:
         line = "Read free on Wattpad (link in bio). Want more? Royal Road and Scribble Hub are 3 chapters ahead"
         line += f", and {patreon_line(n)}." if n < LAST_CHAPTER else "."
@@ -106,9 +109,9 @@ def wattpad_caption(w: int, facebook: bool) -> str:
     head = f"📖 Wattpad: Chapter {w}, {TITLES[w]} is live!" if w < LAST_CHAPTER else f"📖 The final chapter is on Wattpad: Chapter {w}, {TITLES[w]}."
     parts = [head]
     if facebook:
-        parts.append(f"Read it on Wattpad: {WP}")
         if w < LAST_CHAPTER:
-            parts.append(f"Can't wait? All 108 chapters are on Royal Road ({RR}) and Scribble Hub ({SH}).")
+            parts.append("Can't wait? All 108 chapters are on Royal Road and Scribble Hub.")
+        parts.append(f"📖 All the links: {LINKS}")
     else:
         parts.append("Read it on Wattpad (link in bio)." + (" Can't wait? All 108 chapters are on Royal Road and Scribble Hub." if w < LAST_CHAPTER else ""))
     if w == LAST_CHAPTER:
