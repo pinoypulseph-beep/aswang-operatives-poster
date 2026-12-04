@@ -60,6 +60,146 @@
       "via": "windsor"
     }
   },
+  "f14-sigbin": {
+    "facebook": {
+      "id": "122094827217577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-06T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094827217577606",
+      "via": "windsor"
+    }
+  },
+  "f15-shut-your-mouth": {
+    "facebook": {
+      "id": "122094828357577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-06T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094828357577606",
+      "via": "windsor"
+    }
+  },
+  "f16-musang": {
+    "facebook": {
+      "id": "122094828441577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-07T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094828441577606",
+      "via": "windsor"
+    }
+  },
+  "f17-ice-cream": {
+    "facebook": {
+      "id": "122094828579577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-07T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094828579577606",
+      "via": "windsor"
+    }
+  },
+  "f18-manananggal": {
+    "facebook": {
+      "id": "122094828651577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-08T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094828651577606",
+      "via": "windsor"
+    }
+  },
+  "f19-vasquez": {
+    "facebook": {
+      "id": "122094837441577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-08T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094837441577606",
+      "via": "windsor"
+    }
+  },
+  "f20-tiktik": {
+    "facebook": {
+      "id": "122094837945577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-09T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094837945577606",
+      "via": "windsor"
+    }
+  },
+  "f21-burn-the-forest": {
+    "facebook": {
+      "id": "122094843045577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-09T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094843045577606",
+      "via": "windsor"
+    }
+  },
+  "f22-vampires": {
+    "facebook": {
+      "id": "122094845295577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-10T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094845295577606",
+      "via": "windsor"
+    }
+  },
+  "f23-asano": {
+    "facebook": {
+      "id": "122094852879577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-10T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094852879577606",
+      "via": "windsor"
+    }
+  },
+  "f24-lola-pacing": {
+    "facebook": {
+      "id": "122094854277577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-11T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094854277577606",
+      "via": "windsor"
+    }
+  },
+  "f25-tarlac": {
+    "facebook": {
+      "id": "122094854325577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-11T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094854325577606",
+      "via": "windsor"
+    }
+  },
+  "f26-old-scam": {
+    "facebook": {
+      "id": "122094854805577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-12T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094854805577606",
+      "via": "windsor"
+    }
+  },
+  "f27-tecson": {
+    "facebook": {
+      "id": "122094856215577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-12T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094856215577606",
+      "via": "windsor"
+    }
+  },
   "rel-ch044-under-the-bridge": {
     "facebook": {
       "id": "1484298798096041_122094688905577606",
