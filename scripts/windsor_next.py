@@ -7,6 +7,8 @@ content/posted.json stays the single record of what went out.
     python3 scripts/windsor_next.py reel
         Prints the next video post not yet on Facebook, in posts.yml date
         order, as JSON: post_id, video_url, description, remaining.
+        Only a Reel whose time in posts.yml is at most 30 minutes away counts
+        as due; otherwise it prints {"due": false, "next_at": ...}.
         Prints {"done": true} when there are none left.
 
     python3 scripts/windsor_next.py record <post_id> <facebook_post_id>
@@ -18,7 +20,7 @@ from __future__ import annotations
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +29,7 @@ sys.path.insert(0, str(ROOT))
 from autopost.core import Project  # noqa: E402
 
 REPO = "pinoypulseph-beep/aswang-operatives-poster"
+DUE_WINDOW = timedelta(minutes=30)
 
 
 def _pending_reels(project: Project) -> list:
@@ -44,6 +47,8 @@ def next_reel(project: Project) -> dict:
     if not pending:
         return {"done": True}
     post = pending[0]
+    if post.at > datetime.now(timezone.utc) + DUE_WINDOW:
+        return {"due": False, "next_at": post.at.isoformat(), "remaining": len(pending)}
     r = project.render(post, "facebook")
     return {
         "post_id": post.id,
