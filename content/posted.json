@@ -20,11 +20,341 @@
       "via": "windsor"
     }
   },
+  "d02-tatang": {
+    "facebook": {
+      "id": "122094814893577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-04T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094814893577606",
+      "via": "windsor"
+    }
+  },
+  "f01-perez": {
+    "facebook": {
+      "id": "122094814545577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-04T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094814545577606",
+      "via": "windsor"
+    }
+  },
+  "f05-mendoza": {
+    "facebook": {
+      "id": "122094815103577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-05T08:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815103577606",
+      "via": "windsor"
+    }
+  },
+  "f08-lisa": {
+    "facebook": {
+      "id": "122094815199577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-05T15:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815199577606",
+      "via": "windsor"
+    }
+  },
   "rel-ch044-under-the-bridge": {
     "facebook": {
       "id": "1484298798096041_122094688905577606",
       "posted_at": "2026-12-03T23:42:04+00:00",
       "url": "https://www.facebook.com/1484298798096041_122094688905577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch045-backwards": {
+    "facebook": {
+      "id": "122094814965577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-04T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094814965577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch046-crescent": {
+    "facebook": {
+      "id": "122094815289577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-05T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815289577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch047-yellow-bulb": {
+    "facebook": {
+      "id": "122094815493577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-06T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815493577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch048-silver": {
+    "facebook": {
+      "id": "122094815553577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-07T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815553577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch049-seven": {
+    "facebook": {
+      "id": "122094815661577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-08T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815661577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch050-companion": {
+    "facebook": {
+      "id": "122094815733577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-09T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815733577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch051-lola": {
+    "facebook": {
+      "id": "122094815847577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-10T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815847577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch052-boss": {
+    "facebook": {
+      "id": "122094815961577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-11T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094815961577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch053-skyflakes": {
+    "facebook": {
+      "id": "122094816039577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-12T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094816039577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch054-plausible-deniability": {
+    "facebook": {
+      "id": "122094816609577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-13T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094816609577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch055-dead-air": {
+    "facebook": {
+      "id": "122094816861577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-14T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094816861577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch056-aling-lerona": {
+    "facebook": {
+      "id": "122094817035577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-15T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094817035577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch057-babaylan": {
+    "facebook": {
+      "id": "122094817113577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-16T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094817113577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch058-kandili": {
+    "facebook": {
+      "id": "122094817293577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-17T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094817293577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch059-smoke": {
+    "facebook": {
+      "id": "122094817791577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-18T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094817791577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch060-the-compass": {
+    "facebook": {
+      "id": "122094817917577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-19T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094817917577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch061-the-offer": {
+    "facebook": {
+      "id": "122094818169577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-20T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094818169577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch062-one-term": {
+    "facebook": {
+      "id": "122094818301577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-21T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094818301577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch063-battle-of-mactan": {
+    "facebook": {
+      "id": "122094818397577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-22T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094818397577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch064-haring-aswang": {
+    "facebook": {
+      "id": "122094818865577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-23T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094818865577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch065-mutya-ng-datu": {
+    "facebook": {
+      "id": "122094818973577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-24T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094818973577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch066-seeds-and-sigils": {
+    "facebook": {
+      "id": "122094819027577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-25T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094819027577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch067-long-time-no-see": {
+    "facebook": {
+      "id": "122094819081577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-26T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094819081577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch068-arturo": {
+    "facebook": {
+      "id": "122094819147577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-27T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094819147577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch069-rony-s-pot": {
+    "facebook": {
+      "id": "122094820587577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-28T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094820587577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch070-glutton": {
+    "facebook": {
+      "id": "122094820767577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-29T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094820767577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch071-redacted": {
+    "facebook": {
+      "id": "122094820935577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-30T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094820935577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch072-go-home": {
+    "facebook": {
+      "id": "122094821319577606",
+      "kind": "photo",
+      "scheduled_for": "2026-12-31T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094821319577606",
+      "via": "windsor"
+    }
+  },
+  "rel-ch073-mr-president": {
+    "facebook": {
+      "id": "122094821403577606",
+      "kind": "photo",
+      "scheduled_for": "2027-01-01T18:00:00Z",
+      "status": "scheduled",
+      "url": "https://www.facebook.com/photo/?fbid=122094821403577606",
       "via": "windsor"
     }
   }
