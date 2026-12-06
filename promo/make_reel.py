@@ -4,7 +4,8 @@ Types:
   quote  - kicker, a quote revealed word by word (use \\n for dialogue lines), speaker
   hook   - kicker, a big headline, then a short paragraph revealed word by word
   cover  - the book cover with a slow push-in and two lines of text
-Every reel ends on the logo and where to read. The soundtrack (low drone +
+Every reel ends on the logo and where to read (a reel can set its own
+tagline_line, cta1 and cta2 to replace those lines). The soundtrack (low drone +
 heartbeat) is generated here, so there are no music rights involved.
 
 Writes NAME.mp4 and NAME.json ({"seconds", "thumb_ms"}) for each reel.
@@ -271,7 +272,9 @@ def main() -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp = Path(tmp)
             render = render_cover_reel if spec.get("type") == "cover" else render_text_reel
-            total, thumb = render(spec, doc["series"], n + 7, tmp)
+            # A Reel can replace the end-card lines (e.g. engagement Reels with no reading CTA).
+            series = {**doc["series"], **{k: spec[k] for k in ("tagline_line", "cta1", "cta2") if k in spec}}
+            total, thumb = render(spec, series, n + 7, tmp)
             soundtrack(total, tmp / "audio.wav", n)
             out = a.out / f"{spec['name']}.mp4"
             subprocess.run(

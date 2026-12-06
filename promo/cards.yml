@@ -322,3 +322,161 @@ cards:
   notes: Can cross a slope on his belly without disturbing a single leaf. Says nothing for a good while, which from Tecson is an essay.
   quote: Ninety-eight, sir. I like to leave a few for the surprise.
   stamp: Does not exist
+- name: p01-kwento-ni-lola
+  type: hook
+  kicker: Kwento ni Lola
+  headline: Ano'ng kwento ng lola mo?
+  body: '''Yung kwentong naaalala mo pa rin hanggang ngayon, tuwing may kakaibang tunog sa labas.'
+  footer: &id001
+  - Ano'ng kwento mo?
+  - Ikwento sa comments
+- name: p02-brownout
+  type: hook
+  kicker: Brownout
+  headline: Sino ang storyteller?
+  body: 'Brownout. Kandila sa mesa. Tapos may isang magsisimula: ''May kwento ako…'''
+  footer: *id001
+- name: p03-bawal-pumunta
+  type: hook
+  kicker: Saan ka?
+  headline: Bawal pumunta diyan pag gabi
+  body: Bawat probinsya may isang lugar na iniiwasan ng lahat pag gabi. Isang puno, tulay, lumang bahay, o sapa.
+  footer: *id001
+- name: p04-kwento-ng-sundalo
+  type: hook
+  kicker: Kwento ng sundalo
+  headline: Mga kwento mula sa bundok
+  body: Maraming sundalo at pulis ang may kwentong hindi nila maipaliwanag, mula sa mga gabing nasa bundok sila.
+  footer: *id001
+- name: p05-ofw
+  type: hook
+  kicker: Kwentong OFW
+  headline: Kahit malayo, may kwento
+  body: Hindi lang sa probinsya may kababalaghan. Sa dorm, sa ospital, sa disyerto, sa barko.
+  footer: *id001
+- name: p06-pelikula
+  type: hook
+  kicker: Pelikula
+  headline: Unang horror movie na tumatak
+  body: Shake, Rattle & Roll. Tiktik. Corazon. Aswang. Alin ang nagpatulog sa'yo nang bukas ang ilaw?
+  footer: *id001
+- name: p07-dapit-hapon
+  type: hook
+  kicker: Dapit-hapon
+  headline: Pumasok ka na!
+  body: Pagdating ng takipsilim, tinatawag na pauwi ang lahat ng batang naglalaro sa labas. Bakit nga ba?
+  footer: *id001
+- name: p08-boarding-house
+  type: hook
+  kicker: Boarding house
+  headline: Ang kwarto sa dulo
+  body: 'Dorm, boarding house, o apartment: laging may isang kwartong walang gustong tumira.'
+  footer: *id001
+- name: p09-giyera
+  type: hook
+  kicker: Kwento ng lolo
+  headline: Noong panahon ng giyera
+  body: Maraming lolo at lola ang may kwento mula sa panahon ng giyera na hanggang ngayon ay hindi nila maipaliwanag.
+  footer: *id001
+- name: p10-simbang-gabi
+  type: hook
+  kicker: Simbang Gabi
+  headline: Madilim pa ang daan
+  body: Alas-kwatro ng madaling-araw, naglalakad papuntang simbahan. Madilim ang kalsada. Tahimik ang paligid.
+  footer: *id001
+- name: p11-night-shift
+  type: hook
+  kicker: Night shift
+  headline: Kwento ng night shift
+  body: 'Nurses, caregivers, security guards, call center agents: kayo ang may pinakamaraming kwento pagsapit ng alas-tres ng madaling-araw.'
+  footer: *id001
+- name: p12-tunog
+  type: hook
+  kicker: Tanong ng gabi
+  headline: Ang tunog sa bubong
+  body: Kalabog sa bubong. Kaluskos sa labas ng bintana. Anong tunog sa gabi ang nagpapatakbo sa'yo papasok ng bahay?
+  footer: *id001
+- name: p13-rifle-o-bawang
+  type: hook
+  kicker: Ito o iyan
+  headline: Rifle o bawang?
+  body: 'Sundalo ka sa bundok, at may aswang na papalapit. Isa lang ang pwede mong hawakan: rifle o bawang?'
+  footer: *id001
+- name: p14-kasama-sa-bahay
+  type: hook
+  kicker: Kwento ng bahay
+  headline: May kasama kayo sa bahay?
+  body: Yabag sa hagdan. Pintong bumubukas nang mag-isa. Gamit na lumilipat ng pwesto.
+  footer: *id001
+- name: p15-pinakamatapang
+  type: hook
+  kicker: Pamilya
+  headline: Sino ang pinakamatapang?
+  body: May kakaibang tunog sa labas. Nagtinginan ang lahat. Sino sa pamilya n'yo ang laging pinapalabas para tumingin?
+  footer: *id001
+- name: p16-bilin-ni-lola
+  type: hook
+  kicker: Kwento ni Lola
+  headline: Ang bilin ni Lola
+  body: '''Huwag kang lalabas pag gabi.'' ''Magdala ka ng asin.'' ''Huwag kang sasagot pag may tumawag sa pangalan mo sa dilim.'''
+  footer: *id001
+- name: p17-unang-narinig
+  type: hook
+  kicker: Tanong ng gabi
+  headline: Unang beses mong narinig
+  body: '''Aswang.'' Ilang taon ka noong una mong narinig ang salitang ''yan? At sino ang nagsabi sa''yo?'
+  footer: *id001
+- name: p18-noche-buena
+  type: hook
+  kicker: Noche Buena
+  headline: Ano'ng nasa mesa n'yo?
+  body: Hamon, keso de bola, spaghetti, fruit salad. Ano ang hindi pwedeng mawala sa Noche Buena ng pamilya n'yo?
+  footer: *id001
+- name: p19-ninong
+  type: hook
+  kicker: Pasko
+  headline: Ang tunay na nawawala tuwing Pasko
+  body: Hindi aswang. Hindi multo. Ang mga ninong at ninang na biglang hindi makontak tuwing ika-25 ng Disyembre.
+  footer: *id001
+- name: p20-noong-bata
+  type: hook
+  kicker: Noong bata ka
+  headline: Ang pinakakakaibang nangyari
+  body: '''Yung karanasang hindi mo maipaliwanag hanggang ngayon, at walang naniwala sa''yo noon.'
+  footer: *id001
+- name: p21-taga-saan
+  type: hook
+  kicker: Saan ka?
+  headline: Taga-saan ka?
+  body: Tagalog, Bisaya, Ilokano, Bikolano, Kapampangan, Waray. Bawat lugar may sariling halimaw at sariling panlaban.
+  footer: *id001
+- name: p22-prank
+  type: hook
+  kicker: Niños Inocentes
+  headline: Na-prank ka na ba?
+  body: Ngayon ang araw ng mga biro. Ano ang pinakamatinding prank na nagawa mo, o nagawa sa'yo, tuwing Niños Inocentes?
+  footer: *id001
+- name: p23-aswang-ka
+  type: hook
+  kicker: Kung ikaw
+  headline: Aswang ka sa isang gabi
+  body: Isang gabi lang. Lahat ng kapangyarihan ng aswang. Walang makakaalam. Ano ang una mong gagawin?
+  footer: *id001
+- name: p24-media-noche
+  type: hook
+  kicker: Media Noche
+  headline: Ano'ng handa n'yo?
+  body: Pansit para humaba ang buhay. Malagkit para magkadikit ang pamilya. Ano ang hindi pwedeng mawala sa Media Noche n'yo?
+  footer: *id001
+- name: p25-paalam-2026
+  type: hook
+  kicker: Paalam 2026
+  headline: Pinakanakakatakot ngayong taon
+  body: 'Bago matapos ang taon: ano ang pinakanakakatakot na nangyari sa''yo ngayong 2026? Totoo man, o hindi maipaliwanag.'
+  footer: *id001
+- name: p26-2027
+  type: hook
+  kicker: '2027'
+  headline: Manigong Bagong Taon!
+  body: Salamat sa lahat ng nagkwento sa amin. Anong kwentong aswang ang gusto n'yong marinig ngayong 2027?
+  footer: *id001

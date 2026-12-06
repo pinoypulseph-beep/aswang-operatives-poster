@@ -451,3 +451,419 @@ reels:
     “That''s silly.”
 
     “It is,” said Sean. “It really is.”'
+- name: e01-tawag
+  type: hook
+  kicker: Saan ka?
+  headline: Anong tawag sa aswang sa inyo?
+  body: Manananggal sa Tagalog. Wakwak o ungo sa Visayas. Sigbin, tiktik, kikik. Iisang takot, iba-ibang pangalan depende sa probinsya.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e02-walis
+  type: hook
+  kicker: Pamahiin
+  headline: Bawal magwalis sa gabi
+  body: Sabi ng matatanda, kapag nagwalis ka pagkalubog ng araw, winawalis mo rin palabas ang swerte ng bahay. Kaya bukas na lang daw.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e03-tiktik
+  type: hook
+  kicker: Kwentong aswang
+  headline: Tik. Tik. Tik.
+  body: 'Sabi nila, ganito ang tunog ng tiktik. At ito ang daya niya: kapag mahina at parang malayo ang tunog, ibig sabihin malapit na siya.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e04-kutsara
+  type: hook
+  kicker: Pamahiin
+  headline: Nalaglag ang kutsara?
+  body: May darating daw na bisita. Kutsara, babae. Tinidor, lalaki. Ilang beses na bang tumama 'to sa inyo?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e05-panlaban
+  type: hook
+  kicker: Panlaban
+  headline: Bawang, asin, o buntot pagi?
+  body: Bawat pamilya, may sariling panlaban sa aswang. Bawang sa bintana. Asin sa pinto. Buntot pagi sa ilalim ng kama. Ano ang sa inyo?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e06-manananggal-tiktik
+  type: hook
+  kicker: Ito o iyan
+  headline: Manananggal o tiktik?
+  body: Isa ang lumilipad nang kalahati lang ang katawan. Isa ang naririnig mo lang sa bubong. Kung kailangan mong makasalubong ang isa ngayong gabi, alin?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e07-tikbalang
+  type: hook
+  kicker: Kwentong aswang
+  headline: Baliktarin ang damit
+  body: 'Naliligaw ka sa daan na kabisado mo naman? Pinaglalaruan ka raw ng tikbalang. Ang lunas ng matatanda: baliktarin ang suot mong damit.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e08-pagpag
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag dumiretso pauwi
+  body: Galing lamay? Pagpag muna. Dumaan sa ibang lugar bago umuwi, para hindi sumunod sa'yo ang kaluluwa hanggang bahay.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e09-kapre
+  type: hook
+  kicker: Kwentong aswang
+  headline: Amoy tabako sa gabi
+  body: 'Malaking puno. Walang tao. Pero amoy sigarilyo. Sabi ng matatanda, kapre raw ''yan: nakaupo sa sanga, naninigarilyo, at nanonood sa''yo.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e10-kanta
+  type: hook
+  kicker: Pamahiin
+  headline: Bawal kumanta habang nagluluto
+  body: Sabi nila, kapag kumanta ka sa harap ng kalan, matanda ang mapapangasawa mo. Kaya pala laging may sumasaway sa kusina.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e11-mata
+  type: hook
+  kicker: Kwentong aswang
+  headline: Tingnan mo ang mata
+  body: 'Sabi ng matatanda, may paraan para malaman kung aswang ang kaharap mo: silipin ang repleksyon mo sa mata niya. Kapag baliktad ka, tumakbo ka na.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e12-bahaghari
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag ituro ang bahaghari
+  body: 'Kapag itinuro mo raw ang bahaghari, mabubulok o mapuputol ang daliri mo. Ang lunas ng iba: kagatin agad ang daliring ginamit mo.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e13-tabi-tabi
+  type: hook
+  kicker: Kwentong aswang
+  headline: Tabi-tabi po
+  body: 'Bago dumaan sa punso o madilim na damuhan, nagpapaalam muna: ''Tabi-tabi po.'' Para hindi masagi ang duwendeng nakatira raw doon.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e14-kapre-tikbalang
+  type: hook
+  kicker: Ito o iyan
+  headline: Kapre o tikbalang?
+  body: Isa ang higanteng naninigarilyo sa puno. Isa ang matangkad na may ulo ng kabayo na nagliligaw sa'yo sa daan. Sino ang mas ayaw mong makasalubong?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e15-asin
+  type: hook
+  kicker: Kwentong aswang
+  headline: Asin sa kalahati
+  body: 'Sa gabi, iniiwan ng manananggal ang kalahati ng katawan niya. Sabi ng matatanda: hanapin ito at budburan ng asin, bawang o abo. Hindi na siya makakabalik bago mag-umaga.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e16-tatlo
+  type: hook
+  kicker: Pamahiin
+  headline: Bawal ang tatlo sa picture
+  body: Kapag tatlo kayo sa litrato, ang nasa gitna raw ang unang mamamatay. Kaya laging may sumisingit para maging apat.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e17-usog
+  type: hook
+  kicker: Pamahiin
+  headline: Pwera usog!
+  body: 'Pinuri mo ang baby, tapos nilagnat siya? Usog daw ''yan. Ang lunas: lagyan mo ng kaunting laway ang tiyan o noo niya.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e18-basang-buhok
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag matulog nang basa ang buhok
+  body: Mabubulag ka raw. O masisiraan ng bait. Depende kung sinong tita ang nagsabi.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e19-simbang-gabi
+  type: hook
+  kicker: Simbang Gabi
+  headline: Siyam na madaling-araw
+  body: Simula ngayon ang Simbang Gabi. Sabi nila, kapag nakumpleto mo ang siyam, matutupad ang hiling mo. Ilang taon mo na 'tong sinusubukan?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e20-paru-paro
+  type: hook
+  kicker: Pamahiin
+  headline: Itim na paru-paro
+  body: Kapag may pumasok na itim na paru-paro sa bahay, may kaluluwa raw na dumadalaw. Minsan, kamag-anak na matagal nang wala.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e21-tiyanak
+  type: hook
+  kicker: Kwentong aswang
+  headline: Iyak ng sanggol sa gubat
+  body: Walang bahay sa paligid, pero may umiiyak na sanggol. Huwag mo raw lalapitan. Tiyanak daw 'yan, at ikaw ang hinihintay niya.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e22-ligpit
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag munang magligpit
+  body: Huwag daw iligpit ang plato habang may kumakain pa. Ang kumakain pa raw, hindi makakapag-asawa.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e23-kulam-barang
+  type: hook
+  kicker: Kwentong aswang
+  headline: Mangkukulam o mambabarang?
+  body: Ang mangkukulam, gumagamit daw ng manika at karayom. Ang mambabarang, ng mga insekto. Parehong kinatatakutan sa maraming probinsya.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e24-ilaw
+  type: hook
+  kicker: Ito o iyan
+  headline: 'Ilaw: bukas o patay?'
+  body: Mag-isa kang matutulog sa lumang bahay sa probinsya. Bukas ba ang ilaw, o patay? Walang huhusga sa'yo dito.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e25-tawas
+  type: hook
+  kicker: Kwentong aswang
+  headline: Patak ng kandila sa tubig
+  body: Kapag may sakit na hindi maipaliwanag, dinadala sa albularyo. Pinapatak ang kandila sa tubig, at sa hugis na nabuo, makikita raw kung ano ang may gawa.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e26-bag
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag ilapag ang bag sa sahig
+  body: Ilapag mo raw ang bag mo sa sahig, at mauubos ang pera mo. Kaya laging may nakasabit na bag sa upuan.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e27-santelmo
+  type: hook
+  kicker: Kwentong aswang
+  headline: Bolang apoy sa dilim
+  body: Isang bola ng apoy na lumulutang sa bukid o sa dagat, tapos biglang mawawala. Santelmo raw, at kaluluwa raw ang nasa loob.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e28-paglilihi
+  type: hook
+  kicker: Pamahiin
+  headline: Paglilihi
+  body: Kung ano raw ang pinaglihian ng nanay, 'yon ang magiging itsura o ugali ng baby. Kaya maraming 'kamukha ng mangga.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e29-sigbin
+  type: hook
+  kicker: Kwentong aswang
+  headline: Paatras maglakad
+  body: Sa kwento ng matatanda sa Visayas, ang sigbin ay naglalakad nang paatras, nakayuko ang ulo sa pagitan ng mga paa sa likod. Kapag nakita mo, huwag kang lalapit.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e30-kambal
+  type: hook
+  kicker: Pamahiin
+  headline: Kambal na saging
+  body: Bawal daw kumain ng kambal na saging ang buntis, kasi magiging kambal ang anak. Ilang tito na ang kumain para lang subukan?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e31-buntis
+  type: hook
+  kicker: Kwentong aswang
+  headline: Bakit buntis ang hinahanap?
+  body: Sa kwento ng matatanda, buntis ang paboritong biktima ng aswang. Kaya may buntot pagi sa tabi ng kama, at hindi pinapalabas ang buntis pag gabi.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e32-lipat-bahay
+  type: hook
+  kicker: Pamahiin
+  headline: Bigas at asin muna
+  body: Bago lumipat sa bagong bahay, ipasok muna ang bigas at asin. Para raw hindi mawalan ng pagkain, at may swerte sa bagong tirahan.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e33-white-lady
+  type: hook
+  kicker: Kwentong aswang
+  headline: Ang White Lady
+  body: Isang babaeng nakaputi, nakatayo sa gilid ng madilim na kalsada. Minsan, nasa likod na raw siya ng sasakyan mo. Sikat ang kwento niya sa Balete Drive.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e34-sampung-libo
+  type: hook
+  kicker: Ito o iyan
+  headline: ₱10,000 para sa isang gabi
+  body: Isang gabi, mag-isa, sa lumang bahay na bato sa probinsya. Walang kuryente. Walang signal. Sa'yo ang sampung libo kapag tumagal ka hanggang umaga. Game ka ba?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e35-kwentuhan
+  type: hook
+  kicker: Noche Buena
+  headline: Kwentuhan pagkatapos kumain
+  body: 'Tapos na ang Noche Buena, busog na ang lahat, at may tito na magsisimula: ''Noong bata pa ako sa probinsya…'' Alam mo na ang susunod.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e36-lingon
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag kang lilingon
+  body: 'Naglalakad ka mag-isa sa gabi, at parang may sumusunod. Sabi ng matatanda: huwag kang lilingon. Tuloy-tuloy lang hanggang makauwi.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e37-pasko
+  type: hook
+  kicker: Maligayang Pasko
+  headline: Maligayang Pasko!
+  body: Parol sa bintana. Bibingka sa mesa. Buong pamilya, kahit saglit lang. Maligayang Pasko sa inyong lahat, saan man kayo ngayon.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e38-probinsya-maynila
+  type: hook
+  kicker: Ito o iyan
+  headline: Probinsya o Maynila?
+  body: 'Pasko sa probinsya: tahimik, madilim, at may kwento ng aswang pagkatapos kumain. Pasko sa Maynila: ilaw, traffic, at ingay. Alin ang mas gusto mo?'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e39-kuwago
+  type: hook
+  kicker: Pamahiin
+  headline: Huni ng kuwago
+  body: Kapag may kuwagong humuhuni malapit sa bahay n'yo sa gabi, masamang balita raw ang dala. Kaya sa probinsya, hindi 'yan binabalewala.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e40-bato
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag mag-uwi ng bato
+  body: Galing ka sa bundok o beach? Huwag ka raw mag-uwi ng bato o buhangin. Baka may sumama sa'yo pauwi.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e41-makiling
+  type: hook
+  kicker: Kwentong aswang
+  headline: Ang diwata ng bundok
+  body: 'Sabi ng matatanda sa Laguna, may nagbabantay sa Bundok Makiling: si Maria Makiling. Mabait sa may respeto. Pero sa nagnanakaw sa bundok, nawawala raw ang daan pauwi.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e42-pinto
+  type: hook
+  kicker: Pamahiin
+  headline: Huwag tumambay sa pinto
+  body: Bawal daw umupo o tumayo sa pintuan ang buntis. Mahihirapan daw manganak. Kaya laging may sumisigaw ng 'Pasok o labas, pumili ka!'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e43-ninos
+  type: hook
+  kicker: Niños Inocentes
+  headline: Bawal magpautang ngayon
+  body: Ngayon ang Araw ng mga Niños Inocentes. Sabi nila, kapag nagpautang ka ngayon, hindi na babalik ang pera. Kaya ingat sa mga biglang nangungutang.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e44-palad
+  type: hook
+  kicker: Pamahiin
+  headline: Makati ang palad?
+  body: Kapag nangangati raw ang palad mo, may darating na pera. Kaya ang iba, kinakamot sa bulsa para doon pumasok.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e45-anyo
+  type: hook
+  kicker: Kwentong aswang
+  headline: Hindi lang aso
+  body: 'Sabi ng matatanda, kaya ng aswang magpalit ng anyo: malaking itim na aso, baboy, o itim na ibon. Kaya kahina-hinala ang hayop na hindi mo kilala sa gabi.'
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e46-lamay
+  type: hook
+  kicker: Ito o iyan
+  headline: Lamay hanggang umaga?
+  body: May lamay sa kapitbahay. Uuwi ka ba bago maghatinggabi, o magpupuyat ka hanggang umaga kasama ang mga tito na nagkukwento ng multo?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e47-prutas
+  type: hook
+  kicker: Bagong Taon
+  headline: Labindalawang bilog
+  body: Labindalawang bilog na prutas sa mesa, isa para sa bawat buwan. Para raw buong taon may pera at swerte. Kumpleto na ba ang sa inyo?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e48-polka-dots
+  type: hook
+  kicker: Bagong Taon
+  headline: Polka dots at barya
+  body: Polka dots sa damit at barya sa bulsa, para bilog at maraming pera ang darating sa bagong taon. May iba pa ba sa inyo?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e49-ingay
+  type: hook
+  kicker: Bisperas
+  headline: Mag-ingay sa hatinggabi
+  body: Torotot, kaldero, busina. Sabi ng matatanda, ang ingay sa hatinggabi ay pantaboy sa masasamang espiritu, para hindi sila makasama sa bagong taon.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e50-talon
+  type: hook
+  kicker: Bisperas
+  headline: Tumalon sa hatinggabi
+  body: Pagsapit ng alas-dose, tumalon nang mataas para tumangkad. Ilang taon mo na 'tong ginagawa? Gumana ba?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e51-bawal-magwalis
+  type: hook
+  kicker: Bagong Taon
+  headline: Bawal magwalis ngayon
+  body: Unang araw ng taon. Huwag daw magwalis, para hindi mo mawalis palabas ang swerte. At huwag ding gumastos, para hindi buong taon gastos.
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
+- name: e52-bigasan
+  type: hook
+  kicker: Bagong Taon
+  headline: Punuin ang bigasan
+  body: Puno ang bigasan, puno ang lagayan ng tubig, bukas ang mga bintana para pumasok ang swerte. Ano ang unang ginawa ng pamilya n'yo ngayong taon?
+  tagline_line: Kwentong aswang · Pamahiin · Alamat
+  cta1: Ano'ng kwento mo?
+  cta2: Ikwento sa comments
