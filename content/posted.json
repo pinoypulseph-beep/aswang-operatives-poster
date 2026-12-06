@@ -109,120 +109,132 @@
   },
   "f16-musang": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094828441577606",
       "kind": "photo",
       "scheduled_for": "2026-12-07T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094828441577606",
       "via": "windsor"
     }
   },
   "f17-ice-cream": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094828579577606",
       "kind": "photo",
       "scheduled_for": "2026-12-07T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094828579577606",
       "via": "windsor"
     }
   },
   "f18-manananggal": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094828651577606",
       "kind": "photo",
       "scheduled_for": "2026-12-08T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094828651577606",
       "via": "windsor"
     }
   },
   "f19-vasquez": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094837441577606",
       "kind": "photo",
       "scheduled_for": "2026-12-08T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094837441577606",
       "via": "windsor"
     }
   },
   "f20-tiktik": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094837945577606",
       "kind": "photo",
       "scheduled_for": "2026-12-09T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094837945577606",
       "via": "windsor"
     }
   },
   "f21-burn-the-forest": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094843045577606",
       "kind": "photo",
       "scheduled_for": "2026-12-09T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094843045577606",
       "via": "windsor"
     }
   },
   "f22-vampires": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094845295577606",
       "kind": "photo",
       "scheduled_for": "2026-12-10T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094845295577606",
       "via": "windsor"
     }
   },
   "f23-asano": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094852879577606",
       "kind": "photo",
       "scheduled_for": "2026-12-10T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094852879577606",
       "via": "windsor"
     }
   },
   "f24-lola-pacing": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094854277577606",
       "kind": "photo",
       "scheduled_for": "2026-12-11T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094854277577606",
       "via": "windsor"
     }
   },
   "f25-tarlac": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094854325577606",
       "kind": "photo",
       "scheduled_for": "2026-12-11T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094854325577606",
       "via": "windsor"
     }
   },
   "f26-old-scam": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094854805577606",
       "kind": "photo",
       "scheduled_for": "2026-12-12T08:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094854805577606",
       "via": "windsor"
     }
   },
   "f27-tecson": {
     "facebook": {
+      "cancelled_at": "2026-12-06",
       "id": "122094856215577606",
       "kind": "photo",
       "scheduled_for": "2026-12-12T15:00:00Z",
-      "status": "scheduled",
+      "status": "cancelled",
       "url": "https://www.facebook.com/photo/?fbid=122094856215577606",
       "via": "windsor"
     }

@@ -340,7 +340,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: d05-on-a-level
-    at: "2026-12-07 07:00"
+    at: "2026-12-14 11:00"
     video: media/d05-on-a-level.mp4
     thumb_ms: 9740
     alt: "Quote card from Chapter 16: Which moron left a wanted criminal with a five-point-three-million-peso bounty on his head sitting on a sofa? You. The President and his Executive Secretary."
@@ -384,7 +384,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f04-lana
-    at: "2026-12-07 15:00"
+    at: "2026-12-09 11:00"
     video: media/f04-lana.mp4
     thumb_ms: 11140
     alt: "Folklore card: It boils. When they're near. Even a quiet one. Even one hiding in a person's skin. You watch it, anak. It never lies. Pilar Mendoza, Chapter 29."
@@ -434,6 +434,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: d06-blooper-trousers
+    draft: true
     at: "2026-12-08 07:00"
     video: media/d06-blooper-trousers.mp4
     thumb_ms: 9920
@@ -509,6 +510,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: d07-clucky
+    draft: true
     at: "2026-12-09 07:00"
     video: media/d07-clucky.mp4
     thumb_ms: 14100
@@ -547,6 +549,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f06-grass
+    draft: true
     at: "2026-12-09 15:00"
     video: media/f06-grass.mp4
     thumb_ms: 11300
@@ -591,7 +594,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: d08-do-not-open-it
-    at: "2026-12-10 07:00"
+    at: "2026-12-07 11:00"
     video: media/d08-do-not-open-it.mp4
     thumb_ms: 9639
     alt: "Bold text on a dark background: DO NOT OPEN IT. Seven Scout Rangers who officially don't exist. A sealed iron crate the President won't explain. A mountain the farmers won't walk after dark."
@@ -641,6 +644,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f07-no-corpses
+    draft: true
     at: "2026-12-10 15:00"
     video: media/f07-no-corpses.mp4
     thumb_ms: 9280
@@ -719,7 +723,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f09-sandugo
-    at: "2026-12-11 15:00"
+    at: "2026-12-21 11:00"
     video: media/f09-sandugo.mp4
     thumb_ms: 8620
     alt: "Folklore card: One blood. A very old compact. Older than the Spaniards. Older than the cross. Capt. Mike Mendoza, Chapter 30."
@@ -763,7 +767,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f10-siomai
-    at: "2026-12-12 07:00"
+    at: "2026-12-12 11:00"
     video: media/f10-siomai.mp4
     thumb_ms: 8340
     alt: "Quote card from Chapter 37: You owe me a siomai. I ate it. I know you ate it."
@@ -807,6 +811,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f11-hi-guys
+    draft: true
     at: "2026-12-12 15:00"
     video: media/f11-hi-guys.mp4
     thumb_ms: 11719
@@ -857,6 +862,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f12-devils
+    draft: true
     at: "2026-12-13 07:00"
     video: media/f12-devils.mp4
     thumb_ms: 11020
@@ -901,7 +907,7 @@ posts:
           #Shorts #aswang #Philippines #filipinofolklore #aswangoperatives #pinoy #horrorstory
 
   - id: f13-shoes
-    at: "2026-12-13 15:00"
+    at: "2026-12-16 11:00"
     video: media/f13-shoes.mp4
     thumb_ms: 8340
     alt: "Quote card from Chapter 38: Don't look at the neck. I'm not. You are. Look at the shoes."
@@ -1012,6 +1018,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f16-musang
+    draft: true
     at: "2026-12-07 11:00"
     image: media/f16-musang.jpg
     alt: "Quote card from Chapter 21: They had called themselves the Musang. The civet. The small night hunter, the thing nobody sees until the chickens go missing."
@@ -1041,6 +1048,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f17-ice-cream
+    draft: true
     at: "2026-12-07 18:00"
     image: media/f17-ice-cream.jpg
     alt: "Hook card from Chapter 43: At midnight, sir. A dry-cleaning van in a rice paddy, a farmer with the tag still on his hat, and an ice cream vendor ringing his bell at the cows."
@@ -1068,6 +1076,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f18-manananggal
+    draft: true
     at: "2026-12-08 11:00"
     image: media/f18-manananggal.jpg
     alt: "Quote card, Philippine folklore, Manananggal: Daytime, a perfectly nice woman. Nighttime, she splits at the waist and the upper body flies. Don't laugh, Perez. Capt. Mike Mendoza, Chapter 37."
@@ -1097,6 +1106,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f19-vasquez
+    draft: true
     at: "2026-12-08 18:00"
     image: media/f19-vasquez.jpg
     alt: "Personnel file for Sergeant Raymund Vasquez, call sign Shadow Three: point man and tracker, reads footprints and ferns, writing hand right (he'll tell you)."
@@ -1126,6 +1136,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f20-tiktik
+    draft: true
     at: "2026-12-09 11:00"
     image: media/f20-tiktik.jpg
     alt: "Hook card, Philippine folklore, Tik-tik: Tik. Tik. Tik. The old folks say the softer the clicking, the closer it is."
@@ -1155,6 +1166,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f21-burn-the-forest
+    draft: true
     at: "2026-12-09 18:00"
     image: media/f21-burn-the-forest.jpg
     alt: "Quote card from Chapter 16: Burn the forest. / Figuratively. / Of course, sir. / Literally, if it comes to that. The President and his Executive Secretary."
@@ -1184,6 +1196,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f22-vampires
+    draft: true
     at: "2026-12-10 11:00"
     image: media/f22-vampires.jpg
     alt: "Hook card from Chapter 37: Not a vampire. You're in the mirror. I'm told that's not supposed to be true. That's vampires. Fine. I don't know the rules. That's the point."
@@ -1213,6 +1226,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f23-asano
+    draft: true
     at: "2026-12-10 18:00"
     image: media/f23-asano.jpg
     alt: "Personnel file for Private First Class Matt Asano, demolitions: carries C4, Claymores and an RPG-7, talks to the rocket, drives ten under the limit, once defused a landmine by its manual."
@@ -1242,6 +1256,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f24-lola-pacing
+    draft: true
     at: "2026-12-11 11:00"
     image: media/f24-lola-pacing.jpg
     alt: "Personnel file for Lola Pacing of Jamindan, Capiz: albularyo, a hundred-something give or take a war, says almost nothing, her dog barks at everyone except Sean."
@@ -1271,6 +1286,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f25-tarlac
+    draft: true
     at: "2026-12-11 18:00"
     image: media/f25-tarlac.jpg
     alt: "Hook card: Cousin. From Tarlac. The running joke of Aswang Operatives."
@@ -1300,6 +1316,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f26-old-scam
+    draft: true
     at: "2026-12-12 11:00"
     image: media/f26-old-scam.jpg
     alt: "Quote card from Chapter 45: Everyone's been praying over a chemistry experiment. / That's a scam. / It's an extremely old scam. Capt. Mendoza and Cpl. Perez."
@@ -1329,6 +1346,7 @@ posts:
           Read free from Chapter 1: https://pinoypulseph-beep.github.io/aswang-operatives-poster/
 
   - id: f27-tecson
+    draft: true
     at: "2026-12-12 18:00"
     image: media/f27-tecson.jpg
     alt: "Personnel file for Technical Sergeant Roy Tecson, sniper: scoped SIG, range 600 m easily, rear guard, words per day few."
@@ -1359,6 +1377,7 @@ posts:
 
   # Reels, 3 a day Dec 14 to Jan 1 (7 AM, 11 AM, 3 PM). Quotes from chapters 1-45 only.
   - id: r01-leech
+    draft: true
     at: "2026-12-14 07:00"
     video: media/r01-leech.mp4
     thumb_ms: 9900
@@ -1395,7 +1414,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r02-five-grenades
-    at: "2026-12-14 11:00"
+    at: "2026-12-10 11:00"
     video: media/r02-five-grenades.mp4
     thumb_ms: 7660
     alt: "Quote card from Chapter 7, The Ravine: Sir, I have five grenades. Then make five grenades sound like fifty."
@@ -1431,7 +1450,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r03-too-handsome
-    at: "2026-12-14 15:00"
+    at: "2026-12-11 11:00"
     video: media/r03-too-handsome.mp4
     thumb_ms: 10580
     alt: "Quote card from Chapter 15, Mon: I'm not afraid, he growled, because I am an aswang! Bwaaaah! You're too handsome to be an aswang, Manong, she announced."
@@ -1473,6 +1492,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r04-not-here-for-me
+    draft: true
     at: "2026-12-15 07:00"
     video: media/r04-not-here-for-me.mp4
     thumb_ms: 9740
@@ -1509,6 +1529,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r05-negotiating
+    draft: true
     at: "2026-12-15 11:00"
     video: media/r05-negotiating.mp4
     thumb_ms: 7380
@@ -1545,6 +1566,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r06-sinigang
+    draft: true
     at: "2026-12-15 15:00"
     video: media/r06-sinigang.mp4
     thumb_ms: 8060
@@ -1587,7 +1609,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r07-something-has-woken
-    at: "2026-12-16 07:00"
+    at: "2026-12-13 11:00"
     video: media/r07-something-has-woken.mp4
     thumb_ms: 9900
     alt: "Quote card from Chapter 26, The Light Goes Out: Something has woken, said the man with the keys. Somewhere. And it has called out. And this has heard it."
@@ -1623,6 +1645,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r08-a-million
+    draft: true
     at: "2026-12-16 11:00"
     video: media/r08-a-million.mp4
     thumb_ms: 9620
@@ -1659,7 +1682,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r09-how-often
-    at: "2026-12-16 15:00"
+    at: "2026-12-08 11:00"
     video: media/r09-how-often.mp4
     thumb_ms: 11860
     alt: "Quote card from Chapter 19, Clucky: A thing out of the oldest stories of the islands … and it was kneeling in the wet grass working out how often it had to eat."
@@ -1695,7 +1718,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r10-seven-men
-    at: "2026-12-17 07:00"
+    at: "2026-12-15 11:00"
     video: media/r10-seven-men.mp4
     thumb_ms: 11020
     alt: "Quote card from Chapter 14, Bravo Company: One shot, one kill. Chest or head. A hundred men. All I am permitted to tell you, Mike, is that there were seven men."
@@ -1731,6 +1754,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r11-an-eyebrow
+    draft: true
     at: "2026-12-17 11:00"
     video: media/r11-an-eyebrow.mp4
     thumb_ms: 10740
@@ -1767,6 +1791,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r12-take-care-of-clucky
+    draft: true
     at: "2026-12-17 15:00"
     video: media/r12-take-care-of-clucky.mp4
     thumb_ms: 10580
@@ -1803,7 +1828,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r13-peek-a-boo
-    at: "2026-12-18 07:00"
+    at: "2026-12-17 11:00"
     video: media/r13-peek-a-boo.mp4
     thumb_ms: 9559
     alt: "Quote card from Chapter 21, Peek-a-Boo: Peek-a-boo! A sniper team on a ridge, in the rain. Then a wet, pale, muddy, grinning face, hanging upside down a hand's breadth from his own."
@@ -1839,6 +1864,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r14-grumpy-or-handsome
+    draft: true
     at: "2026-12-18 11:00"
     video: media/r14-grumpy-or-handsome.mp4
     thumb_ms: 9180
@@ -1875,6 +1901,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r15-your-purpose
+    draft: true
     at: "2026-12-18 15:00"
     video: media/r15-your-purpose.mp4
     thumb_ms: 9000
@@ -1911,6 +1938,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r16-southeast
+    draft: true
     at: "2026-12-19 07:00"
     video: media/r16-southeast.mp4
     thumb_ms: 12700
@@ -1947,7 +1975,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r17-nice-goat
-    at: "2026-12-19 11:00"
+    at: "2026-12-18 11:00"
     video: media/r17-nice-goat.mp4
     thumb_ms: 10180
     alt: "Quote card from Chapter 31, Clucky Two: You're very dirty, Manong. I was in a creek. You smell like a goat. Lisa, said her mother. A nice goat."
@@ -1977,6 +2005,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r18-doesnt-bury
+    draft: true
     at: "2026-12-19 15:00"
     video: media/r18-doesnt-bury.mp4
     thumb_ms: 11300
@@ -2013,6 +2042,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r19-hole-in-the-stars
+    draft: true
     at: "2026-12-20 07:00"
     video: media/r19-hole-in-the-stars.mp4
     thumb_ms: 14100
@@ -2049,7 +2079,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r20-artillery
-    at: "2026-12-20 11:00"
+    at: "2026-12-19 11:00"
     video: media/r20-artillery.mp4
     thumb_ms: 11300
     alt: "Quote card from Chapter 8, Danger Close: In my day artillery was a man named Sergeant and a prayer! In your day you had no artillery, Sergeant! Exactly! And look at us!"
@@ -2085,6 +2115,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r21-cleared-by-hand
+    draft: true
     at: "2026-12-20 15:00"
     video: media/r21-cleared-by-hand.mp4
     thumb_ms: 13820
@@ -2121,6 +2152,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r22-they
+    draft: true
     at: "2026-12-21 07:00"
     video: media/r22-they.mp4
     thumb_ms: 7380
@@ -2157,6 +2189,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r23-pimple
+    draft: true
     at: "2026-12-21 11:00"
     video: media/r23-pimple.mp4
     thumb_ms: 9620
@@ -2193,7 +2226,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r24-fuel-gauge
-    at: "2026-12-21 15:00"
+    at: "2026-12-20 11:00"
     video: media/r24-fuel-gauge.mp4
     thumb_ms: 9060
     alt: "Quote card from Chapter 37, Hunter's Primer: That's a fuel gauge. Yes. And when it hits empty. Black, said Sean. Then it isn't me."
@@ -2229,6 +2262,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r25-box-at-the-bottom
+    draft: true
     at: "2026-12-22 07:00"
     video: media/r25-box-at-the-bottom.mp4
     thumb_ms: 14160
@@ -2259,6 +2293,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r26-do-it-second
+    draft: true
     at: "2026-12-22 11:00"
     video: media/r26-do-it-second.mp4
     thumb_ms: 10860
@@ -2295,6 +2330,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r27-thank-you-for-burying
+    draft: true
     at: "2026-12-22 15:00"
     video: media/r27-thank-you-for-burying.mp4
     thumb_ms: 9060
@@ -2331,6 +2367,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r28-give-in
+    draft: true
     at: "2026-12-23 07:00"
     video: media/r28-give-in.mp4
     thumb_ms: 10740
@@ -2367,7 +2404,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r29-white-vios
-    at: "2026-12-23 11:00"
+    at: "2026-12-22 11:00"
     video: media/r29-white-vios.mp4
     thumb_ms: 7940
     alt: "Quote card from Chapter 43, Halo-Halo: They were told to watch a white Vios, said Tecson. Give them one."
@@ -2403,6 +2440,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r30-decent-thing
+    draft: true
     at: "2026-12-23 15:00"
     video: media/r30-decent-thing.mp4
     thumb_ms: 12420
@@ -2433,7 +2471,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r31-visitors
-    at: "2026-12-24 07:00"
+    at: "2026-12-23 11:00"
     video: media/r31-visitors.mp4
     thumb_ms: 7660
     alt: "Quote card from Chapter 31, Clucky Two: Because the ones who are new, said Lola Pacing, always get visitors."
@@ -2499,6 +2537,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r33-pray-for-clucky
+    draft: true
     at: "2026-12-24 15:00"
     video: media/r33-pray-for-clucky.mp4
     thumb_ms: 12140
@@ -2535,7 +2574,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r34-christmas
-    at: "2026-12-25 07:00"
+    at: "2026-12-25 11:00"
     video: media/r34-christmas.mp4
     thumb_ms: 7380
     alt: "Quote card from Chapter 45, Backwards: What are you waiting for? he said. Christmas? Tecson. Shoot them."
@@ -2571,6 +2610,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r35-still-angry
+    draft: true
     at: "2026-12-25 11:00"
     video: media/r35-still-angry.mp4
     thumb_ms: 8060
@@ -2601,6 +2641,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r36-call-me-sir
+    draft: true
     at: "2026-12-25 15:00"
     video: media/r36-call-me-sir.mp4
     thumb_ms: 9460
@@ -2637,6 +2678,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r37-nothing-youd-believe
+    draft: true
     at: "2026-12-26 07:00"
     video: media/r37-nothing-youd-believe.mp4
     thumb_ms: 10580
@@ -2697,6 +2739,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r39-a-tuesday
+    draft: true
     at: "2026-12-26 15:00"
     video: media/r39-a-tuesday.mp4
     thumb_ms: 8780
@@ -2733,6 +2776,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r40-perfect-perimeter
+    draft: true
     at: "2026-12-27 07:00"
     video: media/r40-perfect-perimeter.mp4
     thumb_ms: 10180
@@ -2769,6 +2813,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r41-benevolent
+    draft: true
     at: "2026-12-27 11:00"
     video: media/r41-benevolent.mp4
     thumb_ms: 9460
@@ -2805,7 +2850,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r42-it-tasted
-    at: "2026-12-27 15:00"
+    at: "2026-12-27 11:00"
     video: media/r42-it-tasted.mp4
     thumb_ms: 10180
     alt: "Quote card from Chapter 39, Feeding Lessons: A week of paper. Crackers, Coke, lozenges. And now this. The one thing that had tasted of anything since the river."
@@ -2841,6 +2886,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r43-five-hundred-years
+    draft: true
     at: "2026-12-28 07:00"
     video: media/r43-five-hundred-years.mp4
     thumb_ms: 7660
@@ -2913,6 +2959,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r45-second-pair
+    draft: true
     at: "2026-12-28 15:00"
     video: media/r45-second-pair.mp4
     thumb_ms: 12440
@@ -2949,7 +2996,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r46-half
-    at: "2026-12-29 07:00"
+    at: "2026-12-30 11:00"
     video: media/r46-half.mp4
     thumb_ms: 8500
     alt: "Quote card from Chapter 24, Half: It was Sean's grin. … It was half of one and half of the other."
@@ -2985,6 +3032,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r47-throwing-rocks
+    draft: true
     at: "2026-12-29 11:00"
     video: media/r47-throwing-rocks.mp4
     thumb_ms: 9060
@@ -3015,6 +3063,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r48-didnt-ask
+    draft: true
     at: "2026-12-29 15:00"
     video: media/r48-didnt-ask.mp4
     thumb_ms: 8340
@@ -3051,6 +3100,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r49-tarlac
+    draft: true
     at: "2026-12-30 07:00"
     video: media/r49-tarlac.mp4
     thumb_ms: 10860
@@ -3087,7 +3137,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r50-boar
-    at: "2026-12-30 11:00"
+    at: "2026-12-29 11:00"
     video: media/r50-boar.mp4
     thumb_ms: 11300
     alt: "Quote card from Chapter 37, Hunter's Primer: Why a boar? Because, said Mendoza, when a thing like that wants to kill you in the forest, it wants to arrive in a hurry."
@@ -3123,6 +3173,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r51-wont-even-know
+    draft: true
     at: "2026-12-30 15:00"
     video: media/r51-wont-even-know.mp4
     thumb_ms: 8620
@@ -3159,7 +3210,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r52-its-him
-    at: "2026-12-31 07:00"
+    at: "2026-12-31 11:00"
     video: media/r52-its-him.mp4
     thumb_ms: 9900
     alt: "Quote card from Chapter 42, The Urge: Colonel. The President is up. He'd like to know if it's him. Yes, sir, he said. Tell him it's him."
@@ -3195,6 +3246,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r53-out-of-a-funeral
+    draft: true
     at: "2026-12-31 11:00"
     video: media/r53-out-of-a-funeral.mp4
     thumb_ms: 9460
@@ -3231,6 +3283,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r54-never-full
+    draft: true
     at: "2026-12-31 15:00"
     video: media/r54-never-full.mp4
     thumb_ms: 7780
@@ -3267,6 +3320,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r55-very-bad-reason
+    draft: true
     at: "2027-01-01 07:00"
     video: media/r55-very-bad-reason.mp4
     thumb_ms: 7660
@@ -3333,6 +3387,7 @@ posts:
           A Filipino military supernatural thriller by Shadow One Actual. New chapter every night.
 
   - id: r57-because-hes-happy
+    draft: true
     at: "2027-01-01 15:00"
     video: media/r57-because-hes-happy.mp4
     thumb_ms: 9620
